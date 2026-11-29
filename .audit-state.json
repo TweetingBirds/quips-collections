@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 59,
-    "file": "mindfulness",
-    "quoteIndex": 28,
-    "note": "mindfulness mp-001..mp-028 done; mp-029 is next."
+    "fileIndex": 60,
+    "file": "money-investing",
+    "quoteIndex": 18,
+    "note": "money-investing invest-001..invest-018 done; invest-019 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1723,
+  "totalQuotesAudited": 1743,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -2845,6 +2845,46 @@
         "mp-026",
         "mp-027",
         "mp-028"
+      ]
+    },
+    {
+      "runDate": "2026-11-29",
+      "file": "mindfulness + money-investing",
+      "quoteRange": "mp-029..mp-030, invest-001..invest-018",
+      "count": 20,
+      "passed": 15,
+      "flagged": 5,
+      "flaggedIds": [
+        "invest-016",
+        "mp-030",
+        "invest-003",
+        "invest-004",
+        "invest-012"
+      ],
+      "issue": "invest-016: rule 2 of Bogle's ten rules in The Clash of the Cultures (2012), not in The Little Book (2007). Left for review: mp-030 'verified' but Mindfulness for Beginners not confirmed; invest-003, invest-004 '1949' doubtful (Ch. 20 numbering and the 'worst enemy' line trace to the 1973 4th edition); invest-012 'verified' but no page found in Poor Charlie's Almanack.",
+      "resolution": "invest-016 fixed in this run's PR (source, date, status attributed); others left for review",
+      "processNote": "Started from main (no open PRs). Sources: Berkshire letters, NYT op-ed coverage, Quote Investigator, Munger USC transcripts, Family Wealth Report review.",
+      "auditedIds": [
+        "mp-029",
+        "mp-030",
+        "invest-001",
+        "invest-002",
+        "invest-003",
+        "invest-004",
+        "invest-005",
+        "invest-006",
+        "invest-007",
+        "invest-008",
+        "invest-009",
+        "invest-010",
+        "invest-011",
+        "invest-012",
+        "invest-013",
+        "invest-014",
+        "invest-015",
+        "invest-016",
+        "invest-017",
+        "invest-018"
       ]
     }
   ]
