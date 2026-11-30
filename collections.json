@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-26T12:00:00Z",
+  "lastUpdated": "2026-11-30T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -127,7 +127,7 @@
       "name": "Creative Minds",
       "description": "Insights on creativity and innovation from artists, writers, and inventors.",
       "author": "Quips Editorial",
-      "quoteCount": 37,
+      "quoteCount": 38,
       "previewQuotes": [
         "Imagination is more important than knowledge. Knowledge is limited. Imagination encircles the world.",
         "Every child is an artist. The problem is how to remain an artist once we grow up."
@@ -138,9 +138,9 @@
       "iconName": "paintbrush.fill",
       "category": "Creativity",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-11-23T12:00:00Z",
-      "contentHash": "sha256-up0lJsXTsKVz03yNf2+lAFs7BXGAOgR8R+kRa4Ob8og=",
-      "bytes": 28443
+      "lastUpdated": "2026-11-30T12:00:00Z",
+      "contentHash": "sha256-IP/vSAV9Ilp4DF/C62tmTS1hk/ZPGE0cSwYVH24WV1k=",
+      "bytes": 29524
     },
     {
       "id": "tech-visionaries",
