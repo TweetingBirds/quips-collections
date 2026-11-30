@@ -9,7 +9,7 @@
   "iconName": "figure.american.football",
   "category": "Sports",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-10-20T12:00:00Z",
+  "lastUpdated": "2026-11-30T12:00:00Z",
   "quotes": [
     {
       "id": "coach-001",
@@ -507,6 +507,24 @@
         "one-liner"
       ],
       "addedAt": "2026-09-24T12:00:00Z"
+    },
+    {
+      "id": "coach-032",
+      "content": "Nice guys finish last.",
+      "authorName": "Leo Durocher",
+      "source": "Press condensation of Durocher's remarks about Mel Ott's Giants at the Polo Grounds, reported by Frank Graham in the New York Journal-American, July 1946; Durocher's own version is in his memoir Nice Guys Finish Last (1975), with Ed Linn",
+      "quoteDate": "1946-07",
+      "verificationStatus": "attributed",
+      "sourceType": "newspaper",
+      "notes": "Wording is the failing axis: Graham's 1946 column has Durocher pointing at the Giants and saying the nice guys are over there in seventh (some reprints say last) place, and the four-word form is a later press condensation; Durocher embraced it, recalling the line in his 1975 memoir as 'Nice guys. Finish last.'",
+      "tags": [
+        "competition",
+        "kindness",
+        "sport",
+        "blunt",
+        "one-liner"
+      ],
+      "addedAt": "2026-11-30T12:00:00Z"
     }
   ]
 }
