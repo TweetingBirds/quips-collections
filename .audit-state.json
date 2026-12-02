@@ -101,11 +101,11 @@
   "cursor": {
     "fileIndex": 61,
     "file": "naruto",
-    "quoteIndex": 4,
-    "note": "naruto naruto-001..naruto-004 done; naruto-005 is next."
+    "quoteIndex": 24,
+    "note": "naruto naruto-001..naruto-024 done; naruto-025 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1763,
+  "totalQuotesAudited": 1783,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -2926,6 +2926,49 @@
         "naruto-002",
         "naruto-003",
         "naruto-004"
+      ]
+    },
+    {
+      "runDate": "2026-12-02",
+      "file": "naruto",
+      "quoteRange": "naruto-005..naruto-024",
+      "count": 20,
+      "passed": 12,
+      "flagged": 8,
+      "flaggedIds": [
+        "naruto-008",
+        "naruto-006",
+        "naruto-009",
+        "naruto-010",
+        "naruto-013",
+        "naruto-015",
+        "naruto-018",
+        "naruto-019"
+      ],
+      "issue": "naruto-008: scene is Jiraiya vs. Orochimaru (ch. 166 / ep. 96, 2004), not a training scene in 2006; dub wording unconfirmed and differs from the official manga. Left for review: naruto-006 Wikiquote dub reads 'Sorry I'm late, I'm afraid I got lost on the path of life.' (ep. 20); naruto-009, naruto-010, naruto-013, naruto-015 'verified' but the line wasn't found in any transcript; naruto-018 Wikiquote dub reads 'I live solely for myself. I love only myself.' (ep. 58, not 60); naruto-019 chapter/episode not confirmed.",
+      "resolution": "naruto-008 fixed in this run's PR (source, date, notes, status attributed); others left for review",
+      "processNote": "Resumed at naruto-005 from open PR #320's cursor (no audit/state- PR open). Fandom wiki returned 402. Sources: naruto-official.com Jiraiya column, Wikiquote Naruto, Wikipedia episode lists.",
+      "auditedIds": [
+        "naruto-005",
+        "naruto-006",
+        "naruto-007",
+        "naruto-008",
+        "naruto-009",
+        "naruto-010",
+        "naruto-011",
+        "naruto-012",
+        "naruto-013",
+        "naruto-014",
+        "naruto-015",
+        "naruto-016",
+        "naruto-017",
+        "naruto-018",
+        "naruto-019",
+        "naruto-020",
+        "naruto-021",
+        "naruto-022",
+        "naruto-023",
+        "naruto-024"
       ]
     }
   ]
