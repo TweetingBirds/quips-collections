@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-11-26T12:00:00Z",
+  "lastUpdated": "2026-12-03T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -1187,7 +1187,7 @@
       "name": "Great Speeches",
       "description": "The lines that changed history, drawn from the world's most powerful addresses.",
       "author": "Quips Editorial",
-      "quoteCount": 39,
+      "quoteCount": 42,
       "previewQuotes": [
         "I have nothing to offer but blood, toil, tears and sweat.",
         "Free at last! Free at last! Thank God Almighty, we are free at last!"
@@ -1198,9 +1198,9 @@
       "iconName": "megaphone.fill",
       "category": "History & Speeches",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-11-07T12:00:00Z",
-      "contentHash": "sha256-d34juoMsg5KyrpNMfPq3CXu8JSWGcXr+g4nJ6VdZS0M=",
-      "bytes": 27820
+      "lastUpdated": "2026-12-03T12:00:00Z",
+      "contentHash": "sha256-pHa9iJZTO4cZ0ccMVGVPPfKNgF74qCfosIo40YGfpS8=",
+      "bytes": 30307
     },
     {
       "id": "founding-fathers",
@@ -1807,7 +1807,7 @@
       "name": "Christmas",
       "description": "Carols, scripture and ghost stories — the words the season keeps returning to.",
       "author": "Quips Editorial",
-      "quoteCount": 29,
+      "quoteCount": 32,
       "previewQuotes": [
         "God bless Us, Every One!",
         "And the Word was made flesh, and dwelt among us"
@@ -1818,9 +1818,9 @@
       "iconName": "tree.fill",
       "category": "Holidays",
       "addedAt": "2026-09-15T12:00:00Z",
-      "lastUpdated": "2026-09-15T12:00:00Z",
-      "contentHash": "sha256-3nwcTJdC8jOQxrTZ9xDKqs1qNPcP4drf9SwCxJuw4Ok=",
-      "bytes": 22426
+      "lastUpdated": "2026-12-03T12:00:00Z",
+      "contentHash": "sha256-ZxzKwwVdvslv7xHqEnGZVyvE/lWvxcwZFVjvu5zIMYY=",
+      "bytes": 24794
     },
     {
       "id": "new-year",

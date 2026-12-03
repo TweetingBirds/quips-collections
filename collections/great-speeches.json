@@ -9,7 +9,7 @@
   "iconName": "megaphone.fill",
   "category": "History & Speeches",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-11-07T12:00:00Z",
+  "lastUpdated": "2026-12-03T12:00:00Z",
   "quotes": [
     {
       "id": "speech-001",
@@ -636,6 +636,56 @@
         "grief",
         "eulogy",
         "mortality"
+      ]
+    },
+    {
+      "id": "speech-040",
+      "content": "And I've looked over. And I've seen the Promised Land. I may not get there with you. But I want you to know tonight, that we, as a people, will get to the promised land!",
+      "authorName": "Martin Luther King Jr.",
+      "source": "\"I've Been to the Mountaintop,\" address at Bishop Charles Mason Temple, Memphis, Tennessee (April 3, 1968)",
+      "quoteDate": "1968-04-03",
+      "verificationStatus": "verified",
+      "sourceType": "speech",
+      "addedAt": "2026-12-03T12:00:00Z",
+      "notes": "King's last speech, given for the striking Memphis sanitation workers the night before he was assassinated; wording confirmed against American Rhetoric's transcript of the recording and the King Institute at Stanford, which quotes the passage from A Call to Conscience.",
+      "tags": [
+        "hope",
+        "mortality",
+        "legacy",
+        "rallying-cry"
+      ]
+    },
+    {
+      "id": "speech-041",
+      "content": "Freedom has many difficulties and democracy is not perfect, but we have never had to put a wall up to keep our people in, to prevent them from leaving us.",
+      "authorName": "John F. Kennedy",
+      "source": "Remarks in the Rudolph Wilde Platz, West Berlin (June 26, 1963)",
+      "quoteDate": "1963-06-26",
+      "verificationStatus": "verified",
+      "sourceType": "speech",
+      "addedAt": "2026-12-03T12:00:00Z",
+      "notes": "Kennedy speaking at West Berlin's city hall less than two years after the Wall went up; wording confirmed against the text in the American Presidency Project at UC Santa Barbara.",
+      "tags": [
+        "freedom",
+        "politics",
+        "defiance"
+      ]
+    },
+    {
+      "id": "speech-042",
+      "content": "All free men, wherever they may live, are citizens of Berlin, and, therefore, as a free man, I take pride in the words \"Ich bin ein Berliner.\"",
+      "authorName": "John F. Kennedy",
+      "source": "Remarks in the Rudolph Wilde Platz, West Berlin (June 26, 1963)",
+      "quoteDate": "1963-06-26",
+      "verificationStatus": "verified",
+      "sourceType": "speech",
+      "addedAt": "2026-12-03T12:00:00Z",
+      "notes": "The closing sentence of the Berlin speech, echoing the 'Ich bin ein Berliner' he had used earlier in it; wording confirmed against the text in the American Presidency Project at UC Santa Barbara.",
+      "tags": [
+        "freedom",
+        "community",
+        "identity",
+        "rallying-cry"
       ]
     }
   ]
