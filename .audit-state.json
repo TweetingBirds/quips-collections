@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 61,
-    "file": "naruto",
-    "quoteIndex": 24,
-    "note": "naruto naruto-001..naruto-024 done; naruto-025 is next."
+    "fileIndex": 62,
+    "file": "new-year",
+    "quoteIndex": 18,
+    "note": "new-year newyear-001..newyear-018 done; newyear-019 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1783,
+  "totalQuotesAudited": 1803,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -2969,6 +2969,43 @@
         "naruto-022",
         "naruto-023",
         "naruto-024"
+      ]
+    },
+    {
+      "runDate": "2026-12-03",
+      "file": "naruto, new-year",
+      "quoteRange": "naruto-025..newyear-018",
+      "count": 20,
+      "passed": 18,
+      "flagged": 2,
+      "flaggedIds": [
+        "naruto-026",
+        "naruto-025"
+      ],
+      "issue": "naruto-026: 'verified' as the official Viz wording, but the text isn't found anywhere; the Viz ch. 241 creed reads differently. naruto-025: ep. 246 is Kushina's episode; Minato line not confirmed.",
+      "resolution": "naruto-026 set to unverified with corrected notes in this run's PR; naruto-025 left for review",
+      "processNote": "Resumed from open PR #321's cursor (no audit/state- PR open).",
+      "auditedIds": [
+        "naruto-025",
+        "naruto-026",
+        "newyear-001",
+        "newyear-002",
+        "newyear-003",
+        "newyear-004",
+        "newyear-005",
+        "newyear-006",
+        "newyear-007",
+        "newyear-008",
+        "newyear-009",
+        "newyear-010",
+        "newyear-011",
+        "newyear-012",
+        "newyear-013",
+        "newyear-014",
+        "newyear-015",
+        "newyear-016",
+        "newyear-017",
+        "newyear-018"
       ]
     }
   ]
