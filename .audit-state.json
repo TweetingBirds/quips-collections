@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 62,
-    "file": "new-year",
-    "quoteIndex": 18,
-    "note": "new-year newyear-001..newyear-018 done; newyear-019 is next."
+    "fileIndex": 63,
+    "file": "on-leadership",
+    "quoteIndex": 8,
+    "note": "on-leadership ldr-001..ldr-008 done; ldr-009 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1803,
+  "totalQuotesAudited": 1823,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3006,6 +3006,46 @@
         "newyear-016",
         "newyear-017",
         "newyear-018"
+      ]
+    },
+    {
+      "runDate": "2026-12-04",
+      "file": "new-year, on-leadership",
+      "quoteRange": "newyear-019..ldr-008",
+      "count": 20,
+      "passed": 15,
+      "flagged": 5,
+      "flaggedIds": [
+        "newyear-027",
+        "newyear-022",
+        "ldr-005",
+        "ldr-006",
+        "ldr-008"
+      ],
+      "issue": "newyear-027: quoteDate 1911 (Calendar reprint) for a 1 Jan 1904 Daily News essay. newyear-022: unverified, but Gaiman's 2011 post quotes the wording verbatim. ldr-005: from Herding Cats (1997) p. 163, not On Becoming a Leader, and a sentence was dropped. ldr-006: text is a condensation of the chapter subtitle. ldr-008: dropped 'them'.",
+      "resolution": "all five fixed in this run's PR",
+      "processNote": "Resumed from open PR #322's cursor (no audit/state- PR open).",
+      "auditedIds": [
+        "newyear-019",
+        "newyear-020",
+        "newyear-021",
+        "newyear-022",
+        "newyear-023",
+        "newyear-024",
+        "newyear-025",
+        "newyear-026",
+        "newyear-027",
+        "newyear-028",
+        "newyear-029",
+        "newyear-030",
+        "ldr-001",
+        "ldr-002",
+        "ldr-003",
+        "ldr-004",
+        "ldr-005",
+        "ldr-006",
+        "ldr-007",
+        "ldr-008"
       ]
     }
   ]
