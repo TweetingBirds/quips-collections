@@ -1387,7 +1387,7 @@
       "name": "One-Liners",
       "description": "Rapier wit in a single sentence, from the sharpest tongues in comedy and letters.",
       "author": "Quips Editorial",
-      "quoteCount": 31,
+      "quoteCount": 32,
       "previewQuotes": [
         "Take my wife... please.",
         "What fresh hell can this be?"
@@ -1398,9 +1398,9 @@
       "iconName": "text.bubble.fill",
       "category": "Comedy",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-11-02T12:00:00Z",
-      "contentHash": "sha256-ubEflltLGNCm1DvItdsHeCQp+Rd2mIe0UGKuJlMpfT4=",
-      "bytes": 18518
+      "lastUpdated": "2026-11-30T12:00:00Z",
+      "contentHash": "sha256-XpnzEociFeFohfY3ixpfIJiQzqd/PAt7smgo4XOA3nk=",
+      "bytes": 19599
     },
     {
       "id": "mark-twain-wit",
