@@ -9,7 +9,7 @@
   "iconName": "text.bubble.fill",
   "category": "Comedy",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-11-02T12:00:00Z",
+  "lastUpdated": "2026-11-30T12:00:00Z",
   "quotes": [
     {
       "id": "oneliner-001",
@@ -504,6 +504,23 @@
         "advice"
       ],
       "addedAt": "2026-11-02T12:00:00Z"
+    },
+    {
+      "id": "oneliner-032",
+      "content": "There are three kinds of lies: lies, damned lies, and statistics.",
+      "authorName": "Unknown (popularized by Mark Twain, who credited Benjamin Disraeli)",
+      "source": "Mark Twain, \"Chapters from My Autobiography—XX,\" The North American Review, July 5, 1907, p. 471, where Twain gives it as \"the remark attributed to Disraeli\"",
+      "quoteDate": "1907-07-05",
+      "verificationStatus": "unverified",
+      "sourceType": "magazine",
+      "notes": "Attribution is the failing axis: the wording is exact in Twain's 1907 North American Review installment, but Twain credits Disraeli rather than claiming it, no Disraeli source is known, and the earliest Disraeli credit Quote Investigator found is from 1895, fourteen years after his death; Balfour used 'lies, damned lies, and statistics' in 1892 and 'three kinds of falsehood ... statistics' is in print by 1891.",
+      "tags": [
+        "truth",
+        "honesty",
+        "aphorism",
+        "one-liner"
+      ],
+      "addedAt": "2026-11-30T12:00:00Z"
     }
   ]
 }
