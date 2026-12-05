@@ -9,7 +9,7 @@
   "iconName": "paintbrush.fill",
   "category": "Creativity",
   "addedAt": "2026-06-27T20:29:50Z",
-  "lastUpdated": "2026-11-23T12:00:00Z",
+  "lastUpdated": "2026-11-30T12:00:00Z",
   "quotes": [
     {
       "id": "cm-001",
@@ -608,6 +608,22 @@
         "aphorism"
       ],
       "addedAt": "2026-11-23T12:00:00Z"
+    },
+    {
+      "id": "cm-038",
+      "content": "Simplicity is the ultimate sophistication.",
+      "authorName": "Anonymous (widely but wrongly attributed to Leonardo da Vinci)",
+      "source": "Earliest known close form: Clare Boothe Brokaw (Clare Boothe Luce), Stuffed Shirts (1931), p. 239, \"the height of sophistication is simplicity\"; the exact wording is in print by 1952 and headlined Apple's 1977 Apple II brochure",
+      "quoteDate": "1952-10-05",
+      "verificationStatus": "unverified",
+      "sourceType": "newspaper",
+      "notes": "Attribution is the failing axis: no source in Leonardo's writings is known, and the earliest Leonardo credit Quote Investigator found is a Campari advertising insert in The New Yorker of July 31, 2000; the exact wording appears in Elizabeth Hillyer's column in the Peoria Sunday Journal-Star of October 5, 1952, as reported by Quote Investigator (the 1931 and 1952 publications were not consulted).",
+      "tags": [
+        "simplicity",
+        "craft",
+        "aphorism"
+      ],
+      "addedAt": "2026-11-30T12:00:00Z"
     }
   ]
 }
