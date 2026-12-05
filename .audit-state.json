@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 63,
-    "file": "on-leadership",
-    "quoteIndex": 8,
-    "note": "on-leadership ldr-001..ldr-008 done; ldr-009 is next."
+    "fileIndex": 64,
+    "file": "one-liners",
+    "quoteIndex": 0,
+    "note": "on-leadership complete; one-liners oneliner-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1823,
+  "totalQuotesAudited": 1845,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3046,6 +3046,44 @@
         "ldr-006",
         "ldr-007",
         "ldr-008"
+      ]
+    },
+    {
+      "runDate": "2026-12-05",
+      "file": "on-leadership",
+      "quoteRange": "ldr-009..ldr-030",
+      "count": 22,
+      "passed": 21,
+      "flagged": 1,
+      "flaggedIds": [
+        "ldr-022"
+      ],
+      "issue": "ldr-022: not in the cited Forbes India interview (Dec 5, 2013); no primary source found, earliest is a Nov 2013 India TV quote list.",
+      "resolution": "ldr-022 marked unverified and re-sourced in this run's PR",
+      "processNote": "Resumed from open PR #324's cursor (no audit/state- PR open).",
+      "auditedIds": [
+        "ldr-009",
+        "ldr-010",
+        "ldr-011",
+        "ldr-012",
+        "ldr-013",
+        "ldr-014",
+        "ldr-015",
+        "ldr-016",
+        "ldr-017",
+        "ldr-018",
+        "ldr-019",
+        "ldr-020",
+        "ldr-021",
+        "ldr-022",
+        "ldr-023",
+        "ldr-024",
+        "ldr-025",
+        "ldr-026",
+        "ldr-027",
+        "ldr-028",
+        "ldr-029",
+        "ldr-030"
       ]
     }
   ]
