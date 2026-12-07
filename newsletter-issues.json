@@ -451,5 +451,15 @@
     "sentAt": null,
     "quoteId": "cm-038",
     "notes": "Nothing in Leonardo's writings matches it, and the first Leonardo credit Quote Investigator found is a Campari advertising insert in The New Yorker in 2000. Clare Boothe Luce wrote 'the height of sophistication is simplicity' in Stuffed Shirts (1931), the exact wording is in a 1952 newspaper column, William Gaddis used it in The Recognitions (1955), and Apple put it on the cover of its 1977 Apple II brochure."
+  },
+  {
+    "slug": "bacon",
+    "quote": "For knowledge itself is power.",
+    "attribution": "Francis Bacon, Meditationes Sacrae (1597) (translated from the Latin; the exact phrase \"scientia potentia est\" is Thomas Hobbes's, 1668)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "sci-038",
+    "notes": "Bacon wrote 'nam et ipsa scientia potestas est' in 1597 as a parenthesis in 'De Haeresibus,' an argument about heretics who credit God with more knowledge than power, so the knowledge he meant was God's. Thomas Hobbes, who worked for Bacon around 1620, wrote the exact 'Scientia potentia est' in the 1668 Latin Leviathan and added 'sed parva,' but small; Bacon's own claim about human knowledge is Novum Organum I.3 (1620)."
   }
 ]
