@@ -7,7 +7,7 @@
       "name": "Daily Inspiration",
       "description": "Start your day with motivational quotes from visionary leaders and thinkers.",
       "author": "Quips Editorial",
-      "quoteCount": 34,
+      "quoteCount": 35,
       "previewQuotes": [
         "The only way to do great work is to love what you do.",
         "You miss 100% of the shots you don't take."
@@ -18,9 +18,9 @@
       "iconName": "sunrise.fill",
       "category": "Inspiration",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-11-09T12:00:00Z",
-      "contentHash": "sha256-ryl/owiPGSJNQpUeVWIhU1xEnQ9SejOupuixx3JEsOk=",
-      "bytes": 25220
+      "lastUpdated": "2026-12-07T12:00:00Z",
+      "contentHash": "sha256-ECtkzFQbmLBqV/LXQW85cnqU1/SAeTXpkCfH81bbi14=",
+      "bytes": 26385
     },
     {
       "id": "grit-perseverance",

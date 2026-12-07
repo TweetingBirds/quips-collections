@@ -471,5 +471,15 @@
     "sentAt": null,
     "quoteId": "sci-038",
     "notes": "Bacon wrote 'nam et ipsa scientia potestas est' in 1597 as a parenthesis in 'De Haeresibus,' an argument about heretics who credit God with more knowledge than power, so the knowledge he meant was God's. Thomas Hobbes, who worked for Bacon around 1620, wrote the exact 'Scientia potentia est' in the 1668 Latin Leviathan and added 'sed parva,' but small; Bacon's own claim about human knowledge is Novum Organum I.3 (1620)."
+  },
+  {
+    "slug": "heraclitus",
+    "quote": "Change is the only constant.",
+    "attribution": "Misattributed to Heraclitus (a modern English formula, found from 1909)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "di-035",
+    "notes": "No surviving fragment of Heraclitus says anything like it; 'you cannot step twice into the same stream' is Plato's paraphrase in the Cratylus, and the fragment the SEP treats as genuine (B12) says the rivers stay the same while other and other waters flow. The 'only constant' phrasing appears in a 1909 English translation of Tilmann Pesch and in Popular Astronomy in 1911, and the earliest Heraclitus credit found is in The Nation's Schools, January 1949."
   }
 ]
