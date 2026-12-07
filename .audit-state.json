@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 64,
-    "file": "one-liners",
-    "quoteIndex": 20,
-    "note": "one-liners oneliner-021 is next."
+    "fileIndex": 65,
+    "file": "one-piece",
+    "quoteIndex": 8,
+    "note": "one-liners complete; one-piece onepiece-009 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1865,
+  "totalQuotesAudited": 1885,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3121,6 +3121,43 @@
         "oneliner-018",
         "oneliner-019",
         "oneliner-020"
+      ]
+    },
+    {
+      "runDate": "2026-12-07",
+      "file": "one-liners, one-piece",
+      "quoteRange": "oneliner-021..oneliner-032, onepiece-001..onepiece-008",
+      "count": 20,
+      "passed": 18,
+      "flagged": 2,
+      "flaggedIds": [
+        "oneliner-029",
+        "onepiece-008"
+      ],
+      "issue": "oneliner-029: extra comma after 'thing' vs the Bantam text. onepiece-008: notes gave manga ch. 93; the plea is ch. 81.",
+      "resolution": "both fixed in this run's PR",
+      "processNote": "Started at oneliner-021 because open PR #327 already covers oneliner-001..020.",
+      "auditedIds": [
+        "oneliner-021",
+        "oneliner-022",
+        "oneliner-023",
+        "oneliner-024",
+        "oneliner-025",
+        "oneliner-026",
+        "oneliner-027",
+        "oneliner-028",
+        "oneliner-029",
+        "oneliner-030",
+        "oneliner-031",
+        "oneliner-032",
+        "onepiece-001",
+        "onepiece-002",
+        "onepiece-003",
+        "onepiece-004",
+        "onepiece-005",
+        "onepiece-006",
+        "onepiece-007",
+        "onepiece-008"
       ]
     }
   ]

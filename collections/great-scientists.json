@@ -9,7 +9,7 @@
   "iconName": "atom",
   "category": "Science",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-11-09T12:00:00Z",
+  "lastUpdated": "2026-12-07T12:00:00Z",
   "quotes": [
     {
       "id": "sci-001",
@@ -603,6 +603,23 @@
         "advice"
       ],
       "addedAt": "2026-11-09T12:00:00Z"
+    },
+    {
+      "id": "sci-038",
+      "content": "For knowledge itself is power.",
+      "authorName": "Francis Bacon",
+      "source": "Meditationes Sacrae (1597), \"De Haeresibus\" (\"Of Heresies\"): \"nam et ipsa scientia potestas est\"; English as printed in The Works of Francis Bacon, ed. Spedding, Ellis and Heath, vol. XIV (Boston: Houghton, Mifflin), p. 95",
+      "sourceType": "book",
+      "quoteDate": "1597",
+      "verificationStatus": "verified",
+      "notes": "The original of 'knowledge is power,' a parenthesis in an argument about heresy, where the knowledge meant is God's: Bacon faults those who give 'a wider range to the knowledge of God than to his power,' since knowing is itself one of God's powers. The exact phrase 'scientia potentia est' first appears in Thomas Hobbes's Latin Leviathan (1668), followed by 'sed parva' ('but small'); Bacon's own claim about human knowledge is Novum Organum I.3 (1620), 'Human knowledge and human power meet in one.' Latin and English checked against the OCR text of the Spedding edition's scan.",
+      "tags": [
+        "power",
+        "learning",
+        "aphorism",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-07T12:00:00Z"
     }
   ]
 }

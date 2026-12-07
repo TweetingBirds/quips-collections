@@ -1287,7 +1287,7 @@
       "name": "Great Scientists",
       "description": "Curiosity, doubt, and discovery in the words of history's great scientific minds.",
       "author": "Quips Editorial",
-      "quoteCount": 37,
+      "quoteCount": 38,
       "previewQuotes": [
         "The secret is comprised in three words—Work, Finish, Publish.",
         "I think I can safely say that nobody understands quantum mechanics."
@@ -1298,9 +1298,9 @@
       "iconName": "atom",
       "category": "Science",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-11-09T12:00:00Z",
-      "contentHash": "sha256-gpgFXxuAPqXYRDYpZAcPpIkh7UH5dwQo7w/1sHQboH4=",
-      "bytes": 27334
+      "lastUpdated": "2026-12-07T12:00:00Z",
+      "contentHash": "sha256-HBOoqCIu/t0K4sNDNj1iom+0Jk6JCMcc6Rm4npRUkbc=",
+      "bytes": 28542
     },
     {
       "id": "curiosity-discovery",
@@ -1399,8 +1399,8 @@
       "category": "Comedy",
       "addedAt": "2026-07-01T12:47:46Z",
       "lastUpdated": "2026-11-30T12:00:00Z",
-      "contentHash": "sha256-NQK9Yp//I0cl+or3e0Et9jtzRf0U8EOkWE8BSAnJ5gc=",
-      "bytes": 19940
+      "contentHash": "sha256-QS8p4uucCT/+XekfgV/8+c4HBwrR1tm1XFzxZrlQ2S4=",
+      "bytes": 19994
     },
     {
       "id": "mark-twain-wit",
@@ -1619,8 +1619,8 @@
       "category": "Anime & Manga",
       "addedAt": "2026-07-01T12:47:46Z",
       "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-Kvpi10Wh5ppCiLW9VRsZXzRAsNvX1vp2CDwltdTZZN8=",
-      "bytes": 16842
+      "contentHash": "sha256-RmnHYE+GZdoKwkqzfQA7k6cYqM8sqQ/FINAQnaSILoI=",
+      "bytes": 16853
     },
     {
       "id": "iconic-game-lines",
