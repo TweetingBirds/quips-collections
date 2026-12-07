@@ -407,7 +407,7 @@
       "name": "Resilience & Grit",
       "description": "Words for the hard days — on enduring adversity, bouncing back, and finding strength in the struggle.",
       "author": "Quips Editorial",
-      "quoteCount": 30,
+      "quoteCount": 31,
       "previewQuotes": [
         "What does not kill me makes me stronger.",
         "Fall seven times, stand up eight."
@@ -418,9 +418,9 @@
       "iconName": "mountain.2.fill",
       "category": "Wellness",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-10-20T12:00:00Z",
-      "contentHash": "sha256-lgVvwwFrRH0R4hXCgnqUldNvrTTN2eeteQyuCCA3Rfo=",
-      "bytes": 19339
+      "lastUpdated": "2026-12-07T12:00:00Z",
+      "contentHash": "sha256-XFmYdl6T4YgoQ771iolH7Fno7Sj/mZyPj+4OOa1VaAg=",
+      "bytes": 20323
     },
     {
       "id": "self-compassion",
@@ -1399,8 +1399,8 @@
       "category": "Comedy",
       "addedAt": "2026-07-01T12:47:46Z",
       "lastUpdated": "2026-11-30T12:00:00Z",
-      "contentHash": "sha256-XpnzEociFeFohfY3ixpfIJiQzqd/PAt7smgo4XOA3nk=",
-      "bytes": 19599
+      "contentHash": "sha256-NQK9Yp//I0cl+or3e0Et9jtzRf0U8EOkWE8BSAnJ5gc=",
+      "bytes": 19940
     },
     {
       "id": "mark-twain-wit",
