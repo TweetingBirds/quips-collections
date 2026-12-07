@@ -101,11 +101,11 @@
   "cursor": {
     "fileIndex": 64,
     "file": "one-liners",
-    "quoteIndex": 0,
-    "note": "on-leadership complete; one-liners oneliner-001 is next."
+    "quoteIndex": 20,
+    "note": "one-liners oneliner-021 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1845,
+  "totalQuotesAudited": 1865,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3084,6 +3084,43 @@
         "ldr-028",
         "ldr-029",
         "ldr-030"
+      ]
+    },
+    {
+      "runDate": "2026-12-06",
+      "file": "one-liners",
+      "quoteRange": "oneliner-001..oneliner-020",
+      "count": 20,
+      "passed": 17,
+      "flagged": 3,
+      "flaggedIds": [
+        "oneliner-001",
+        "oneliner-009",
+        "oneliner-010"
+      ],
+      "issue": "oneliner-001: 'people like me' is Rosten's 1950 wording, not Groucho and Me's. oneliner-009: text matched no source; Time (Feb 19, 1934) printed different wording. oneliner-010: notes claimed an Algonquin game and c. 1925, unsupported by Keats.",
+      "resolution": "all three fixed in this run's PR",
+      "auditedIds": [
+        "oneliner-001",
+        "oneliner-002",
+        "oneliner-003",
+        "oneliner-004",
+        "oneliner-005",
+        "oneliner-006",
+        "oneliner-007",
+        "oneliner-008",
+        "oneliner-009",
+        "oneliner-010",
+        "oneliner-011",
+        "oneliner-012",
+        "oneliner-013",
+        "oneliner-014",
+        "oneliner-015",
+        "oneliner-016",
+        "oneliner-017",
+        "oneliner-018",
+        "oneliner-019",
+        "oneliner-020"
       ]
     }
   ]

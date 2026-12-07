@@ -9,7 +9,7 @@
   "iconName": "mountain.2.fill",
   "category": "Wellness",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-10-20T12:00:00Z",
+  "lastUpdated": "2026-12-07T12:00:00Z",
   "quotes": [
     {
       "id": "res-001",
@@ -499,6 +499,23 @@
         "advice"
       ],
       "addedAt": "2026-09-21T12:00:00Z"
+    },
+    {
+      "id": "res-031",
+      "content": "Living well is the best revenge.",
+      "authorName": "Proverb (collected by George Herbert)",
+      "source": "Outlandish Proverbs, Selected by Mr. G. H. (London: Humphrey Blunden, 1640), No. 524; reprinted in Jacula Prudentum (1651)",
+      "sourceType": "book",
+      "quoteDate": "1640",
+      "verificationStatus": "folk-wisdom",
+      "notes": "A proverb, not Herbert's own line: it is No. 524 of the 1,032 sayings in his posthumous 1640 collection, most of which have French, Italian or Spanish origins or equivalents, and no earlier source or foreign original is known; the 'old Spanish proverb' label comes from Gerald Murphy, quoted in Calvin Tomkins's 1962 New Yorker profile, and the Talmud attribution has no basis. Wording checked against the OCR text of the 1640 scan.",
+      "tags": [
+        "anger",
+        "happiness",
+        "aphorism",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-07T12:00:00Z"
     }
   ]
 }
