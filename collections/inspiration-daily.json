@@ -9,7 +9,7 @@
   "iconName": "sunrise.fill",
   "category": "Inspiration",
   "addedAt": "2026-06-27T20:29:50Z",
-  "lastUpdated": "2026-11-09T12:00:00Z",
+  "lastUpdated": "2026-12-07T12:00:00Z",
   "quotes": [
     {
       "id": "di-001",
@@ -559,6 +559,23 @@
         "wit"
       ],
       "addedAt": "2026-11-09T12:00:00Z"
+    },
+    {
+      "id": "di-035",
+      "content": "Change is the only constant.",
+      "authorName": "Unknown (often misattributed to Heraclitus)",
+      "source": "Modern English formula; early forms: Tilmann Pesch, The Christian Philosophy of Life, trans. M. C. M'Laren (Sands, 1909), \"Change is the only constant element in life\"; credited to Heraclitus by Willard B. Spalding, The Nation's Schools (January 1949)",
+      "sourceType": "unspecified",
+      "quoteDate": "c. 1909",
+      "verificationStatus": "unverified",
+      "notes": "Attribution is the failing axis: nothing like it is among Heraclitus's surviving fragments, the river saying comes to us as Plato's paraphrase (Cratylus 402a), and the fragment scholars trust (B12) says the rivers stay the same while other and other waters flow; the 'only constant' phrasing is found from 1909 (a translation of Pesch) and 1911 (Popular Astronomy), and the earliest Heraclitus credit found is Spalding's 1949 article, all via Internet Archive full-text search, so earlier uses may exist.",
+      "tags": [
+        "change",
+        "impermanence",
+        "aphorism",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-07T12:00:00Z"
     }
   ]
 }
