@@ -13,13 +13,13 @@
   "quotes": [
     {
       "id": "oneliner-001",
-      "content": "Please accept my resignation. I don't want to belong to any club that will accept people like me as a member.",
+      "content": "Please accept my resignation. I don't want to belong to any club that will accept me as a member.",
       "authorName": "Groucho Marx",
       "source": "Groucho and Me (memoir, 1959)",
       "quoteDate": "1959",
       "verificationStatus": "verified",
       "sourceType": "book",
-      "notes": "The wording of Groucho's resignation telegram as he recounts it in his autobiography; the shorter 'have me as a member' variant appears in The Groucho Letters (1967).",
+      "notes": "The telegram as Groucho gives it in Groucho and Me (ch. 24), where he sets the story at a fictional 'Delaney Club'. The 'people like me as members' wording is Leo Rosten's, from a 1950 Look profile; 1949 columns report a real resignation from the Friars Club.",
       "tags": [
         "humility",
         "community",
@@ -141,13 +141,13 @@
     },
     {
       "id": "oneliner-009",
-      "content": "She ran the whole gamut of emotions from A to B.",
+      "content": "Let's go back and see Katharine Hepburn run the gamut of human emotion from A to B.",
       "authorName": "Dorothy Parker",
       "source": "Reported in Time magazine (Feb. 19, 1934)",
       "quoteDate": "1934",
       "verificationStatus": "verified",
       "sourceType": "magazine",
-      "notes": "Parker's verdict on Katharine Hepburn in the play The Lake, spoken at intermission and printed by Time as 'run the gamut of human emotion from A to B.'",
+      "notes": "Parker's remark at an intermission of the play The Lake, as Time printed it ('Well, let's go back and see…'). 'She ran the whole gamut of emotions from A to B' is a later newspaper paraphrase; Parker's written review of the play doesn't contain the line.",
       "tags": [
         "craft",
         "wit",
@@ -160,10 +160,10 @@
       "content": "You can lead a horticulture, but you can't make her think.",
       "authorName": "Dorothy Parker",
       "source": "You Might as Well Live: The Life and Times of Dorothy Parker (John Keats, 1970)",
-      "quoteDate": "c. 1925",
+      "quoteDate": "c. 1935",
       "verificationStatus": "verified",
       "sourceType": "book",
-      "notes": "Parker's pun answer during an Algonquin Round Table word game, recorded in Keats's biography.",
+      "notes": "Parker's instant answer when challenged to use 'horticulture' in a sentence, recorded in Keats's biography. A Walter Winchell column of March 1, 1935 alludes to her horticulture sentence, the earliest trace found.",
       "tags": [
         "ignorance",
         "language",
