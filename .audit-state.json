@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 65,
-    "file": "one-piece",
-    "quoteIndex": 8,
-    "note": "one-liners complete; one-piece onepiece-009 is next."
+    "fileIndex": 66,
+    "file": "oscar-wilde",
+    "quoteIndex": 24,
+    "note": "oscar-wilde wilde-025 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1885,
+  "totalQuotesAudited": 1927,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3158,6 +3158,84 @@
         "onepiece-006",
         "onepiece-007",
         "onepiece-008"
+      ]
+    },
+    {
+      "runDate": "2026-12-08",
+      "file": "one-piece, oscar-wilde",
+      "quoteRange": "onepiece-009..onepiece-026, wilde-001..wilde-002",
+      "count": 20,
+      "passed": 16,
+      "flagged": 4,
+      "flaggedIds": [
+        "onepiece-015",
+        "onepiece-019",
+        "onepiece-022",
+        "onepiece-023"
+      ],
+      "issue": "onepiece-015: ch. 574 should be ch. 590. onepiece-019: Marineford 2009 should be ch. 434 (2007). onepiece-022: ch. 432 should be ch. 90 (1999). onepiece-023: ch. 879 unsupported, so now unverified.",
+      "resolution": "all four fixed in this run's PR",
+      "auditedIds": [
+        "onepiece-009",
+        "onepiece-010",
+        "onepiece-011",
+        "onepiece-012",
+        "onepiece-013",
+        "onepiece-014",
+        "onepiece-015",
+        "onepiece-016",
+        "onepiece-017",
+        "onepiece-018",
+        "onepiece-019",
+        "onepiece-020",
+        "onepiece-021",
+        "onepiece-022",
+        "onepiece-023",
+        "onepiece-024",
+        "onepiece-025",
+        "onepiece-026",
+        "wilde-001",
+        "wilde-002"
+      ]
+    },
+    {
+      "runDate": "2026-12-09",
+      "file": "oscar-wilde",
+      "quoteRange": "wilde-003..wilde-024",
+      "count": 22,
+      "passed": 19,
+      "flagged": 3,
+      "flaggedIds": [
+        "wilde-008",
+        "wilde-009",
+        "wilde-017"
+      ],
+      "issue": "Wrong act in notes: wilde-008 and wilde-009 are Earnest Act I (not III, II); wilde-017 is Lady Windermere's Fan Act I (not II).",
+      "resolution": "all three fixed in this run's PR",
+      "processNote": "Started at wilde-003 because open PR #332 already covers through wilde-002.",
+      "auditedIds": [
+        "wilde-003",
+        "wilde-004",
+        "wilde-005",
+        "wilde-006",
+        "wilde-007",
+        "wilde-008",
+        "wilde-009",
+        "wilde-010",
+        "wilde-011",
+        "wilde-012",
+        "wilde-013",
+        "wilde-014",
+        "wilde-015",
+        "wilde-016",
+        "wilde-017",
+        "wilde-018",
+        "wilde-019",
+        "wilde-020",
+        "wilde-021",
+        "wilde-022",
+        "wilde-023",
+        "wilde-024"
       ]
     }
   ]
