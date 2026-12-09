@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 65,
-    "file": "one-piece",
-    "quoteIndex": 8,
-    "note": "one-liners complete; one-piece onepiece-009 is next."
+    "fileIndex": 66,
+    "file": "oscar-wilde",
+    "quoteIndex": 2,
+    "note": "one-piece complete; oscar-wilde wilde-003 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1885,
+  "totalQuotesAudited": 1905,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3158,6 +3158,44 @@
         "onepiece-006",
         "onepiece-007",
         "onepiece-008"
+      ]
+    },
+    {
+      "runDate": "2026-12-08",
+      "file": "one-piece, oscar-wilde",
+      "quoteRange": "onepiece-009..onepiece-026, wilde-001..wilde-002",
+      "count": 20,
+      "passed": 16,
+      "flagged": 4,
+      "flaggedIds": [
+        "onepiece-015",
+        "onepiece-019",
+        "onepiece-022",
+        "onepiece-023"
+      ],
+      "issue": "onepiece-015: ch. 574 should be ch. 590. onepiece-019: Marineford 2009 should be ch. 434 (2007). onepiece-022: ch. 432 should be ch. 90 (1999). onepiece-023: ch. 879 unsupported, so now unverified.",
+      "resolution": "all four fixed in this run's PR",
+      "auditedIds": [
+        "onepiece-009",
+        "onepiece-010",
+        "onepiece-011",
+        "onepiece-012",
+        "onepiece-013",
+        "onepiece-014",
+        "onepiece-015",
+        "onepiece-016",
+        "onepiece-017",
+        "onepiece-018",
+        "onepiece-019",
+        "onepiece-020",
+        "onepiece-021",
+        "onepiece-022",
+        "onepiece-023",
+        "onepiece-024",
+        "onepiece-025",
+        "onepiece-026",
+        "wilde-001",
+        "wilde-002"
       ]
     }
   ]
