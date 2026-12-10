@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-07T12:00:00Z",
+  "lastUpdated": "2026-12-10T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -647,7 +647,7 @@
       "name": "Sci-Fi Screen",
       "description": "Memorable quotes from science fiction movies and television that shaped our imagination.",
       "author": "Quips Editorial",
-      "quoteCount": 47,
+      "quoteCount": 56,
       "previewQuotes": [
         "May the Force be with you.",
         "Live long and prosper."
@@ -658,9 +658,9 @@
       "iconName": "sparkles",
       "category": "Movies",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-07-04T12:00:00Z",
-      "contentHash": "sha256-U12A7pHsg+jvdkeP3edJCNsD5FPNfrIt/Ur1j5OT5U4=",
-      "bytes": 23206
+      "lastUpdated": "2026-12-10T12:00:00Z",
+      "contentHash": "sha256-kW76QDYxYHp/97Rym1uLDhYn+PFdW3TRuO42Gf9sXUM=",
+      "bytes": 29805
     },
     {
       "id": "star-wars",
