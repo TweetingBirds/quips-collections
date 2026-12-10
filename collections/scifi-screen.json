@@ -9,7 +9,7 @@
   "iconName": "sparkles",
   "category": "Movies",
   "addedAt": "2026-06-27T20:29:50Z",
-  "lastUpdated": "2026-07-24T12:00:00Z",
+  "lastUpdated": "2026-12-10T12:00:00Z",
   "quotes": [
     {
       "id": "scifi-001",
@@ -667,6 +667,142 @@
         "questions"
       ],
       "addedAt": "2026-07-05T03:48:30Z"
+    },
+    {
+      "id": "scifi-048",
+      "content": "I must not fear. Fear is the mind-killer. Fear is the little-death that brings total obliteration. I will face my fear. I will permit it to pass over me and through me. And when it has gone past I will turn the inner eye to see its path. Where the fear has gone there will be nothing. Only I will remain.",
+      "authorName": "Frank Herbert",
+      "source": "Dune, Book One (1965)",
+      "sourceType": "book",
+      "quoteDate": "1965",
+      "verificationStatus": "verified",
+      "notes": "The Bene Gesserit Litany Against Fear, which Paul recites during the gom jabbar test in the novel's first chapter; wording confirmed against LitCharts (p. 12) and Wikiquote's Dune page.",
+      "tags": [
+        "fear",
+        "courage",
+        "self-control"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-049",
+      "content": "A beginning is the time for taking the most delicate care that the balances are correct. This every sister of the Bene Gesserit knows.",
+      "authorName": "Frank Herbert",
+      "source": "Dune, Book One epigraph (1965)",
+      "sourceType": "book",
+      "quoteDate": "1965",
+      "verificationStatus": "verified",
+      "notes": "The novel's opening lines, which Herbert credits in-story to \"Manual of Muad'Dib\" by the Princess Irulan; wording confirmed against Wikiquote's Dune page, and Lynch's 1984 film paraphrases it as \"A beginning is a very delicate time.\"",
+      "tags": [
+        "beginnings",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-050",
+      "content": "Power over Spice is power over all.",
+      "authorName": "Opening title card (Denis Villeneuve and Jon Spaihts)",
+      "source": "Dune: Part Two (2024)",
+      "sourceType": "movie",
+      "quoteDate": "2024-03-01",
+      "verificationStatus": "verified",
+      "notes": "The epigraph on the screenplay's first page, shown before the film opens. Wording and speaker confirmed in the Dune: Part Two screenplay by Denis Villeneuve and Jon Spaihts, released for awards consideration in December 2024 (Deadline, \"Read the Screenplay\"). The often-quoted \"He who controls the spice controls the universe\" is not this line.",
+      "tags": [
+        "power",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-051",
+      "content": "This is only the beginning.",
+      "authorName": "Chani (Zendaya)",
+      "source": "Dune (2021)",
+      "sourceType": "movie",
+      "quoteDate": "2021-10-22",
+      "verificationStatus": "verified",
+      "notes": "The film's last line, as Chani leads Paul and Jessica into the deep desert. Wording and speaker confirmed in the Dune (2021) Final Shooting Draft (Spaihts, Villeneuve and Roth, June 19, 2020 Salmon Revisions), which Warner Bros posted for awards consideration.",
+      "tags": [
+        "beginnings",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-052",
+      "content": "Bless the Maker and His Water. Bless the coming and going of Him. May His passage cleanse the world and keep the world for His people.",
+      "authorName": "Liet Kynes (Sharon Duncan-Brewster)",
+      "source": "Dune (2021)",
+      "sourceType": "movie",
+      "quoteDate": "2021-10-22",
+      "verificationStatus": "verified",
+      "notes": "Kynes's Fremen blessing as a sandworm approaches the spice harvester; the novel's version reads \"Bless the Maker and all His Water.\" Wording and speaker confirmed in the Dune (2021) Final Shooting Draft (Spaihts, Villeneuve and Roth, June 19, 2020 Salmon Revisions), which Warner Bros posted for awards consideration.",
+      "tags": [
+        "prayer",
+        "nature",
+        "blessing"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-053",
+      "content": "May thy knife chip and shatter.",
+      "authorName": "Paul Atreides (Timothee Chalamet)",
+      "source": "Dune: Part Two (2024)",
+      "sourceType": "movie",
+      "quoteDate": "2024-03-01",
+      "verificationStatus": "verified",
+      "notes": "The ritual words before Paul's duel with Feyd-Rautha, who answers with the same line. Wording and speaker confirmed in the Dune: Part Two screenplay by Denis Villeneuve and Jon Spaihts, released for awards consideration in December 2024 (Deadline, \"Read the Screenplay\").",
+      "tags": [
+        "war",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-054",
+      "content": "I will love you as long as I breathe.",
+      "authorName": "Paul Atreides (Timothee Chalamet)",
+      "source": "Dune: Part Two (2024)",
+      "sourceType": "movie",
+      "quoteDate": "2024-03-01",
+      "verificationStatus": "verified",
+      "notes": "Paul to Chani before he drinks the Water of Life. Wording and speaker confirmed in the Dune: Part Two screenplay by Denis Villeneuve and Jon Spaihts, released for awards consideration in December 2024 (Deadline, \"Read the Screenplay\").",
+      "tags": [
+        "love",
+        "loyalty",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-055",
+      "content": "This prophecy is how they enslave us!",
+      "authorName": "Chani (Zendaya)",
+      "source": "Dune: Part Two (2024)",
+      "sourceType": "movie",
+      "quoteDate": "2024-03-01",
+      "verificationStatus": "verified",
+      "notes": "Chani's outburst in the war council as the Fremen turn to Paul as the Lisan al-Gaib; the line breaks off as she continues \"How they dominate -\". Wording and speaker confirmed in the Dune: Part Two screenplay by Denis Villeneuve and Jon Spaihts, released for awards consideration in December 2024 (Deadline, \"Read the Screenplay\").",
+      "tags": [
+        "freedom",
+        "power",
+        "warning"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "scifi-056",
+      "content": "As written!",
+      "authorName": "Stilgar (Javier Bardem)",
+      "source": "Dune: Part Two (2024)",
+      "sourceType": "movie",
+      "quoteDate": "2024-03-01",
+      "verificationStatus": "verified",
+      "notes": "Stilgar's refrain whenever Paul seems to fulfil the prophecy, here after Paul denies being the Mahdi. Wording and speaker confirmed in the Dune: Part Two screenplay by Denis Villeneuve and Jon Spaihts, released for awards consideration in December 2024 (Deadline, \"Read the Screenplay\").",
+      "tags": [],
+      "addedAt": "2026-12-10T12:00:00Z"
     }
   ]
 }
