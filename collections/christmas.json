@@ -9,7 +9,7 @@
   "iconName": "tree.fill",
   "category": "Holidays",
   "addedAt": "2026-09-15T12:00:00Z",
-  "lastUpdated": "2026-12-03T12:00:00Z",
+  "lastUpdated": "2026-12-10T12:00:00Z",
   "quotes": [
     {
       "id": "xmas-001",
@@ -554,6 +554,23 @@
         "wisdom"
       ],
       "addedAt": "2026-12-03T12:00:00Z"
+    },
+    {
+      "id": "xmas-033",
+      "content": "He has the power to render us happy or unhappy; to make our service light or burdensome; a pleasure or a toil. Say that his power lies in words and looks; in things so slight and insignificant that it is impossible to add and count 'em up: what then? The happiness he gives, is quite as great as if it cost a fortune.",
+      "authorName": "Charles Dickens",
+      "source": "A Christmas Carol, Stave Two (1843)",
+      "quoteDate": "1843",
+      "verificationStatus": "verified",
+      "sourceType": "book",
+      "notes": "Scrooge, watching his old master Fezziwig's Christmas Eve ball with the Ghost of Christmas Past, defends him to the Spirit; wording confirmed against the Wikisource transcription of the 1843 first edition and the Project Gutenberg text.",
+      "tags": [
+        "kindness",
+        "leadership",
+        "work",
+        "generosity"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
     }
   ]
 }

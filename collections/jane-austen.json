@@ -9,7 +9,7 @@
   "iconName": "heart.fill",
   "category": "Literature",
   "addedAt": "2026-06-28T02:20:43Z",
-  "lastUpdated": "2026-10-29T12:00:00Z",
+  "lastUpdated": "2026-12-10T12:00:00Z",
   "quotes": [
     {
       "id": "austen-001",
@@ -619,6 +619,22 @@
       ],
       "verificationStatus": "verified",
       "addedAt": "2026-10-29T12:00:00Z"
+    },
+    {
+      "id": "austen-039",
+      "content": "But I hate to hear you talking so like a fine gentleman, and as if women were all fine ladies, instead of rational creatures. We none of us expect to be in smooth water all our days.",
+      "authorName": "Jane Austen",
+      "source": "Persuasion, Vol. I, Ch. VIII (1817)",
+      "sourceType": "book",
+      "quoteDate": "1817",
+      "notes": "Mrs. Croft to her brother Captain Wentworth, who objects to women on board ship; wording follows the Project Gutenberg text (eBook #105), not the common paraphrase 'I hate to hear you talk about all women as if they were fine ladies'.",
+      "tags": [
+        "equality",
+        "adversity",
+        "blunt"
+      ],
+      "verificationStatus": "verified",
+      "addedAt": "2026-12-10T12:00:00Z"
     }
   ]
 }

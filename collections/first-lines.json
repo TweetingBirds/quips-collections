@@ -9,7 +9,7 @@
   "iconName": "book.pages.fill",
   "category": "Literature",
   "addedAt": "2026-06-28T02:20:43Z",
-  "lastUpdated": "2026-07-30T12:00:00Z",
+  "lastUpdated": "2026-12-10T12:00:00Z",
   "quotes": [
     {
       "id": "opening-001",
@@ -614,6 +614,22 @@
         "aphorism"
       ],
       "addedAt": "2026-07-30T12:00:00Z"
+    },
+    {
+      "id": "opening-041",
+      "content": "\"Christmas won't be Christmas without any presents,\" grumbled Jo, lying on the rug.",
+      "authorName": "Louisa May Alcott",
+      "source": "Little Women, Part 1, Ch. 1 \"Playing Pilgrims\" (1868)",
+      "sourceType": "book",
+      "quoteDate": "1868",
+      "verificationStatus": "verified",
+      "notes": "Opening sentence of the novel, matching the Wikisource transcription of Part 1, Chapter 1 and the Project Gutenberg text (eBook #514).",
+      "tags": [
+        "family",
+        "contentment",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
     }
   ]
 }
