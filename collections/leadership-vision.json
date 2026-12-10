@@ -9,7 +9,7 @@
   "iconName": "flag.fill",
   "category": "Inspiration",
   "addedAt": "2026-07-01T01:53:56Z",
-  "lastUpdated": "2026-10-20T12:00:00Z",
+  "lastUpdated": "2026-12-10T12:00:00Z",
   "quotes": [
     {
       "id": "lead-001",
@@ -490,6 +490,23 @@
         "confession"
       ],
       "addedAt": "2026-07-01T01:53:56Z"
+    },
+    {
+      "id": "lead-031",
+      "content": "The dogmas of the quiet past are inadequate to the stormy present. The occasion is piled high with difficulty, and we must rise with the occasion. As our case is new, so we must think anew and act anew. We must disenthrall ourselves, and then we shall save our country.",
+      "authorName": "Abraham Lincoln",
+      "source": "Annual Message to Congress (Second Annual Message), Washington, D.C., December 1, 1862",
+      "sourceType": "letter",
+      "quoteDate": "1862-12-01",
+      "verificationStatus": "verified",
+      "notes": "A written message sent to Congress, not delivered aloud, urging compensated emancipation; wording confirmed against the American Presidency Project text.",
+      "tags": [
+        "change",
+        "leadership",
+        "adversity",
+        "rallying-cry"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
     }
   ]
 }

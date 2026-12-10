@@ -9,7 +9,7 @@
   "iconName": "atom",
   "category": "Science",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-12-07T12:00:00Z",
+  "lastUpdated": "2026-12-10T12:00:00Z",
   "quotes": [
     {
       "id": "sci-001",
@@ -620,6 +620,23 @@
         "one-liner"
       ],
       "addedAt": "2026-12-07T12:00:00Z"
+    },
+    {
+      "id": "sci-039",
+      "content": "Ignorance more frequently begets confidence than does knowledge: it is those who know little, and not those who know much, who so positively assert that this or that problem will never be solved by science.",
+      "authorName": "Charles Darwin",
+      "source": "The Descent of Man, Vol. I, Introduction, p. 3, 1st ed. (1871)",
+      "sourceType": "book",
+      "quoteDate": "1871",
+      "verificationStatus": "verified",
+      "notes": "Confirmed against the 1871 first edition on Darwin Online (F937.1); the sentence opens mid-clause ('...man's origin can never be known: but ignorance...'), so the initial capital is ours.",
+      "tags": [
+        "ignorance",
+        "science",
+        "humility",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-10T12:00:00Z"
     }
   ]
 }
