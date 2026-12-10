@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 66,
-    "file": "oscar-wilde",
-    "quoteIndex": 24,
-    "note": "oscar-wilde wilde-025 is next."
+    "fileIndex": 67,
+    "file": "quran",
+    "quoteIndex": 0,
+    "note": "quran quran-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1927,
+  "totalQuotesAudited": 1952,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3236,6 +3236,48 @@
         "wilde-022",
         "wilde-023",
         "wilde-024"
+      ]
+    },
+    {
+      "runDate": "2026-12-10",
+      "file": "oscar-wilde",
+      "quoteRange": "wilde-025..wilde-049",
+      "count": 25,
+      "passed": 22,
+      "flagged": 3,
+      "flaggedIds": [
+        "wilde-027",
+        "wilde-029",
+        "wilde-030"
+      ],
+      "issue": "Wrong Dorian Gray chapter in notes: wilde-027 is Ch. 6 (not 17), wilde-029 Ch. 2 (not 6), wilde-030 Ch. 3 (not 8).",
+      "resolution": "all three fixed in this run's PR",
+      "auditedIds": [
+        "wilde-025",
+        "wilde-026",
+        "wilde-027",
+        "wilde-028",
+        "wilde-029",
+        "wilde-030",
+        "wilde-031",
+        "wilde-032",
+        "wilde-033",
+        "wilde-034",
+        "wilde-035",
+        "wilde-036",
+        "wilde-037",
+        "wilde-038",
+        "wilde-039",
+        "wilde-040",
+        "wilde-041",
+        "wilde-042",
+        "wilde-043",
+        "wilde-044",
+        "wilde-045",
+        "wilde-046",
+        "wilde-047",
+        "wilde-048",
+        "wilde-049"
       ]
     }
   ]
