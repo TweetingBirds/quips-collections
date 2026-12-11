@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 67,
-    "file": "quran",
-    "quoteIndex": 0,
-    "note": "quran quran-001 is next."
+    "fileIndex": 68,
+    "file": "resilience",
+    "quoteIndex": 4,
+    "note": "resilience res-005 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1952,
+  "totalQuotesAudited": 1988,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3278,6 +3278,58 @@
         "wilde-047",
         "wilde-048",
         "wilde-049"
+      ]
+    },
+    {
+      "runDate": "2026-12-11",
+      "file": "quran, resilience",
+      "quoteRange": "quran-001..quran-032, res-001..res-004",
+      "count": 36,
+      "passed": 34,
+      "flagged": 2,
+      "flaggedIds": [
+        "res-002",
+        "res-004"
+      ],
+      "issue": "res-004: misquote; Letter to My Daughter reads 'You may not control all the events that happen to you, but you can decide not to be reduced by them.' res-002: unmarked omission of Frankl's mid-sentence aside.",
+      "resolution": "res-004 content corrected; res-002 note records the full sentence. Also fixed out of cursor order: res-028 and its copy grit-010 (not in Letter to My Daughter; wording untraced) moved verified to attributed.",
+      "auditedIds": [
+        "quran-001",
+        "quran-002",
+        "quran-003",
+        "quran-004",
+        "quran-005",
+        "quran-006",
+        "quran-007",
+        "quran-008",
+        "quran-009",
+        "quran-010",
+        "quran-011",
+        "quran-012",
+        "quran-013",
+        "quran-014",
+        "quran-015",
+        "quran-016",
+        "quran-017",
+        "quran-018",
+        "quran-019",
+        "quran-020",
+        "quran-021",
+        "quran-022",
+        "quran-023",
+        "quran-024",
+        "quran-025",
+        "quran-026",
+        "quran-027",
+        "quran-028",
+        "quran-029",
+        "quran-030",
+        "quran-031",
+        "quran-032",
+        "res-001",
+        "res-002",
+        "res-003",
+        "res-004"
       ]
     }
   ]
