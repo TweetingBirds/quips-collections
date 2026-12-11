@@ -33,7 +33,7 @@
       "authorName": "Viktor E. Frankl",
       "source": "Man's Search for Meaning (1946)",
       "sourceType": "book",
-      "notes": "From the psychiatrist and Holocaust survivor's account of finding meaning in suffering.",
+      "notes": "From the psychiatrist and Holocaust survivor's account of finding meaning in suffering. Shortened: the full sentence reads 'When we are no longer able to change a situation—just think of an incurable disease such as inoperable cancer—we are challenged to change ourselves.'",
       "tags": [
         "change",
         "adversity",
@@ -61,11 +61,11 @@
     },
     {
       "id": "res-004",
-      "content": "I can be changed by what happens to me. But I refuse to be reduced by it.",
+      "content": "You may not control all the events that happen to you, but you can decide not to be reduced by them.",
       "authorName": "Maya Angelou",
       "source": "Letter to My Daughter (2008)",
       "sourceType": "book",
-      "notes": "From Angelou's collection of essays addressed to the daughter she never had.",
+      "notes": "From Angelou's collection of essays addressed to the daughter she never had. Corrected from the popular misquote 'I can be changed by what happens to me. But I refuse to be reduced by it.', which is not in the book; this wording checked against full-text search of Internet Archive scans of the Random House edition.",
       "tags": [
         "resilience",
         "identity",
@@ -454,9 +454,9 @@
       "id": "res-028",
       "content": "You may encounter many defeats, but you must not be defeated. In fact, it may be necessary to encounter the defeats, so you can know who you are, what you can rise from, how you can still come out of it.",
       "authorName": "Maya Angelou",
-      "source": "Interview / Letter to My Daughter (2008)",
-      "sourceType": "book",
-      "notes": "A frequently cited reflection from Angelou on the necessity of setbacks.",
+      "source": "Attributed to Maya Angelou; a paraphrase of her interview remarks, not found in Letter to My Daughter (2008)",
+      "sourceType": "unspecified",
+      "notes": "Wording is the failing axis: this exact text is not in Letter to My Daughter (a full-text search of three Internet Archive scans of the book finds neither sentence) and matches no primary interview found. Angelou did say the first sentence's idea many times, e.g. to Claudia Tate (Black Women Writers at Work, 1983): 'You may encounter many defeats, but you must not be defeated'; and to Marianne Schnall (10 December 2008): 'we may encounter many defeats, but we must not be defeated. It may even be necessary to encounter the defeat, so that we can know who we are.' The second sentence's wording is untraced. Date is the Schnall interview's year.",
       "tags": [
         "resilience",
         "self-knowledge",
@@ -464,7 +464,7 @@
         "encouragement"
       ],
       "quoteDate": "2008",
-      "verificationStatus": "verified",
+      "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
