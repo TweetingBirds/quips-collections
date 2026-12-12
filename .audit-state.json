@@ -3347,8 +3347,8 @@
         "res-017",
         "res-023"
       ],
-      "issue": "res-005: misquote; Keller's Optimism (1903) reads 'it is full also of the overcoming of it'. res-017: wording matched no edition; Massotty's Definitive Edition reads 'I don't think about all the misery, but about the beauty that still remains.' res-015: reads 'depth' where Lyrical and Critical Essays (1968), p. 169, has 'depths'. res-018: Confucius attribution; Quote Investigator traces it to Goldsmith's Citizen of the World, Letter VII. Unfixed, for review: res-009 drops a sentence without ellipsis; res-023 likely a reworking of Phillips Brooks, not Bruce Lee.",
-      "resolution": "res-005 content and notes corrected; res-015 corrected to 'depths' and res-017 to the Massotty Definitive Edition, both against printed pages Nate supplied; res-018 notes record the Goldsmith origin. res-009 and res-023 left for human review.",
+      "issue": "res-005: misquote; Keller's Optimism (1903) reads 'it is full also of the overcoming of it'. res-017: wording matched no edition; Massotty's Definitive Edition reads 'I don't think about all the misery, but about the beauty that still remains.' res-015: reads 'depth' where Lyrical and Critical Essays (1968), p. 169, has 'depths'. res-018: Confucius attribution; Quote Investigator traces it to Goldsmith's Citizen of the World, Letter VII. res-009: dropped a sentence unmarked and added two commas, against the English translation pp. 5-6. Unfixed, for review: res-023 likely a reworking of Phillips Brooks, not Bruce Lee.",
+      "resolution": "res-005 content and notes corrected; res-009, res-015 and res-017 corrected against printed pages Nate supplied; res-018 notes record the Goldsmith origin. res-023 left for human review.",
       "auditedIds": [
         "res-005",
         "res-006",
