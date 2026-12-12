@@ -419,13 +419,13 @@
     },
     {
       "id": "grit-025",
-      "content": "Do not pray for an easy life, pray for the strength to endure a difficult one.",
-      "authorName": "Bruce Lee",
-      "source": "Attributed to Bruce Lee",
+      "content": "Do not pray for an easy life; pray for the strength to endure a difficult one.",
+      "authorName": "Unknown (often misattributed to Bruce Lee)",
+      "source": "Unattributed saying; the earliest documented form of the idea is Phillips Brooks's sermon \"Going Up to Jerusalem,\" Twenty Sermons, Fourth Series (1886), p. 330",
       "sourceType": "unspecified",
       "quoteDate": "c. 1886",
-      "verificationStatus": "attributed",
-      "notes": "Widely circulated under Lee's name without a verified primary source (attribution axis). Date is estimated from the earliest documented source of the idea, Phillips Brooks's sermon 'Going Up to Jerusalem' in Twenty Sermons (1886).",
+      "verificationStatus": "unverified",
+      "notes": "Attribution axis fails: no Bruce Lee book, interview or recording containing the line has been traced, and it also circulates with no name attached, e.g. in Prabha Gupta's Life Without Worries & Illness (pp. 272-273) as \"Do not pray for an easy life, but pray to be a strong person.\" Brooks's sermon puts the idea in other words: \"O, do not pray for easy lives. Pray to be stronger men! Do not pray for tasks equal to your powers. Pray for powers equal to your tasks!\" Date is estimated from that sermon.",
       "tags": [
         "adversity",
         "prayer",

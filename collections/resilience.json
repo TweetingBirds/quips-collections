@@ -77,11 +77,11 @@
     },
     {
       "id": "res-005",
-      "content": "Although the world is full of suffering, it is also full of the overcoming of it.",
+      "content": "Although the world is full of suffering, it is full also of the overcoming of it.",
       "authorName": "Helen Keller",
       "source": "Optimism (1903)",
       "sourceType": "book",
-      "notes": "From Keller's essay on optimism, written while a student at Radcliffe.",
+      "notes": "From Part I, \"Optimism Within,\" of Keller's essay, written while a student at Radcliffe (T. Y. Crowell, 1903). The essay reads \"full also of the overcoming of it\"; the popular \"also full of\" is a later rewording.",
       "tags": [
         "suffering",
         "hope",
@@ -142,11 +142,11 @@
     },
     {
       "id": "res-009",
-      "content": "And once the storm is over, you won't remember how you made it through, how you managed to survive. But one thing is certain. When you come out of the storm, you won't be the same person who walked in.",
+      "content": "And once the storm is over you won't remember how you made it through, how you managed to survive. You won't even be sure, in fact, whether the storm is really over. But one thing is certain. When you come out of the storm you won't be the same person who walked in.",
       "authorName": "Haruki Murakami",
-      "source": "Kafka on the Shore (2002)",
+      "source": "Kafka on the Shore (2002), English translation, pp. 5-6",
       "sourceType": "book",
-      "notes": "From Murakami's novel; the passage is often quoted on weathering hardship.",
+      "notes": "From Murakami's novel; the passage is often quoted on weathering hardship. Wording and punctuation follow the English translation, pp. 5-6, where the passage ends \"That's what this storm's all about.\" The popular version drops the sentence \"You won't even be sure, in fact, whether the storm is really over.\" and adds commas after \"over\" and \"storm\".",
       "tags": [
         "adversity",
         "change",
@@ -239,11 +239,11 @@
     },
     {
       "id": "res-015",
-      "content": "In the depth of winter, I finally learned that within me there lay an invincible summer.",
+      "content": "In the depths of winter, I finally learned that within me there lay an invincible summer.",
       "authorName": "Albert Camus",
-      "source": "Return to Tipasa (1952)",
+      "source": "Return to Tipasa (1952), in Lyrical and Critical Essays (1968), p. 169",
       "sourceType": "book",
-      "notes": "From Camus's lyrical essay, later collected in Summer.",
+      "notes": "From Camus's lyrical essay, later collected in Summer (L'Été, 1954). Wording follows the English translation in Lyrical and Critical Essays (1968), p. 169, which reads \"In the depths of winter\"; the popular \"In the depth of winter\" drops the plural. Another circulating translation reads \"In the middle of winter I at last discovered that there was in me an invincible summer.\"",
       "tags": [
         "resilience",
         "seasons",
@@ -271,11 +271,11 @@
     },
     {
       "id": "res-017",
-      "content": "I don't think of all the misery, but of the beauty that still remains.",
+      "content": "I don't think about all the misery, but about the beauty that still remains.",
       "authorName": "Anne Frank",
-      "source": "The Diary of a Young Girl (1947)",
+      "source": "The Diary of a Young Girl: The Definitive Edition, ed. Otto H. Frank and Mirjam Pressler, trans. Susan Massotty (Bantam Books), entry of 7 March 1944",
       "sourceType": "book",
-      "notes": "Written while in hiding from the Nazis in Amsterdam.",
+      "notes": "Written while in hiding from the Nazis in Amsterdam. Wording confirmed against the Massotty translation (Definitive Edition, Bantam), which reads \"At such moments I don't think about all the misery, but about the beauty that still remains.\" The older Mooyaart-Doubleday translation is quoted online as \"I don't think then of all the misery, but of the beauty that still remains\"; the previous text here matched neither.",
       "tags": [
         "hope",
         "wonder",
@@ -291,7 +291,7 @@
       "authorName": "Confucius",
       "source": "Attributed (c. 5th century BCE)",
       "sourceType": "unspecified",
-      "notes": "Traditionally attributed to Confucius; the sentiment is the likely source of many later variations.",
+      "notes": "Traditionally attributed to Confucius, but no such saying has been found in the Confucian texts. Quote Investigator traces the wording to Oliver Goldsmith's The Citizen of the World, Letter VII (first printed in The Public Ledger, 1760-61), where it is credited to Confucius by Goldsmith's fictional Chinese letter-writer: \"Our greatest glory is, not in never falling, but in rising every time we fall.\"",
       "tags": [
         "resilience",
         "failure",
@@ -370,18 +370,18 @@
     {
       "id": "res-023",
       "content": "Do not pray for an easy life; pray for the strength to endure a difficult one.",
-      "authorName": "Bruce Lee",
-      "source": "Attributed (c. 1960s-1970s)",
+      "authorName": "Unknown (often misattributed to Bruce Lee)",
+      "source": "Unattributed saying; the earliest documented form of the idea is Phillips Brooks's sermon \"Going Up to Jerusalem,\" Twenty Sermons, Fourth Series (1886), p. 330",
       "sourceType": "unspecified",
-      "notes": "Attributed to the martial artist and philosopher.",
+      "notes": "Attribution axis fails: no Bruce Lee book, interview or recording containing the line has been traced, and it also circulates with no name attached, e.g. in Prabha Gupta's Life Without Worries & Illness (pp. 272-273) as \"Do not pray for an easy life, but pray to be a strong person.\" Brooks's sermon puts the idea in other words: \"O, do not pray for easy lives. Pray to be stronger men! Do not pray for tasks equal to your powers. Pray for powers equal to your tasks!\" Date is estimated from that sermon.",
       "tags": [
         "adversity",
         "prayer",
         "advice",
         "aphorism"
       ],
-      "quoteDate": "c. 1960s-1970s",
-      "verificationStatus": "attributed",
+      "quoteDate": "c. 1886",
+      "verificationStatus": "unverified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
