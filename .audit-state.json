@@ -101,11 +101,11 @@
   "cursor": {
     "fileIndex": 68,
     "file": "resilience",
-    "quoteIndex": 4,
-    "note": "resilience res-005 is next."
+    "quoteIndex": 24,
+    "note": "resilience res-025 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 1988,
+  "totalQuotesAudited": 2008,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3330,6 +3330,46 @@
         "res-002",
         "res-003",
         "res-004"
+      ]
+    },
+    {
+      "runDate": "2026-12-12",
+      "file": "resilience",
+      "quoteRange": "res-005..res-024",
+      "count": 20,
+      "passed": 14,
+      "flagged": 6,
+      "flaggedIds": [
+        "res-005",
+        "res-018",
+        "res-009",
+        "res-015",
+        "res-017",
+        "res-023"
+      ],
+      "issue": "res-005: misquote; Keller's Optimism (1903) reads 'it is full also of the overcoming of it'. res-018: Confucius attribution; Quote Investigator traces it to Goldsmith's Citizen of the World, Letter VII. Unfixed, for review: res-009 drops a sentence without ellipsis; res-015 reads 'depth' where Kennedy's 1968 translation has 'depths'; res-017 drops 'then' (Mooyaart); res-023 likely a reworking of Phillips Brooks, not Bruce Lee.",
+      "resolution": "res-005 content and notes corrected; res-018 notes record the Goldsmith origin. Others left for human review.",
+      "auditedIds": [
+        "res-005",
+        "res-006",
+        "res-007",
+        "res-008",
+        "res-009",
+        "res-010",
+        "res-011",
+        "res-012",
+        "res-013",
+        "res-014",
+        "res-015",
+        "res-016",
+        "res-017",
+        "res-018",
+        "res-019",
+        "res-020",
+        "res-021",
+        "res-022",
+        "res-023",
+        "res-024"
       ]
     }
   ]

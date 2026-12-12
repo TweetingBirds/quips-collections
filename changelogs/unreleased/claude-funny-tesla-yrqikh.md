@@ -1,0 +1,6 @@
+### Fixed
+- **Resilience & Grit**: `res-005` (Helen Keller) now reads as *Optimism* (1903) prints it, "Although the world is full of suffering, it is full also of the overcoming of it.", replacing the popular rewording "it is also full of".
+- **Resilience & Grit**: `res-018` ("Our greatest glory is not in never falling…") now notes that the line traces to Oliver Goldsmith's *The Citizen of the World*, where a fictional letter-writer credits it to Confucius.
+
+### Audited
+Quote-sourcing audit: 20 quotes checked this run (`res-005` to `res-024`); the cursor moves to `res-025`.
