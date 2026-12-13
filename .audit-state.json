@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 68,
-    "file": "resilience",
-    "quoteIndex": 24,
-    "note": "resilience res-025 is next."
+    "fileIndex": 69,
+    "file": "rest-balance",
+    "quoteIndex": 13,
+    "note": "rest-balance rest-014 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2008,
+  "totalQuotesAudited": 2028,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3370,6 +3370,43 @@
         "res-022",
         "res-023",
         "res-024"
+      ]
+    },
+    {
+      "runDate": "2026-12-13",
+      "file": "resilience, rest-balance",
+      "quoteRange": "res-025..res-031, rest-001..rest-013",
+      "count": 20,
+      "passed": 17,
+      "flagged": 3,
+      "flaggedIds": [
+        "rest-004",
+        "rest-005",
+        "rest-010"
+      ],
+      "issue": "rest-004: misquote; the 1894 Macmillan Use of Life, p. 69, reads 'under the trees', 'murmur of water', 'the blue sky', 'waste of time'. rest-005: wording matched no translation; Butcher and Lang (1879) reads 'There is a time for many words and there is a time for sleep.' rest-010: dated c. 1750s; the maxim is in Poor Richard for 1737.",
+      "resolution": "All three corrected in this run's PR, with source and notes updated; hashes refreshed.",
+      "auditedIds": [
+        "res-025",
+        "res-026",
+        "res-027",
+        "res-028",
+        "res-029",
+        "res-030",
+        "res-031",
+        "rest-001",
+        "rest-002",
+        "rest-003",
+        "rest-004",
+        "rest-005",
+        "rest-006",
+        "rest-007",
+        "rest-008",
+        "rest-009",
+        "rest-010",
+        "rest-011",
+        "rest-012",
+        "rest-013"
       ]
     }
   ]
