@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 68,
-    "file": "resilience",
-    "quoteIndex": 24,
-    "note": "resilience res-025 is next."
+    "fileIndex": 70,
+    "file": "rpg-wisdom",
+    "quoteIndex": 5,
+    "note": "rpg-wisdom rpg-006 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2008,
+  "totalQuotesAudited": 2028,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3370,6 +3370,44 @@
         "res-022",
         "res-023",
         "res-024"
+      ]
+    },
+    {
+      "runDate": "2026-12-14",
+      "file": "rest-balance, rpg-wisdom",
+      "quoteRange": "rest-014..rest-028, rpg-001..rpg-005",
+      "count": 20,
+      "passed": 17,
+      "flagged": 3,
+      "flaggedIds": [
+        "rest-020",
+        "rest-021",
+        "rest-025"
+      ],
+      "issue": "rest-020: traced to The Professor (1857), Ch. XXII. rest-021: Wikiquote lists as disputed Hemingway, possibly a 2000 Usenet post. rest-025: letter of April 8, 1854 found in Rusk's Letters, vol. 4, p. 439; wording is a smoothed paraphrase.",
+      "resolution": "rest-020 verified with source; rest-021 moved to unverified; rest-025 source cited, actual wording in notes.",
+      "processNote": "Started at rest-014 because open PR #341 covers res-025..rest-013.",
+      "auditedIds": [
+        "rest-014",
+        "rest-015",
+        "rest-016",
+        "rest-017",
+        "rest-018",
+        "rest-019",
+        "rest-020",
+        "rest-021",
+        "rest-022",
+        "rest-023",
+        "rest-024",
+        "rest-025",
+        "rest-026",
+        "rest-027",
+        "rest-028",
+        "rpg-001",
+        "rpg-002",
+        "rpg-003",
+        "rpg-004",
+        "rpg-005"
       ]
     }
   ]
