@@ -319,16 +319,16 @@
       "id": "rest-020",
       "content": "A ruffled mind makes a restless pillow.",
       "authorName": "Charlotte Brontë",
-      "source": "Attributed",
-      "sourceType": "unspecified",
-      "notes": "Attributed to the author of Jane Eyre.",
+      "source": "The Professor (1857), Ch. XXII",
+      "sourceType": "book",
+      "notes": "From Brontë's first novel, written before Jane Eyre but published posthumously under the name Currer Bell. The narrator, William Crimsworth, after a bruising visit from Hunsden: 'A ruffled mind makes a restless pillow; I slept little on the night after this interview.' Wording checked against the Project Gutenberg text (eBook #1028).",
       "tags": [
         "anxiety",
         "rest",
         "aphorism"
       ],
-      "quoteDate": "c. 1850s",
-      "verificationStatus": "attributed",
+      "quoteDate": "1857",
+      "verificationStatus": "verified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
@@ -337,14 +337,14 @@
       "authorName": "Ernest Hemingway",
       "source": "Attributed",
       "sourceType": "unspecified",
-      "notes": "Widely attributed to Hemingway; a primary source has not been confirmed. Date is a broad estimate spanning Hemingway's writing life, not a documented one.",
+      "notes": "Widely attributed to Hemingway, but attribution is the failing axis: Wikiquote lists it among his disputed quotes, with no source in his works found, and notes it may have originated in a 2000 post to the Usenet group alt.support.depression. Date is a broad estimate spanning Hemingway's writing life, not a documented one.",
       "tags": [
         "rest",
         "humor",
         "confession"
       ],
       "quoteDate": "c. 1920s-1950s",
-      "verificationStatus": "attributed",
+      "verificationStatus": "unverified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
@@ -399,15 +399,15 @@
       "id": "rest-025",
       "content": "Finish each day and be done with it. You have done what you could. Some blunders and absurdities no doubt crept in; forget them as soon as you can. Tomorrow is a new day.",
       "authorName": "Ralph Waldo Emerson",
-      "source": "Attributed (letter, 1854)",
+      "source": "Letter to Ellen Emerson, April 8, 1854; The Letters of Ralph Waldo Emerson, ed. Ralph L. Rusk (Columbia, 1939), vol. 4, p. 439",
       "sourceType": "letter",
-      "notes": "Attributed to Emerson; a favorite passage on letting the day go.",
+      "notes": "A favorite passage on letting the day go, from a letter to his daughter Ellen, away at school. Wording is the failing axis: this is the popular smoothed version. Rusk's edition prints 'You must finish a term & finish every day, & be done with it. For manners, & for wise living, it is a vice to remember. You have done what you could — some blunders & absurdities no doubt crept in forget them as fast as you can tomorrow is a new day.'",
       "tags": [
         "endings",
         "rest",
         "advice"
       ],
-      "quoteDate": "1854",
+      "quoteDate": "1854-04-08",
       "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
