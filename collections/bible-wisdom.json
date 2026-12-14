@@ -9,7 +9,7 @@
   "iconName": "book.closed.fill",
   "category": "Faith",
   "addedAt": "2026-07-01T01:58:18Z",
-  "lastUpdated": "2026-11-26T12:00:00Z",
+  "lastUpdated": "2026-12-14T12:00:00Z",
   "quotes": [
     {
       "id": "bible-001",
@@ -552,6 +552,23 @@
         "the-divine"
       ],
       "addedAt": "2026-11-26T12:00:00Z"
+    },
+    {
+      "id": "bible-034",
+      "content": "For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.",
+      "authorName": "The Bible (King James Version)",
+      "source": "1 Timothy 6:10 (King James Version)",
+      "sourceType": "book",
+      "quoteDate": "c. 1611",
+      "verificationStatus": "verified",
+      "notes": "The verse behind the popular 'money is the root of all evil', which drops 'the love of'; wording checked against the KJV text on Project Gutenberg and Bible Gateway, where the Greek (philargyria, with no article on 'root') leads the ESV and NIV to 'a root of all kinds of evil(s)'.",
+      "tags": [
+        "money",
+        "ambition",
+        "warning",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-14T12:00:00Z"
     }
   ]
 }
