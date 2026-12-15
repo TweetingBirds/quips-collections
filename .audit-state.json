@@ -3415,14 +3415,13 @@
       "file": "rpg-wisdom",
       "quoteRange": "rpg-006..rpg-026",
       "count": 21,
-      "passed": 19,
-      "flagged": 2,
+      "passed": 20,
+      "flagged": 1,
       "flaggedIds": [
-        "rpg-024",
-        "rpg-025"
+        "rpg-024"
       ],
-      "issue": "rpg-024: notes called it recurring narration; Wikiquote gives it as the Moralintern's unofficial motto. rpg-025: closing sentence ('you fall ... you can fly') matches no transcript; fan sources give 'we fall that we learn if/whether we can fly'.",
-      "resolution": "rpg-024 notes corrected; rpg-025 verified to attributed, wording named as the failing axis.",
+      "issue": "rpg-024: notes called it recurring narration; Wikiquote gives it as the Moralintern's unofficial motto.",
+      "resolution": "rpg-024 notes corrected.",
       "auditedIds": [
         "rpg-006",
         "rpg-007",
@@ -3445,7 +3444,8 @@
         "rpg-024",
         "rpg-025",
         "rpg-026"
-      ]
+      ],
+      "processNote": "rpg-025 was first flagged on wording (fan transcriptions read 'we fall'); the maintainer confirmed the 'you fall' wording in-game, so it stays verified."
     }
   ]
 }

@@ -356,9 +356,9 @@
       "authorName": "Flemeth (Dragon Age II)",
       "source": "Dragon Age II, BioWare (2011)",
       "quoteDate": "2011",
-      "verificationStatus": "attributed",
+      "verificationStatus": "verified",
       "sourceType": "game",
-      "notes": "The Witch of the Wilds' cryptic counsel to Hawke. Wording is the failing axis: the closing sentence as given here ('you fall ... you can fly') was found in no transcript checked; fan transcriptions give it as 'It's only when we fall that we learn if we can fly' or '...whether we can fly', and no faithful script of the scene was found to settle it.",
+      "notes": "The Witch of the Wilds' cryptic counsel to Hawke. Wording confirmed against the game by the maintainer (December 2026); fan transcriptions online give the last sentence as 'It's only when we fall that we learn if we can fly', which is not the in-game line.",
       "tags": [
         "change",
         "fear",
