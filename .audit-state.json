@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 70,
-    "file": "rpg-wisdom",
-    "quoteIndex": 5,
-    "note": "rpg-wisdom rpg-006 is next."
+    "fileIndex": 71,
+    "file": "rumi",
+    "quoteIndex": 0,
+    "note": "rumi rumi-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2028,
+  "totalQuotesAudited": 2049,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3408,6 +3408,43 @@
         "rpg-003",
         "rpg-004",
         "rpg-005"
+      ]
+    },
+    {
+      "runDate": "2026-12-15",
+      "file": "rpg-wisdom",
+      "quoteRange": "rpg-006..rpg-026",
+      "count": 21,
+      "passed": 19,
+      "flagged": 2,
+      "flaggedIds": [
+        "rpg-024",
+        "rpg-025"
+      ],
+      "issue": "rpg-024: notes called it recurring narration; Wikiquote gives it as the Moralintern's unofficial motto. rpg-025: closing sentence ('you fall ... you can fly') matches no transcript; fan sources give 'we fall that we learn if/whether we can fly'.",
+      "resolution": "rpg-024 notes corrected; rpg-025 verified to attributed, wording named as the failing axis.",
+      "auditedIds": [
+        "rpg-006",
+        "rpg-007",
+        "rpg-008",
+        "rpg-009",
+        "rpg-010",
+        "rpg-011",
+        "rpg-012",
+        "rpg-013",
+        "rpg-014",
+        "rpg-015",
+        "rpg-016",
+        "rpg-017",
+        "rpg-018",
+        "rpg-019",
+        "rpg-020",
+        "rpg-021",
+        "rpg-022",
+        "rpg-023",
+        "rpg-024",
+        "rpg-025",
+        "rpg-026"
       ]
     }
   ]
