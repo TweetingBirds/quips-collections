@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 70,
-    "file": "rpg-wisdom",
-    "quoteIndex": 5,
-    "note": "rpg-wisdom rpg-006 is next."
+    "fileIndex": 71,
+    "file": "rumi",
+    "quoteIndex": 0,
+    "note": "rumi rumi-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2028,
+  "totalQuotesAudited": 2049,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3409,6 +3409,43 @@
         "rpg-004",
         "rpg-005"
       ]
+    },
+    {
+      "runDate": "2026-12-15",
+      "file": "rpg-wisdom",
+      "quoteRange": "rpg-006..rpg-026",
+      "count": 21,
+      "passed": 20,
+      "flagged": 1,
+      "flaggedIds": [
+        "rpg-024"
+      ],
+      "issue": "rpg-024: notes called it recurring narration; Wikiquote gives it as the Moralintern's unofficial motto.",
+      "resolution": "rpg-024 notes corrected.",
+      "auditedIds": [
+        "rpg-006",
+        "rpg-007",
+        "rpg-008",
+        "rpg-009",
+        "rpg-010",
+        "rpg-011",
+        "rpg-012",
+        "rpg-013",
+        "rpg-014",
+        "rpg-015",
+        "rpg-016",
+        "rpg-017",
+        "rpg-018",
+        "rpg-019",
+        "rpg-020",
+        "rpg-021",
+        "rpg-022",
+        "rpg-023",
+        "rpg-024",
+        "rpg-025",
+        "rpg-026"
+      ],
+      "processNote": "rpg-025 was first flagged on wording (fan transcriptions read 'we fall'); the maintainer confirmed the 'you fall' wording in-game, so it stays verified."
     }
   ]
 }
