@@ -4,4 +4,4 @@
 - **Rest, Sleep & Balance**: `rest-010` (Benjamin Franklin, "He that can take rest is greater than he that can take cities.") is now dated 1737, the year of the *Poor Richard* almanac it appears in, not "c. 1750s".
 
 ### Audited
-Quote-sourcing audit: 20 quotes checked this run (`res-025` to `rest-013`); the cursor moves to `rest-014`.
+Quote-sourcing audit: 20 quotes checked this run (`res-025` to `rest-013`), the range later runs skipped while this one waited for review; the cursor stays at `scifi-001`.

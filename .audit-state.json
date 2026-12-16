@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 69,
-    "file": "rest-balance",
-    "quoteIndex": 13,
-    "note": "rest-balance rest-014 is next."
+    "fileIndex": 72,
+    "file": "scifi-screen",
+    "quoteIndex": 0,
+    "note": "scifi-screen scifi-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2028,
+  "totalQuotesAudited": 2092,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3407,6 +3407,121 @@
         "rest-011",
         "rest-012",
         "rest-013"
+      ]
+    },
+    {
+      "runDate": "2026-12-14",
+      "file": "rest-balance, rpg-wisdom",
+      "quoteRange": "rest-014..rest-028, rpg-001..rpg-005",
+      "count": 20,
+      "passed": 17,
+      "flagged": 3,
+      "flaggedIds": [
+        "rest-020",
+        "rest-021",
+        "rest-025"
+      ],
+      "issue": "rest-020: traced to The Professor (1857), Ch. XXII. rest-021: Wikiquote lists as disputed Hemingway, possibly a 2000 Usenet post. rest-025: letter of April 8, 1854 found in Rusk's Letters, vol. 4, p. 439; wording is a smoothed paraphrase.",
+      "resolution": "rest-020 verified with source; rest-021 moved to unverified; rest-025 source cited, actual wording in notes.",
+      "processNote": "Started at rest-014 because open PR #341 covers res-025..rest-013.",
+      "auditedIds": [
+        "rest-014",
+        "rest-015",
+        "rest-016",
+        "rest-017",
+        "rest-018",
+        "rest-019",
+        "rest-020",
+        "rest-021",
+        "rest-022",
+        "rest-023",
+        "rest-024",
+        "rest-025",
+        "rest-026",
+        "rest-027",
+        "rest-028",
+        "rpg-001",
+        "rpg-002",
+        "rpg-003",
+        "rpg-004",
+        "rpg-005"
+      ]
+    },
+    {
+      "runDate": "2026-12-15",
+      "file": "rpg-wisdom",
+      "quoteRange": "rpg-006..rpg-026",
+      "count": 21,
+      "passed": 20,
+      "flagged": 1,
+      "flaggedIds": [
+        "rpg-024"
+      ],
+      "issue": "rpg-024: notes called it recurring narration; Wikiquote gives it as the Moralintern's unofficial motto.",
+      "resolution": "rpg-024 notes corrected.",
+      "auditedIds": [
+        "rpg-006",
+        "rpg-007",
+        "rpg-008",
+        "rpg-009",
+        "rpg-010",
+        "rpg-011",
+        "rpg-012",
+        "rpg-013",
+        "rpg-014",
+        "rpg-015",
+        "rpg-016",
+        "rpg-017",
+        "rpg-018",
+        "rpg-019",
+        "rpg-020",
+        "rpg-021",
+        "rpg-022",
+        "rpg-023",
+        "rpg-024",
+        "rpg-025",
+        "rpg-026"
+      ],
+      "processNote": "rpg-025 was first flagged on wording (fan transcriptions read 'we fall'); the maintainer confirmed the 'you fall' wording in-game, so it stays verified."
+    },
+    {
+      "runDate": "2026-12-16",
+      "file": "rumi",
+      "quoteRange": "rumi-001..rumi-023",
+      "count": 23,
+      "passed": 20,
+      "flagged": 3,
+      "flaggedIds": [
+        "rumi-017",
+        "rumi-018",
+        "rumi-020"
+      ],
+      "issue": "rumi-017/rumi-018: line numbers off by one (Nicholson numbers 'Whatsoever I say...' as I.112 alone and 'Although the commentary...' as I.113). rumi-020: dropped Nicholson's closing gloss '(the elephant)'.",
+      "resolution": "rumi-017 cited as I.112, rumi-018 as I.113; rumi-020 gloss restored. Checked against masnavi.net (Nicholson per verse) and the 1926 Cambridge text.",
+      "auditedIds": [
+        "rumi-001",
+        "rumi-002",
+        "rumi-003",
+        "rumi-004",
+        "rumi-005",
+        "rumi-006",
+        "rumi-007",
+        "rumi-008",
+        "rumi-009",
+        "rumi-010",
+        "rumi-011",
+        "rumi-012",
+        "rumi-013",
+        "rumi-014",
+        "rumi-015",
+        "rumi-016",
+        "rumi-017",
+        "rumi-018",
+        "rumi-019",
+        "rumi-020",
+        "rumi-021",
+        "rumi-022",
+        "rumi-023"
       ]
     }
   ]

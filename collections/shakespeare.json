@@ -9,7 +9,7 @@
   "iconName": "theatermasks.fill",
   "category": "Literature",
   "addedAt": "2026-06-28T02:20:43Z",
-  "lastUpdated": "2026-11-26T12:00:00Z",
+  "lastUpdated": "2026-12-14T12:00:00Z",
   "quotes": [
     {
       "id": "shakespeare-001",
@@ -890,6 +890,22 @@
         "lyrical"
       ],
       "addedAt": "2026-11-26T12:00:00Z"
+    },
+    {
+      "id": "shakespeare-056",
+      "content": "To gild refinèd gold, to paint the lily,\nTo throw a perfume on the violet,\nTo smooth the ice or add another hue\nUnto the rainbow, or with taper-light\nTo seek the beauteous eye of heaven to garnish,\nIs wasteful and ridiculous excess.",
+      "authorName": "William Shakespeare",
+      "source": "King John, Act 4, Scene 2 (first printed in the First Folio, 1623)",
+      "sourceType": "play",
+      "quoteDate": "1623",
+      "verificationStatus": "verified",
+      "notes": "The Earl of Salisbury objecting to John's needless second coronation; wording checked against the Folger Shakespeare Library text, and the source of the misquotation 'gild the lily', which merges the first two images.",
+      "tags": [
+        "simplicity",
+        "lyrical",
+        "warning"
+      ],
+      "addedAt": "2026-12-14T12:00:00Z"
     }
   ]
 }
