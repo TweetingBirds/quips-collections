@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 71,
-    "file": "rumi",
+    "fileIndex": 72,
+    "file": "scifi-screen",
     "quoteIndex": 0,
-    "note": "rumi rumi-001 is next."
+    "note": "scifi-screen scifi-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2049,
+  "totalQuotesAudited": 2072,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3446,6 +3446,46 @@
         "rpg-026"
       ],
       "processNote": "rpg-025 was first flagged on wording (fan transcriptions read 'we fall'); the maintainer confirmed the 'you fall' wording in-game, so it stays verified."
+    },
+    {
+      "runDate": "2026-12-16",
+      "file": "rumi",
+      "quoteRange": "rumi-001..rumi-023",
+      "count": 23,
+      "passed": 20,
+      "flagged": 3,
+      "flaggedIds": [
+        "rumi-017",
+        "rumi-018",
+        "rumi-020"
+      ],
+      "issue": "rumi-017/rumi-018: line numbers off by one (Nicholson numbers 'Whatsoever I say...' as I.112 alone and 'Although the commentary...' as I.113). rumi-020: dropped Nicholson's closing gloss '(the elephant)'.",
+      "resolution": "rumi-017 cited as I.112, rumi-018 as I.113; rumi-020 gloss restored. Checked against masnavi.net (Nicholson per verse) and the 1926 Cambridge text.",
+      "auditedIds": [
+        "rumi-001",
+        "rumi-002",
+        "rumi-003",
+        "rumi-004",
+        "rumi-005",
+        "rumi-006",
+        "rumi-007",
+        "rumi-008",
+        "rumi-009",
+        "rumi-010",
+        "rumi-011",
+        "rumi-012",
+        "rumi-013",
+        "rumi-014",
+        "rumi-015",
+        "rumi-016",
+        "rumi-017",
+        "rumi-018",
+        "rumi-019",
+        "rumi-020",
+        "rumi-021",
+        "rumi-022",
+        "rumi-023"
+      ]
     }
   ]
 }
