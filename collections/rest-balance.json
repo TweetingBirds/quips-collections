@@ -61,11 +61,11 @@
     },
     {
       "id": "rest-004",
-      "content": "Rest is not idleness, and to lie sometimes on the grass under trees on a summer's day, listening to the murmur of the water, or watching the clouds float across the sky, is by no means a waste of time.",
+      "content": "Rest is not idleness, and to lie sometimes on the grass under the trees on a summer's day, listening to the murmur of water, or watching the clouds float across the blue sky, is by no means waste of time.",
       "authorName": "John Lubbock",
-      "source": "The Use of Life (1894)",
+      "source": "The Use of Life (Macmillan, 1894), Ch. IV, \"Recreation,\" p. 69",
       "sourceType": "book",
-      "notes": "From the English polymath's book of practical wisdom.",
+      "notes": "From the English polymath's book of practical wisdom. Wording checked against an archive.org scan of the 1894 Macmillan edition; the popular version reads 'under trees', 'the murmur of the water', 'across the sky' and 'a waste of time'.",
       "tags": [
         "rest",
         "nature",
@@ -77,11 +77,11 @@
     },
     {
       "id": "rest-005",
-      "content": "There is a time for many words, and there is also a time for sleep.",
+      "content": "There is a time for many words and there is a time for sleep.",
       "authorName": "Homer",
-      "source": "The Odyssey (c. 8th century BCE)",
+      "source": "The Odyssey, Book 11 (S. H. Butcher and A. Lang trans., 1879)",
       "sourceType": "poem",
-      "notes": "Odysseus's words in Homer's epic; wording varies by translation.",
+      "notes": "Odysseus to Alcinous, who has asked him to keep telling his story late into the night. Wording varies by translation; this is Butcher and Lang's, checked against the Project Gutenberg text. The earlier version here ('...many words, and there is also a time for sleep') matched no translation found.",
       "tags": [
         "rest",
         "language",
@@ -159,15 +159,15 @@
       "id": "rest-010",
       "content": "He that can take rest is greater than he that can take cities.",
       "authorName": "Benjamin Franklin",
-      "source": "Poor Richard's Almanack (c. 1750s)",
+      "source": "Poor Richard's Almanack (1737)",
       "sourceType": "book",
-      "notes": "Another of Franklin's maxims on the value of rest over conquest.",
+      "notes": "Another of Franklin's maxims on the value of rest over conquest; it appears in Poor Richard for 1737, as printed in The Papers of Benjamin Franklin.",
       "tags": [
         "rest",
         "peace",
         "paradox"
       ],
-      "quoteDate": "c. 1750s",
+      "quoteDate": "1737",
       "verificationStatus": "verified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
