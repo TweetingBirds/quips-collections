@@ -176,6 +176,28 @@
       "collectionId": "childrens-literature",
       "quoteId": "kidlit-002",
       "note": "Read Across America Week runs March 2-6, timed to Dr. Seuss's birthday on March 2."
+    },
+    {
+      "weekStart": "2027-03-08",
+      "collectionId": "avatar-last-airbender",
+      "note": "Avatar: The Last Airbender — no event anchors this week, so coverage governs; never featured."
+    },
+    {
+      "weekStart": "2027-03-15",
+      "collectionId": "great-poems",
+      "note": "World Poetry Day falls on March 21 — the verse collection's turn lands on the day built for it."
+    },
+    {
+      "weekStart": "2027-03-22",
+      "collectionId": "words-of-jesus",
+      "quoteId": "jesus-030",
+      "note": "Easter Sunday falls on March 28 — Jesus's own words on resurrection and life open the week leading into it."
+    },
+    {
+      "weekStart": "2027-03-29",
+      "collectionId": "mark-twain-wit",
+      "quoteId": "twain-029",
+      "note": "April Fools' Day is April 1 — Twain's own line on the (exaggerated) report of his death is the week's built-in prank."
     }
   ]
 }
