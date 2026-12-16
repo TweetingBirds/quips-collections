@@ -9,7 +9,7 @@
   "iconName": "building.columns.fill",
   "category": "History & Speeches",
   "addedAt": "2026-09-15T12:00:00Z",
-  "lastUpdated": "2026-11-05T12:00:00Z",
+  "lastUpdated": "2026-12-14T12:00:00Z",
   "quotes": [
     {
       "id": "civic-001",
@@ -643,6 +643,23 @@
         "history"
       ],
       "addedAt": "2026-11-05T12:00:00Z"
+    },
+    {
+      "id": "civic-040",
+      "content": "Patriotism is the last refuge of a scoundrel.",
+      "authorName": "Samuel Johnson",
+      "source": "Spoken at the Literary Club, April 7, 1775, as reported by James Boswell, The Life of Samuel Johnson (1791); ed. G. B. Hill (Oxford, 1887), vol. II",
+      "sourceType": "book",
+      "quoteDate": "1775-04-07",
+      "verificationStatus": "verified",
+      "notes": "Wording checked against Boswell's entry for April 7, 1775 in Hill's edition; Boswell, who was at the dinner, adds at once that Johnson meant 'that pretended patriotism which so many, in all ages and countries, have made a cloak for self-interest,' and Johnson's 1774 pamphlet The Patriot defines the real thing as public conduct 'regulated by one single motive, the love of his country.'",
+      "tags": [
+        "politics",
+        "integrity",
+        "warning",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-14T12:00:00Z"
     }
   ]
 }

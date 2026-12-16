@@ -1247,7 +1247,7 @@
       "name": "Civic Life & Democracy",
       "description": "The vote, the jury, the town meeting, the dissent — voices on the daily work of governing ourselves.",
       "author": "Quips Editorial",
-      "quoteCount": 39,
+      "quoteCount": 40,
       "previewQuotes": [
         "The spirit of liberty is the spirit which is not too sure that it is right.",
         "Do not obey in advance. Most of the power of authoritarianism is freely given."
@@ -1258,9 +1258,9 @@
       "iconName": "building.columns.fill",
       "category": "History & Speeches",
       "addedAt": "2026-09-15T12:00:00Z",
-      "lastUpdated": "2026-11-05T12:00:00Z",
-      "contentHash": "sha256-qIURZIk/Zs9aLvBrCLDxeiwNZCN1YAh7nFvSxDSRTGI=",
-      "bytes": 29691
+      "lastUpdated": "2026-12-14T12:00:00Z",
+      "contentHash": "sha256-+5ECgbMHVOAHImc6dzKYao3CQPB3pkx46xOR3zPlDXo=",
+      "bytes": 30652
     },
     {
       "id": "cosmos-space",
