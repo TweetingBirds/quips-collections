@@ -493,6 +493,16 @@
     "notes": "Shakespeare wrote 'to gild refinèd gold, to paint the lily', Salisbury's complaint in King John (Act 4, Scene 2) about John's second coronation; the fused 'gild the lily' is a later misquotation. Merriam-Webster finds the separate images used correctly in the 1700s and the merged form from the 1860s; the Phrase Finder's earliest 'gild the lily' is 1895."
   },
   {
+    "slug": "root-of-all-evil",
+    "quote": "For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.",
+    "attribution": "1 Timothy 6:10, King James Version (popularly shortened to 'Money is the root of all evil')",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "bible-034",
+    "notes": "The KJV verse says 'the love of money', not money, is 'the root of all evil', in a passage that begins with contentment; the Greek has no article on 'root', so the ESV and NIV give 'a root of all kinds of evil(s)', and Tyndale's 1526 New Testament has 'covetousness is root of all evil'. The Vulgate's 'Radix malorum est cupiditas' is the Pardoner's text in Chaucer, and Diogenes Laertius credits Diogenes the Cynic with calling the love of money 'mother-city of all evils'."
+  },
+  {
     "slug": "johnson",
     "quote": "Patriotism is the last refuge of a scoundrel.",
     "attribution": "Samuel Johnson (as reported by James Boswell, The Life of Samuel Johnson, 1791)",

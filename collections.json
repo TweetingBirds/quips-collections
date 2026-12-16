@@ -767,7 +767,7 @@
       "name": "Bible Wisdom",
       "description": "Timeless verses of faith, hope, and love from the pages of Scripture.",
       "author": "Quips Editorial",
-      "quoteCount": 33,
+      "quoteCount": 34,
       "previewQuotes": [
         "The LORD is my shepherd; I shall not want.",
         "Be still, and know that I am God."
@@ -778,9 +778,9 @@
       "iconName": "book.closed.fill",
       "category": "Faith",
       "addedAt": "2026-07-01T01:58:18Z",
-      "lastUpdated": "2026-11-26T12:00:00Z",
-      "contentHash": "sha256-/GFCi70jYZTi7l+kkXGkmylEWNV6EUn5GZZnLai/pKo=",
-      "bytes": 19115
+      "lastUpdated": "2026-12-14T12:00:00Z",
+      "contentHash": "sha256-70hnJGvdbZPgk/kjqXG/bc3ExZlcVfiMsQcX2UN5//I=",
+      "bytes": 19981
     },
     {
       "id": "words-of-jesus",
