@@ -187,7 +187,7 @@
       "name": "Shakespeare",
       "description": "Timeless lines from the Bard's plays and sonnets, still echoing four centuries on.",
       "author": "Quips Editorial",
-      "quoteCount": 55,
+      "quoteCount": 56,
       "previewQuotes": [
         "To be, or not to be, that is the question.",
         "All the world's a stage, and all the men and women merely players."
@@ -198,9 +198,9 @@
       "iconName": "theatermasks.fill",
       "category": "Literature",
       "addedAt": "2026-06-28T02:20:43Z",
-      "lastUpdated": "2026-11-26T12:00:00Z",
-      "contentHash": "sha256-snTX26KeV6RHIqvdMs5IWH0Qd+SYNp+3xKCgh+GFY4k=",
-      "bytes": 29409
+      "lastUpdated": "2026-12-14T12:00:00Z",
+      "contentHash": "sha256-gL5CitAvDUC2bYqlOejdLtX1VxoH6BVRsrBhr5I4Czg=",
+      "bytes": 30296
     },
     {
       "id": "oscar-wilde",
@@ -459,8 +459,8 @@
       "category": "Wellness",
       "addedAt": "2026-07-01T12:47:46Z",
       "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-WX6gVvqo/GesmLbLwiTL7wnrSePskJ9dU4B0Xj1ib0M=",
-      "bytes": 15972
+      "contentHash": "sha256-AeQ08e5DdxAKGN91Cv8vPoZGfut//QJGvYhoNcHy+Wo=",
+      "bytes": 16927
     },
     {
       "id": "marvel-movies",
@@ -879,8 +879,8 @@
       "category": "Faith",
       "addedAt": "2026-07-01T01:58:18Z",
       "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-7RIzoQZkBisjCG7MES2WWQ56ZIvKredzB+0drrDqOoc=",
-      "bytes": 14024
+      "contentHash": "sha256-mYv9JbEzIE7x6h8/Xe70Ztoxj9X50JHXhxnGjqC6ONY=",
+      "bytes": 14034
     },
     {
       "id": "hadith",
@@ -1679,8 +1679,8 @@
       "category": "Video Games",
       "addedAt": "2026-07-01T12:47:46Z",
       "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-YzHTgxC1c5nOUeIajDCivkcGxiSxQL1Vp9hEqz4UJpM=",
-      "bytes": 14467
+      "contentHash": "sha256-qQhM0Lgg/1apwz+I8V2BW/n1JWTR+Jlhkw2+afjMTPo=",
+      "bytes": 14802
     },
     {
       "id": "starcraft",
