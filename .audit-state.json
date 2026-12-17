@@ -101,11 +101,11 @@
   "cursor": {
     "fileIndex": 72,
     "file": "scifi-screen",
-    "quoteIndex": 0,
-    "note": "scifi-screen scifi-001 is next."
+    "quoteIndex": 20,
+    "note": "scifi-screen scifi-021 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2092,
+  "totalQuotesAudited": 2112,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3522,6 +3522,45 @@
         "rumi-021",
         "rumi-022",
         "rumi-023"
+      ]
+    },
+    {
+      "runDate": "2026-12-17",
+      "file": "scifi-screen",
+      "quoteRange": "scifi-001..scifi-020",
+      "count": 20,
+      "passed": 16,
+      "flagged": 4,
+      "flaggedIds": [
+        "scifi-001",
+        "scifi-004",
+        "scifi-008",
+        "scifi-012"
+      ],
+      "issue": "scifi-001: credited to Obi-Wan, who never says it in A New Hope; Han and Dodonna do (AFI #8 credits Han). scifi-004: notes placed the line before the assault; it is spoken just after the Death Star explodes. scifi-008: dated to the 1966 premiere; first said in 'Amok Time' (1967-09-15). scifi-012: notes said first in 'Q Who'; first said in 'The Best of Both Worlds' (1990-06-18).",
+      "resolution": "All four corrected (attribution, notes, source and date). Checked against the A New Hope script (IMSDb), AFI 100 Movie Quotes, and Wikiquote/Wikipedia episode pages.",
+      "processNote": "Left unchanged but worth a look: scifi-007 ('This is the way') is dated to Chapter 1, but sources show it first in Chapter 3 'The Sin' and couldn't rule out Chapter 1; scifi-005 Han's exact 'bad feeling' wording varies by source.",
+      "auditedIds": [
+        "scifi-001",
+        "scifi-002",
+        "scifi-003",
+        "scifi-004",
+        "scifi-005",
+        "scifi-006",
+        "scifi-007",
+        "scifi-008",
+        "scifi-009",
+        "scifi-010",
+        "scifi-011",
+        "scifi-012",
+        "scifi-013",
+        "scifi-014",
+        "scifi-015",
+        "scifi-016",
+        "scifi-017",
+        "scifi-018",
+        "scifi-019",
+        "scifi-020"
       ]
     }
   ]
