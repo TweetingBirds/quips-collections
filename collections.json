@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-14T12:00:00Z",
+  "lastUpdated": "2026-12-17T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -227,7 +227,7 @@
       "name": "Sherlock Holmes",
       "description": "The sharp deductions, dry wit, and enduring friendship of Sherlock Holmes and Dr. Watson, drawn straight from Arthur Conan Doyle's canon.",
       "author": "Quips Editorial",
-      "quoteCount": 49,
+      "quoteCount": 52,
       "previewQuotes": [
         "You see, but you do not observe. The distinction is clear.",
         "Come, Watson, come! The game is afoot."
@@ -238,9 +238,9 @@
       "iconName": "magnifyingglass",
       "category": "Literature",
       "addedAt": "2026-06-28T02:20:43Z",
-      "lastUpdated": "2026-11-19T12:00:00Z",
-      "contentHash": "sha256-eOuvaeP0SvTy8RYOcQfhiMaMQUL4RSa8CjJyrCfkShI=",
-      "bytes": 27820
+      "lastUpdated": "2026-12-17T12:00:00Z",
+      "contentHash": "sha256-kTy+L3RewINH+LnxFj20l8Udo5qJbRSgU7G6RqKGs8c=",
+      "bytes": 29898
     },
     {
       "id": "edgar-allan-poe",
@@ -267,7 +267,7 @@
       "name": "Jane Austen",
       "description": "Wit, romance, and razor-sharp social observation from the novels of England's most beloved chronicler of the human heart.",
       "author": "Quips Editorial",
-      "quoteCount": 39,
+      "quoteCount": 41,
       "previewQuotes": [
         "You pierce my soul. I am half agony, half hope.",
         "If I loved you less, I might be able to talk about it more."
@@ -278,9 +278,9 @@
       "iconName": "heart.fill",
       "category": "Literature",
       "addedAt": "2026-06-28T02:20:43Z",
-      "lastUpdated": "2026-12-10T12:00:00Z",
-      "contentHash": "sha256-HYm9DOuiEv5l5xD2240Fb/mFjl+wZ0knuTh3fMCzZ+Q=",
-      "bytes": 20846
+      "lastUpdated": "2026-12-17T12:00:00Z",
+      "contentHash": "sha256-a10+TKQ1gUE3/za44v0OalTSd+1ZOtptxfSYa8XS9wc=",
+      "bytes": 22081
     },
     {
       "id": "great-poems",
@@ -1527,7 +1527,7 @@
       "name": "Thoreau & Walden",
       "description": "Simplicity, solitude, and deliberate living from the sage of Walden Pond.",
       "author": "Quips Editorial",
-      "quoteCount": 33,
+      "quoteCount": 35,
       "previewQuotes": [
         "We need the tonic of wildness.",
         "Things do not change; we change."
@@ -1538,9 +1538,9 @@
       "iconName": "tree.fill",
       "category": "Nature",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-11-19T12:00:00Z",
-      "contentHash": "sha256-YZ85XQ79TNWWU0Mn34xnUnBGrkSwtwqxFyTv1Uy5adQ=",
-      "bytes": 19190
+      "lastUpdated": "2026-12-17T12:00:00Z",
+      "contentHash": "sha256-4gwAir/4aLcI2VjMWjldS7R3MqqGTJfMGsi/DYetcBo=",
+      "bytes": 20564
     },
     {
       "id": "earth-and-the-wild",

@@ -9,7 +9,7 @@
   "iconName": "tree.fill",
   "category": "Nature",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-11-19T12:00:00Z",
+  "lastUpdated": "2026-12-17T12:00:00Z",
   "quotes": [
     {
       "id": "thoreau-001",
@@ -538,6 +538,39 @@
       ],
       "verificationStatus": "verified",
       "addedAt": "2026-11-19T12:00:00Z"
+    },
+    {
+      "id": "thoreau-034",
+      "content": "I would rather sit on a pumpkin and have it all to myself than be crowded on a velvet cushion.",
+      "authorName": "Henry David Thoreau",
+      "source": "Walden, \"Economy\" (1854)",
+      "quoteDate": "1854",
+      "sourceType": "book",
+      "notes": "Thoreau on choosing plain independence over shared luxury, checked against the Project Gutenberg text of Walden (eBook #205).",
+      "tags": [
+        "simplicity",
+        "freedom",
+        "contentment",
+        "wit"
+      ],
+      "verificationStatus": "verified",
+      "addedAt": "2026-12-17T12:00:00Z"
+    },
+    {
+      "id": "thoreau-035",
+      "content": "If a man does not keep pace with his companions, perhaps it is because he hears a different drummer. Let him step to the music which he hears, however measured or far away.",
+      "authorName": "Henry David Thoreau",
+      "source": "Walden, \"Conclusion\" (1854)",
+      "quoteDate": "1854",
+      "sourceType": "book",
+      "notes": "The source of the 'different drummer' idiom, checked against the Project Gutenberg text of Walden (eBook #205), not the common 'marches to the beat of a different drummer' paraphrase.",
+      "tags": [
+        "authenticity",
+        "identity",
+        "advice"
+      ],
+      "verificationStatus": "verified",
+      "addedAt": "2026-12-17T12:00:00Z"
     }
   ]
 }

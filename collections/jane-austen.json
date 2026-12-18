@@ -9,7 +9,7 @@
   "iconName": "heart.fill",
   "category": "Literature",
   "addedAt": "2026-06-28T02:20:43Z",
-  "lastUpdated": "2026-12-10T12:00:00Z",
+  "lastUpdated": "2026-12-17T12:00:00Z",
   "quotes": [
     {
       "id": "austen-001",
@@ -635,6 +635,38 @@
       ],
       "verificationStatus": "verified",
       "addedAt": "2026-12-10T12:00:00Z"
+    },
+    {
+      "id": "austen-040",
+      "content": "Think only of the past as its remembrance gives you pleasure.",
+      "authorName": "Jane Austen",
+      "source": "Pride and Prejudice, Vol. III, Ch. XVI (1813)",
+      "sourceType": "book",
+      "quoteDate": "1813",
+      "notes": "Elizabeth to Darcy after their engagement, offering 'some of my philosophy' about his letter; wording follows the Project Gutenberg text (eBook #1342, ch. 58).",
+      "tags": [
+        "memory",
+        "forgiveness",
+        "advice"
+      ],
+      "verificationStatus": "verified",
+      "addedAt": "2026-12-17T12:00:00Z"
+    },
+    {
+      "id": "austen-041",
+      "content": "Angry people are not always wise.",
+      "authorName": "Jane Austen",
+      "source": "Pride and Prejudice, Vol. III, Ch. III (1813)",
+      "sourceType": "book",
+      "quoteDate": "1813",
+      "notes": "Narration on Miss Bingley's jealous sniping at Elizabeth at Pemberley, a clause lifted from a longer sentence and capitalised; wording follows the Project Gutenberg text (eBook #1342, ch. 45).",
+      "tags": [
+        "anger",
+        "wisdom",
+        "aphorism"
+      ],
+      "verificationStatus": "verified",
+      "addedAt": "2026-12-17T12:00:00Z"
     }
   ]
 }

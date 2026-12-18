@@ -9,7 +9,7 @@
   "iconName": "magnifyingglass",
   "category": "Literature",
   "addedAt": "2026-06-28T02:20:43Z",
-  "lastUpdated": "2026-11-19T12:00:00Z",
+  "lastUpdated": "2026-12-17T12:00:00Z",
   "quotes": [
     {
       "id": "sherlock-001",
@@ -790,6 +790,55 @@
         "advice"
       ],
       "addedAt": "2026-11-19T12:00:00Z"
+    },
+    {
+      "id": "sherlock-050",
+      "content": "Life is infinitely stranger than anything which the mind of man could invent.",
+      "authorName": "Sherlock Holmes",
+      "source": "A Case of Identity (1891)",
+      "sourceType": "book",
+      "quoteDate": "1891",
+      "verificationStatus": "verified",
+      "notes": "The story's opening line, spoken to Watson by the fire at Baker Street (the original reads 'life is…' mid-sentence after 'My dear fellow,'), checked against the Project Gutenberg text of The Adventures of Sherlock Holmes (eBook #1661).",
+      "tags": [
+        "wonder",
+        "imagination",
+        "truth",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-17T12:00:00Z"
+    },
+    {
+      "id": "sherlock-051",
+      "content": "Depend upon it, there is nothing so unnatural as the commonplace.",
+      "authorName": "Sherlock Holmes",
+      "source": "A Case of Identity (1891)",
+      "sourceType": "book",
+      "quoteDate": "1891",
+      "verificationStatus": "verified",
+      "notes": "Holmes arguing that police reports lose the telling details of ordinary life, checked against the Project Gutenberg text of The Adventures of Sherlock Holmes (eBook #1661).",
+      "tags": [
+        "curiosity",
+        "truth",
+        "paradox"
+      ],
+      "addedAt": "2026-12-17T12:00:00Z"
+    },
+    {
+      "id": "sherlock-052",
+      "content": "This Agency stands flat-footed upon the ground, and there it must remain. The world is big enough for us. No ghosts need apply.",
+      "authorName": "Sherlock Holmes",
+      "source": "The Adventure of the Sussex Vampire (1924)",
+      "sourceType": "book",
+      "quoteDate": "1924",
+      "verificationStatus": "verified",
+      "notes": "Holmes dismissing the vampire legend before taking Robert Ferguson's case; first printed in The Strand Magazine, January 1924, and checked against the Project Gutenberg text of The Case-Book of Sherlock Holmes (eBook #69700).",
+      "tags": [
+        "science",
+        "doubt",
+        "wit"
+      ],
+      "addedAt": "2026-12-17T12:00:00Z"
     }
   ]
 }
