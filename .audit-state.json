@@ -101,11 +101,11 @@
   "cursor": {
     "fileIndex": 72,
     "file": "scifi-screen",
-    "quoteIndex": 20,
-    "note": "scifi-screen scifi-021 is next."
+    "quoteIndex": 40,
+    "note": "scifi-screen scifi-041 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2112,
+  "totalQuotesAudited": 2132,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3561,6 +3561,42 @@
         "scifi-018",
         "scifi-019",
         "scifi-020"
+      ]
+    },
+    {
+      "runDate": "2026-12-18",
+      "file": "scifi-screen",
+      "quoteRange": "scifi-021..scifi-040",
+      "count": 20,
+      "passed": 18,
+      "flagged": 2,
+      "flaggedIds": [
+        "scifi-021",
+        "scifi-034"
+      ],
+      "issue": "scifi-034: cited the 2004 series (2004-10-18); Adama first says it in the 2003 miniseries, Part 2 (2003-12-09). scifi-021: the Alien tagline has no comma after 'In space'.",
+      "resolution": "Both corrected. Checked against Wikiquote (BSG 2003 miniseries; Alien) and Wikipedia (miniseries air dates).",
+      "auditedIds": [
+        "scifi-021",
+        "scifi-022",
+        "scifi-023",
+        "scifi-024",
+        "scifi-025",
+        "scifi-026",
+        "scifi-027",
+        "scifi-028",
+        "scifi-029",
+        "scifi-030",
+        "scifi-031",
+        "scifi-032",
+        "scifi-033",
+        "scifi-034",
+        "scifi-035",
+        "scifi-036",
+        "scifi-037",
+        "scifi-038",
+        "scifi-039",
+        "scifi-040"
       ]
     }
   ]
