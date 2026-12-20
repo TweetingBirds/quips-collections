@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 72,
-    "file": "scifi-screen",
-    "quoteIndex": 20,
-    "note": "scifi-screen scifi-021 is next."
+    "fileIndex": 74,
+    "file": "self-compassion",
+    "quoteIndex": 0,
+    "note": "self-compassion sc-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2112,
+  "totalQuotesAudited": 2174,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3561,6 +3561,125 @@
         "scifi-018",
         "scifi-019",
         "scifi-020"
+      ]
+    },
+    {
+      "runDate": "2026-12-18",
+      "file": "scifi-screen",
+      "quoteRange": "scifi-021..scifi-040",
+      "count": 20,
+      "passed": 18,
+      "flagged": 2,
+      "flaggedIds": [
+        "scifi-021",
+        "scifi-034"
+      ],
+      "issue": "scifi-034: cited the 2004 series (2004-10-18); Adama first says it in the 2003 miniseries, Part 2 (2003-12-09). scifi-021: the Alien tagline has no comma after 'In space'.",
+      "resolution": "Both corrected. Checked against Wikiquote (BSG 2003 miniseries; Alien) and Wikipedia (miniseries air dates).",
+      "auditedIds": [
+        "scifi-021",
+        "scifi-022",
+        "scifi-023",
+        "scifi-024",
+        "scifi-025",
+        "scifi-026",
+        "scifi-027",
+        "scifi-028",
+        "scifi-029",
+        "scifi-030",
+        "scifi-031",
+        "scifi-032",
+        "scifi-033",
+        "scifi-034",
+        "scifi-035",
+        "scifi-036",
+        "scifi-037",
+        "scifi-038",
+        "scifi-039",
+        "scifi-040"
+      ]
+    },
+    {
+      "runDate": "2026-12-19",
+      "file": "scifi-screen + seinfeld",
+      "quoteRange": "scifi-041..scifi-056, seinfeld-001..seinfeld-004",
+      "count": 20,
+      "passed": 19,
+      "flagged": 1,
+      "flaggedIds": [
+        "scifi-041"
+      ],
+      "issue": "scifi-041: quoteDate 1973-04-06 matched no source; the film opened April 18 (LA) / April 19 (NY), 1973.",
+      "resolution": "quoteDate set to 1973-04-19 (Wikipedia; AFI Catalog premiere info), with a note. scifi-screen finishes this pass.",
+      "auditedIds": [
+        "scifi-041",
+        "scifi-042",
+        "scifi-043",
+        "scifi-044",
+        "scifi-045",
+        "scifi-046",
+        "scifi-047",
+        "scifi-048",
+        "scifi-049",
+        "scifi-050",
+        "scifi-051",
+        "scifi-052",
+        "scifi-053",
+        "scifi-054",
+        "scifi-055",
+        "scifi-056",
+        "seinfeld-001",
+        "seinfeld-002",
+        "seinfeld-003",
+        "seinfeld-004"
+      ]
+    },
+    {
+      "runDate": "2026-12-20",
+      "file": "seinfeld",
+      "quoteRange": "seinfeld-005..seinfeld-026",
+      "count": 22,
+      "passed": 10,
+      "flagged": 12,
+      "flaggedIds": [
+        "seinfeld-006",
+        "seinfeld-013",
+        "seinfeld-014",
+        "seinfeld-015",
+        "seinfeld-017",
+        "seinfeld-018",
+        "seinfeld-019",
+        "seinfeld-020",
+        "seinfeld-023",
+        "seinfeld-024",
+        "seinfeld-025",
+        "seinfeld-026"
+      ],
+      "issue": "Wrong episodes cited (006, 014, 015, 018, 020, 023), wrong speaker (025 is Izzy Mandelbaum, 026 is Jerry), wording (013, 026), and three lines found in no transcript (017, 019, 024).",
+      "resolution": "Episodes, dates, speakers and wording corrected against seinfeldscripts.com transcripts, Wikiquote and Wikipedia; 017, 019, 024 set to unverified. seinfeld finishes this pass.",
+      "auditedIds": [
+        "seinfeld-005",
+        "seinfeld-006",
+        "seinfeld-007",
+        "seinfeld-008",
+        "seinfeld-009",
+        "seinfeld-010",
+        "seinfeld-011",
+        "seinfeld-012",
+        "seinfeld-013",
+        "seinfeld-014",
+        "seinfeld-015",
+        "seinfeld-016",
+        "seinfeld-017",
+        "seinfeld-018",
+        "seinfeld-019",
+        "seinfeld-020",
+        "seinfeld-021",
+        "seinfeld-022",
+        "seinfeld-023",
+        "seinfeld-024",
+        "seinfeld-025",
+        "seinfeld-026"
       ]
     }
   ]
