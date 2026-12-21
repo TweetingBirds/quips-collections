@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-17T12:00:00Z",
+  "lastUpdated": "2026-12-21T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -1307,7 +1307,7 @@
       "name": "Curiosity & Discovery",
       "description": "The restless spirit of invention and inquiry that pushes the boundary of the known.",
       "author": "Quips Editorial",
-      "quoteCount": 28,
+      "quoteCount": 29,
       "previewQuotes": [
         "Like what you do, and then you will do your best.",
         "Machines take me by surprise with great frequency."
@@ -1318,9 +1318,9 @@
       "iconName": "sparkle.magnifyingglass",
       "category": "Science",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-ShuC5lOTy8cB2BeP/cxgfD2/xEkDBhsOfym9L35/I7w=",
-      "bytes": 19181
+      "lastUpdated": "2026-12-21T12:00:00Z",
+      "contentHash": "sha256-Etg5F5qmBv5vxyRP2MAOtRr1Ui8YXyQViIZtRn8RjY0=",
+      "bytes": 20471
     },
     {
       "id": "bob-dylan",
