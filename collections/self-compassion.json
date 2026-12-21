@@ -31,16 +31,16 @@
       "id": "sc-002",
       "content": "Talk to yourself like you would to someone you love.",
       "authorName": "Brené Brown",
-      "source": "The Gifts of Imperfection (2010)",
-      "sourceType": "book",
-      "notes": "From Brown's book on letting go of who we think we should be.",
+      "source": "Attributed",
+      "sourceType": "unspecified",
+      "notes": "Widely credited to Brown, but this wording is not found in The Gifts of Imperfection (2010), which it was cited to. The idea is one of the shame-resilience steps in Daring Greatly (2012), where her phrasing differs. Date is estimated from that book.",
       "tags": [
         "compassion",
         "language",
         "advice"
       ],
-      "quoteDate": "2010",
-      "verificationStatus": "verified",
+      "quoteDate": "c. 2012",
+      "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
@@ -111,16 +111,16 @@
       "id": "sc-007",
       "content": "Compassion for others begins with kindness to ourselves.",
       "authorName": "Pema Chödrön",
-      "source": "The Places That Scare You (2001)",
-      "sourceType": "book",
-      "notes": "From the American Buddhist nun's guide to fearlessness in difficult times.",
+      "source": "Attributed",
+      "sourceType": "unspecified",
+      "notes": "Circulates under Chödrön's name without a citation; it is not found in The Places That Scare You (2001), which it was cited to. The idea, that compassion for others grows out of compassion for oneself, runs through her teaching (Start Where You Are, 1994). Date is a broad estimate from the period of her principal books.",
       "tags": [
         "compassion",
         "kindness",
         "aphorism"
       ],
-      "quoteDate": "2001",
-      "verificationStatus": "verified",
+      "quoteDate": "c. 2000s",
+      "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
@@ -174,16 +174,16 @@
     {
       "id": "sc-011",
       "content": "You yourself, as much as anybody in the entire universe, deserve your love and affection.",
-      "authorName": "Buddha",
-      "source": "Attributed (traditional Buddhist teaching)",
+      "authorName": "Sharon Salzberg",
+      "source": "Attributed (Woman of Power, 1989; Lovingkindness, 1995)",
       "sourceType": "unspecified",
-      "notes": "Widely attributed to the Buddha; the phrasing is a modern rendering rather than a canonical text. The century is a broad estimate for this modern English rendering; the sentiment echoes Udana 5.1.",
+      "notes": "Often credited to the Buddha, but the earliest traced appearances are Sharon Salzberg's, in Woman of Power magazine (1989) and her book Lovingkindness (1995), where she presents it as a traditional teaching (Bodhipaksa, Tricycle, Fall 2013). No canonical text has this wording; the nearest, Udana 5.1, turns the other way: since everyone holds themselves dear, one who loves oneself should not harm others.",
       "tags": [
         "identity",
         "love",
         "aphorism"
       ],
-      "quoteDate": "c. 20th century",
+      "quoteDate": "c. 1989",
       "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
@@ -285,18 +285,18 @@
     },
     {
       "id": "sc-018",
-      "content": "A single act of kindness throws out roots in all directions, and the roots spring up and make new trees.",
-      "authorName": "Amelia Earhart",
-      "source": "Attributed (c. 1930s)",
-      "sourceType": "unspecified",
-      "notes": "Attributed to the aviation pioneer.",
+      "content": "The single act of kindness throws out roots in all directions, and the roots spring up and make fresh trees.",
+      "authorName": "Frederick William Faber",
+      "source": "Spiritual Conferences (1859), \"Kindness\"",
+      "sourceType": "book",
+      "notes": "From the Oratorian priest's conference on kindness; wording checked against the 1901 Washbourne edition of Kindness, which reprints it (\"On Kindness in General\"). Long misattributed to Amelia Earhart, often as \"A single act of kindness... make new trees.\"",
       "tags": [
         "legacy",
         "kindness",
         "lyrical"
       ],
-      "quoteDate": "c. 1930s",
-      "verificationStatus": "attributed",
+      "quoteDate": "1859",
+      "verificationStatus": "verified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
