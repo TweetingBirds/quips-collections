@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 74,
-    "file": "self-compassion",
-    "quoteIndex": 20,
-    "note": "self-compassion sc-021 is next."
+    "fileIndex": 75,
+    "file": "shakespeare",
+    "quoteIndex": 21,
+    "note": "shakespeare shakespeare-022 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2194,
+  "totalQuotesAudited": 2226,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3719,6 +3719,59 @@
         "sc-018",
         "sc-019",
         "sc-020"
+      ]
+    },
+    {
+      "runDate": "2026-12-22",
+      "file": "self-compassion + shakespeare",
+      "quoteRange": "sc-021..sc-031, shakespeare-001..shakespeare-021",
+      "count": 32,
+      "passed": 26,
+      "flagged": 6,
+      "flaggedIds": [
+        "sc-021",
+        "sc-022",
+        "sc-025",
+        "sc-026",
+        "sc-027",
+        "sc-028"
+      ],
+      "issue": "sc-021 is not Twain's and sc-022 is not Angelou's (Quote Investigator). sc-025 and sc-026 were misworded. sc-026, sc-027 and sc-028 had no source, though each is in a book by its author.",
+      "resolution": "sc-021 credited to Bovee and sc-022 to Buehner, both still attributed. sc-025 reworded to match Neff (2011). sc-026 (Dyer 1993, reworded), sc-027 (Buscaglia 1992) and sc-028 (Gibran 1962) sourced and marked verified. self-compassion finishes this pass.",
+      "processNote": "archive.org full-text search (creator:<name> \"phrase\") finds lines inside scanned books; try it on the five quotes the 2026-12-21 run could not confirm.",
+      "auditedIds": [
+        "sc-021",
+        "sc-022",
+        "sc-023",
+        "sc-024",
+        "sc-025",
+        "sc-026",
+        "sc-027",
+        "sc-028",
+        "sc-029",
+        "sc-030",
+        "sc-031",
+        "shakespeare-001",
+        "shakespeare-002",
+        "shakespeare-003",
+        "shakespeare-004",
+        "shakespeare-005",
+        "shakespeare-006",
+        "shakespeare-007",
+        "shakespeare-008",
+        "shakespeare-009",
+        "shakespeare-010",
+        "shakespeare-011",
+        "shakespeare-012",
+        "shakespeare-013",
+        "shakespeare-014",
+        "shakespeare-015",
+        "shakespeare-016",
+        "shakespeare-017",
+        "shakespeare-018",
+        "shakespeare-019",
+        "shakespeare-020",
+        "shakespeare-021"
       ]
     }
   ]
