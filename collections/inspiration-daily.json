@@ -9,7 +9,7 @@
   "iconName": "sunrise.fill",
   "category": "Inspiration",
   "addedAt": "2026-06-27T20:29:50Z",
-  "lastUpdated": "2026-12-07T12:00:00Z",
+  "lastUpdated": "2026-12-21T12:00:00Z",
   "quotes": [
     {
       "id": "di-001",
@@ -576,6 +576,22 @@
         "one-liner"
       ],
       "addedAt": "2026-12-07T12:00:00Z"
+    },
+    {
+      "id": "di-036",
+      "content": "If you give a man a fish he is hungry again in an hour. If you teach him to catch a fish you do him a good turn.",
+      "authorName": "Anne Isabella Thackeray Ritchie",
+      "source": "Mrs. Dymond, ch. XXII, \"St. Cloud Before the Storm\" (Harper & Brothers, New York, 1885, p. 185; Smith, Elder, London, 1890 printing, p. 342); serialized in Macmillan's Magazine, August 1885",
+      "sourceType": "book",
+      "quoteDate": "1885",
+      "verificationStatus": "verified",
+      "notes": "The earliest known form of 'Give a man a fish and you feed him for a day; teach a man to fish and you feed him for a lifetime,' which is variously credited to Lao Tzu, Maimonides, or a Chinese, Native American or Italian proverb, none with early evidence (Quote Investigator); in the novel the character Max Du Parc says it mid-sentence ('I suppose the Patron meant that if you give a man a fish...'), and the 'lifetime' ending appears from 1961. Wording checked against Internet Archive scans of the 1885 Harper edition and an 1890 Smith, Elder printing.",
+      "tags": [
+        "teaching",
+        "generosity",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-21T12:00:00Z"
     }
   ]
 }
