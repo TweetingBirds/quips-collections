@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 73,
-    "file": "seinfeld",
-    "quoteIndex": 4,
-    "note": "seinfeld seinfeld-005 is next."
+    "fileIndex": 74,
+    "file": "self-compassion",
+    "quoteIndex": 0,
+    "note": "self-compassion sc-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2152,
+  "totalQuotesAudited": 2174,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3632,6 +3632,54 @@
         "seinfeld-002",
         "seinfeld-003",
         "seinfeld-004"
+      ]
+    },
+    {
+      "runDate": "2026-12-20",
+      "file": "seinfeld",
+      "quoteRange": "seinfeld-005..seinfeld-026",
+      "count": 22,
+      "passed": 10,
+      "flagged": 12,
+      "flaggedIds": [
+        "seinfeld-006",
+        "seinfeld-013",
+        "seinfeld-014",
+        "seinfeld-015",
+        "seinfeld-017",
+        "seinfeld-018",
+        "seinfeld-019",
+        "seinfeld-020",
+        "seinfeld-023",
+        "seinfeld-024",
+        "seinfeld-025",
+        "seinfeld-026"
+      ],
+      "issue": "Wrong episodes cited (006, 014, 015, 018, 020, 023), wrong speaker (025 is Izzy Mandelbaum, 026 is Jerry), wording (013, 026), and three lines found in no transcript (017, 019, 024).",
+      "resolution": "Episodes, dates, speakers and wording corrected against seinfeldscripts.com transcripts, Wikiquote and Wikipedia; 017, 019, 024 set to unverified. seinfeld finishes this pass.",
+      "auditedIds": [
+        "seinfeld-005",
+        "seinfeld-006",
+        "seinfeld-007",
+        "seinfeld-008",
+        "seinfeld-009",
+        "seinfeld-010",
+        "seinfeld-011",
+        "seinfeld-012",
+        "seinfeld-013",
+        "seinfeld-014",
+        "seinfeld-015",
+        "seinfeld-016",
+        "seinfeld-017",
+        "seinfeld-018",
+        "seinfeld-019",
+        "seinfeld-020",
+        "seinfeld-021",
+        "seinfeld-022",
+        "seinfeld-023",
+        "seinfeld-024",
+        "seinfeld-025",
+        "seinfeld-026"
       ]
     }
   ]
