@@ -9,7 +9,7 @@
   "iconName": "magnifyingglass",
   "category": "Literature",
   "addedAt": "2026-06-28T02:20:43Z",
-  "lastUpdated": "2026-12-17T12:00:00Z",
+  "lastUpdated": "2026-12-23T12:00:00Z",
   "quotes": [
     {
       "id": "sherlock-001",
@@ -83,7 +83,7 @@
       "sourceType": "book",
       "quoteDate": "1890",
       "verificationStatus": "verified",
-      "notes": "Holmes invites Watson to deduce the history of a pocket watch for himself.",
+      "notes": "Holmes, impatient, tells Watson to work out for himself the strange footmarks found at the scene of Bartholomew Sholto's murder.",
       "tags": [
         "teaching",
         "craft",
@@ -147,7 +147,7 @@
       "sourceType": "book",
       "quoteDate": "1892",
       "verificationStatus": "verified",
-      "notes": "Holmes introduces himself to a wary salesman while tracing a stolen jewel.",
+      "notes": "Holmes introduces himself to a frightened James Ryder, whom he has just overheard questioning a goose salesman, while tracing a stolen jewel.",
       "tags": [
         "identity",
         "work",
@@ -190,12 +190,12 @@
     {
       "id": "sherlock-012",
       "content": "Mediocrity knows nothing higher than itself; but talent instantly recognizes genius.",
-      "authorName": "Sherlock Holmes",
+      "authorName": "Dr. John Watson",
       "source": "The Valley of Fear (1915)",
       "sourceType": "book",
       "quoteDate": "1915",
       "verificationStatus": "verified",
-      "notes": "Holmes praises Inspector MacDonald's willingness to seek out the help of a superior mind.",
+      "notes": "Watson's narration, not Holmes's speech: he is explaining why Inspector MacDonald, talented enough to recognize genius, so readily consults Holmes.",
       "tags": [
         "excellence",
         "ignorance",
@@ -243,7 +243,7 @@
       "sourceType": "book",
       "quoteDate": "1923",
       "verificationStatus": "verified",
-      "notes": "Holmes's characteristically terse telegram summoning Watson to Baker Street.",
+      "notes": "A characteristically laconic message, signed 'S.H.', summoning Watson to Baker Street one Sunday evening in September 1903.",
       "tags": [
         "friendship",
         "humor",
@@ -323,7 +323,7 @@
       "sourceType": "book",
       "quoteDate": "1891",
       "verificationStatus": "verified",
-      "notes": "Holmes notes that the stranger and more featureless a crime, the harder it is to solve.",
+      "notes": "Holmes argues that an unusual crime is easier to solve, and that 'the more featureless and commonplace a crime is, the more difficult it is to bring it home.'",
       "tags": [
         "curiosity",
         "craft",
@@ -387,7 +387,7 @@
       "sourceType": "book",
       "quoteDate": "1887",
       "verificationStatus": "verified",
-      "notes": "Holmes insists on examining the scene himself rather than relying on reports.",
+      "notes": "Holmes, on the way to question Constable John Rance, who found the body, though his mind is already made up about the case.",
       "tags": [
         "truth",
         "science",
@@ -547,7 +547,7 @@
       "sourceType": "book",
       "quoteDate": "1891",
       "verificationStatus": "verified",
-      "notes": "Watson's opening words on Irene Adler, the one person to ever outwit Holmes.",
+      "notes": "Watson's opening words on Irene Adler, the woman who outwitted Holmes.",
       "tags": [
         "love",
         "identity",
@@ -643,7 +643,7 @@
       "sourceType": "book",
       "quoteDate": "1903",
       "verificationStatus": "verified",
-      "notes": "Holmes explains his confidence in cracking the stick-figure cipher.",
+      "notes": "Holmes tells Abe Slaney how he could write a note in the dancing-men cipher, which Slaney believed only his Chicago gang knew.",
       "tags": [
         "curiosity",
         "science",
@@ -699,11 +699,11 @@
       "id": "sherlock-044",
       "content": "It is a mistake to confound strangeness with mystery. The most commonplace crime is often the most mysterious because it presents no new or special features from which deductions may be drawn.",
       "authorName": "Sherlock Holmes",
-      "source": "A Study in Scarlet, Part I, Ch. 3 \"The Lauriston Garden Mystery\" (1887)",
+      "source": "A Study in Scarlet, Part I, Ch. 7 \"Light in the Darkness\" (1887)",
       "sourceType": "book",
       "quoteDate": "1887",
       "verificationStatus": "verified",
-      "notes": "Holmes needles Inspector Gregson, arguing that a case's sensational trappings make it easier, not harder, to solve.",
+      "notes": "Holmes to Watson and the inspectors Gregson and Lestrade, arguing that a case's sensational trappings make it easier, not harder, to solve.",
       "tags": [
         "truth",
         "curiosity",
@@ -719,7 +719,7 @@
       "sourceType": "book",
       "quoteDate": "1891",
       "verificationStatus": "verified",
-      "notes": "Holmes restates his core methodology to Watson while examining the scene of old McCarthy's murder.",
+      "notes": "Holmes explains to Watson how he read the killer's height, boots and habits from traces at the scene of old McCarthy's murder.",
       "tags": [
         "craft",
         "curiosity",
@@ -735,7 +735,7 @@
       "sourceType": "book",
       "quoteDate": "1892",
       "verificationStatus": "verified",
-      "notes": "Inspector Gregory's exchange with Holmes on the train; Holmes's insight that the guard dog stayed silent because it knew the culprit is the case's central clue.",
+      "notes": "Inspector Gregory's exchange with Holmes in the carriage as they leave the King's Pyland stables; Holmes's insight that the guard dog stayed silent because it knew the culprit is the case's central clue.",
       "tags": [
         "curiosity",
         "truth",
