@@ -9,7 +9,7 @@
   "iconName": "megaphone.fill",
   "category": "History & Speeches",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-12-03T12:00:00Z",
+  "lastUpdated": "2026-12-21T12:00:00Z",
   "quotes": [
     {
       "id": "speech-001",
@@ -687,6 +687,23 @@
         "identity",
         "rallying-cry"
       ]
+    },
+    {
+      "id": "speech-043",
+      "content": "Speak softly and carry a big stick—you will go far.",
+      "authorName": "Unknown (popularized by Theodore Roosevelt, who called it a West African proverb)",
+      "source": "Theodore Roosevelt, \"National Duties,\" address at the Minnesota State Fair, St. Paul (September 2, 1901), in The Strenuous Life: Essays and Addresses (The Century Co., New York, 1902), p. 288",
+      "quoteDate": "1901-09-02",
+      "verificationStatus": "unverified",
+      "sourceType": "speech",
+      "notes": "Attribution is the failing axis: the wording is exact in the printed 1901 address, but Roosevelt introduces it as 'the old proverb,' and in a January 26, 1900 letter to Henry L. Sprague (Library of Congress, thought to be its first recorded use) he called it a West African proverb; no earlier source, African or otherwise, has been found, so he may have coined it himself.",
+      "tags": [
+        "power",
+        "politics",
+        "aphorism",
+        "advice"
+      ],
+      "addedAt": "2026-12-21T12:00:00Z"
     }
   ]
 }
