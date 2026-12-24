@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 77,
-    "file": "sikh-wisdom",
+    "fileIndex": 78,
+    "file": "spider-man",
     "quoteIndex": 0,
-    "note": "sikh-wisdom sikh-001 is next."
+    "note": "spider-man spidey-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2313,
+  "totalQuotesAudited": 2333,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3884,6 +3884,41 @@
         "sherlock-050",
         "sherlock-051",
         "sherlock-052"
+      ]
+    },
+    {
+      "runDate": "2026-12-24",
+      "file": "sikh-wisdom",
+      "quoteRange": "sikh-001..sikh-020",
+      "count": 20,
+      "passed": 19,
+      "flagged": 1,
+      "flaggedIds": [
+        "sikh-013"
+      ],
+      "issue": "sikh-013 was misworded: the translation reads 'with your head in hand', not 'with your head in your palm'.",
+      "resolution": "Wording fixed against SriGranth.org (Ang 1412) and the BaniDB copy of the same translation. sikh-wisdom finishes this pass.",
+      "auditedIds": [
+        "sikh-001",
+        "sikh-002",
+        "sikh-003",
+        "sikh-004",
+        "sikh-005",
+        "sikh-006",
+        "sikh-007",
+        "sikh-008",
+        "sikh-009",
+        "sikh-010",
+        "sikh-011",
+        "sikh-012",
+        "sikh-013",
+        "sikh-014",
+        "sikh-015",
+        "sikh-016",
+        "sikh-017",
+        "sikh-018",
+        "sikh-019",
+        "sikh-020"
       ]
     }
   ]
