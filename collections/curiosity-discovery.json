@@ -9,7 +9,7 @@
   "iconName": "sparkle.magnifyingglass",
   "category": "Science",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-06-30T12:00:00Z",
+  "lastUpdated": "2026-12-21T12:00:00Z",
   "quotes": [
     {
       "id": "disc-001",
@@ -462,6 +462,23 @@
         "advice"
       ],
       "addedAt": "2026-07-01T12:47:46Z"
+    },
+    {
+      "id": "disc-029",
+      "content": "For the mind does not require filling like a bottle, but rather, like wood, it only requires kindling to create in it an impulse to think independently and an ardent desire for the truth.",
+      "authorName": "Plutarch",
+      "source": "\"On Listening to Lectures\" (De recta ratione audiendi), Moralia 48, in Plutarch's Moralia, vol. 1, trans. Frank Cole Babbitt, Loeb Classical Library (Harvard University Press / Heinemann, 1927), pp. 251-253",
+      "quoteDate": "c. 100 CE",
+      "verificationStatus": "verified",
+      "sourceType": "lecture",
+      "notes": "The source of the popular 'Education is not the filling of a pail, but the lighting of a fire,' which is usually credited to W. B. Yeats; the 'pail' wording first appears in 1968 as a paraphrase credited to Plutarch (James Johnson Sweeney, Vision and Image), and the Yeats credit from 1987 (Quote Investigator). Wording is Babbitt's 1927 Loeb translation, checked against the Internet Archive scan; Robin Waterfield's 1992 Penguin translation renders it 'not a vessel that needs filling, but wood that needs igniting.'",
+      "tags": [
+        "learning",
+        "teaching",
+        "curiosity",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-21T12:00:00Z"
     }
   ]
 }
