@@ -23,7 +23,7 @@ heading, is used verbatim as that release's notes, and a tag with no file is ref
 
 ## Versions
 
-- Unreleased: fragments waiting in [`unreleased/`](unreleased/)
+- [1.18.10](1.18.10.md) — 2026-12-24
 - [1.18.9](1.18.9.md) — 2026-12-12
 - [1.18.8](1.18.8.md) — 2026-12-05
 - [1.18.7](1.18.7.md) — 2026-11-28
