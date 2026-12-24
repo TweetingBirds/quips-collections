@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-17T12:00:00Z",
+  "lastUpdated": "2026-12-21T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -659,8 +659,8 @@
       "category": "Movies",
       "addedAt": "2026-06-27T20:29:50Z",
       "lastUpdated": "2026-12-10T12:00:00Z",
-      "contentHash": "sha256-tstVoE7v0w2HosRqE9OjmZb+hsq+KqvTI4H4id+3zGo=",
-      "bytes": 31084
+      "contentHash": "sha256-czM8wmVWIHJ0lLllWj3gOR5Dis9A6Jv9cTbDgQNRzvA=",
+      "bytes": 31271
     },
     {
       "id": "star-wars",
@@ -1187,7 +1187,7 @@
       "name": "Great Speeches",
       "description": "The lines that changed history, drawn from the world's most powerful addresses.",
       "author": "Quips Editorial",
-      "quoteCount": 42,
+      "quoteCount": 43,
       "previewQuotes": [
         "I have nothing to offer but blood, toil, tears and sweat.",
         "Free at last! Free at last! Thank God Almighty, we are free at last!"
@@ -1198,9 +1198,9 @@
       "iconName": "megaphone.fill",
       "category": "History & Speeches",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-12-03T12:00:00Z",
-      "contentHash": "sha256-pHa9iJZTO4cZ0ccMVGVPPfKNgF74qCfosIo40YGfpS8=",
-      "bytes": 30307
+      "lastUpdated": "2026-12-21T12:00:00Z",
+      "contentHash": "sha256-eEFjjfuthfxIeyuVR8n5aDbHqU1/fl9EPe9n6TBdnJI=",
+      "bytes": 31374
     },
     {
       "id": "founding-fathers",

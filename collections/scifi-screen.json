@@ -286,7 +286,7 @@
     },
     {
       "id": "scifi-021",
-      "content": "In space, no one can hear you scream.",
+      "content": "In space no one can hear you scream.",
       "authorName": "Tagline",
       "source": "Alien (1979)",
       "sourceType": "movie",
@@ -464,11 +464,11 @@
       "id": "scifi-034",
       "content": "So say we all.",
       "authorName": "Commander Adama (Edward James Olmos)",
-      "source": "Battlestar Galactica (2004)",
+      "source": "Battlestar Galactica, Miniseries, Part 2 (2003)",
       "sourceType": "television",
-      "quoteDate": "2004-10-18",
+      "quoteDate": "2003-12-09",
       "verificationStatus": "verified",
-      "notes": "Colonial affirmation of unity. The 2004 series reinvented sci-fi television.",
+      "notes": "Colonial affirmation of unity. Adama first says it closing his speech at the memorial service in the 2003 miniseries (Part 2, aired December 9, 2003), and the crew's weak reply makes him demand it again; it became the 2004 series' rallying cry.",
       "tags": [
         "community",
         "rallying-cry",
