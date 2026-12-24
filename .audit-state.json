@@ -101,11 +101,11 @@
   "cursor": {
     "fileIndex": 74,
     "file": "self-compassion",
-    "quoteIndex": 0,
-    "note": "self-compassion sc-001 is next."
+    "quoteIndex": 20,
+    "note": "self-compassion sc-021 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2174,
+  "totalQuotesAudited": 2194,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3680,6 +3680,45 @@
         "seinfeld-024",
         "seinfeld-025",
         "seinfeld-026"
+      ]
+    },
+    {
+      "runDate": "2026-12-21",
+      "file": "self-compassion",
+      "quoteRange": "sc-001..sc-020",
+      "count": 20,
+      "passed": 16,
+      "flagged": 4,
+      "flaggedIds": [
+        "sc-002",
+        "sc-007",
+        "sc-011",
+        "sc-018"
+      ],
+      "issue": "sc-002 and sc-007 marked verified, but their wording is not found in the books cited. sc-011 is Sharon Salzberg's (1989), not the Buddha's. sc-018 is Faber's (1859), not Earhart's, and was misworded.",
+      "resolution": "sc-002 and sc-007 set to attributed with sources cleared. sc-011 credited to Salzberg (Tricycle/Bodhipaksa 2013). sc-018 credited to Faber, with wording fixed against the archive.org scan of Kindness (1901) and marked verified.",
+      "processNote": "Left as verified but not confirmed verbatim on the web: sc-001, sc-004, sc-005, sc-008 (the book may read 'Metta'), sc-010. Worth checking against print copies.",
+      "auditedIds": [
+        "sc-001",
+        "sc-002",
+        "sc-003",
+        "sc-004",
+        "sc-005",
+        "sc-006",
+        "sc-007",
+        "sc-008",
+        "sc-009",
+        "sc-010",
+        "sc-011",
+        "sc-012",
+        "sc-013",
+        "sc-014",
+        "sc-015",
+        "sc-016",
+        "sc-017",
+        "sc-018",
+        "sc-019",
+        "sc-020"
       ]
     }
   ]
