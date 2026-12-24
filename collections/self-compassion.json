@@ -9,7 +9,7 @@
   "iconName": "heart.circle.fill",
   "category": "Wellness",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-08-31T12:00:00Z",
+  "lastUpdated": "2026-12-22T12:00:00Z",
   "quotes": [
     {
       "id": "sc-001",
@@ -31,16 +31,16 @@
       "id": "sc-002",
       "content": "Talk to yourself like you would to someone you love.",
       "authorName": "Brené Brown",
-      "source": "The Gifts of Imperfection (2010)",
-      "sourceType": "book",
-      "notes": "From Brown's book on letting go of who we think we should be.",
+      "source": "Attributed",
+      "sourceType": "unspecified",
+      "notes": "Widely credited to Brown, but this wording is not found in The Gifts of Imperfection (2010), which it was cited to. The idea is one of the shame-resilience steps in Daring Greatly (2012), where her phrasing differs. Date is estimated from that book.",
       "tags": [
         "compassion",
         "language",
         "advice"
       ],
-      "quoteDate": "2010",
-      "verificationStatus": "verified",
+      "quoteDate": "c. 2012",
+      "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
@@ -111,16 +111,16 @@
       "id": "sc-007",
       "content": "Compassion for others begins with kindness to ourselves.",
       "authorName": "Pema Chödrön",
-      "source": "The Places That Scare You (2001)",
-      "sourceType": "book",
-      "notes": "From the American Buddhist nun's guide to fearlessness in difficult times.",
+      "source": "Attributed",
+      "sourceType": "unspecified",
+      "notes": "Circulates under Chödrön's name without a citation; it is not found in The Places That Scare You (2001), which it was cited to. The idea, that compassion for others grows out of compassion for oneself, runs through her teaching (Start Where You Are, 1994). Date is a broad estimate from the period of her principal books.",
       "tags": [
         "compassion",
         "kindness",
         "aphorism"
       ],
-      "quoteDate": "2001",
-      "verificationStatus": "verified",
+      "quoteDate": "c. 2000s",
+      "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
@@ -174,16 +174,16 @@
     {
       "id": "sc-011",
       "content": "You yourself, as much as anybody in the entire universe, deserve your love and affection.",
-      "authorName": "Buddha",
-      "source": "Attributed (traditional Buddhist teaching)",
+      "authorName": "Sharon Salzberg",
+      "source": "Attributed (Woman of Power, 1989; Lovingkindness, 1995)",
       "sourceType": "unspecified",
-      "notes": "Widely attributed to the Buddha; the phrasing is a modern rendering rather than a canonical text. The century is a broad estimate for this modern English rendering; the sentiment echoes Udana 5.1.",
+      "notes": "Often credited to the Buddha, but the earliest traced appearances are Sharon Salzberg's, in Woman of Power magazine (1989) and her book Lovingkindness (1995), where she presents it as a traditional teaching (Bodhipaksa, Tricycle, Fall 2013). No canonical text has this wording; the nearest, Udana 5.1, turns the other way: since everyone holds themselves dear, one who loves oneself should not harm others.",
       "tags": [
         "identity",
         "love",
         "aphorism"
       ],
-      "quoteDate": "c. 20th century",
+      "quoteDate": "c. 1989",
       "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
@@ -285,18 +285,18 @@
     },
     {
       "id": "sc-018",
-      "content": "A single act of kindness throws out roots in all directions, and the roots spring up and make new trees.",
-      "authorName": "Amelia Earhart",
-      "source": "Attributed (c. 1930s)",
-      "sourceType": "unspecified",
-      "notes": "Attributed to the aviation pioneer.",
+      "content": "The single act of kindness throws out roots in all directions, and the roots spring up and make fresh trees.",
+      "authorName": "Frederick William Faber",
+      "source": "Spiritual Conferences (1859), \"Kindness\"",
+      "sourceType": "book",
+      "notes": "From the Oratorian priest's conference on kindness; wording checked against the 1901 Washbourne edition of Kindness, which reprints it (\"On Kindness in General\"). Long misattributed to Amelia Earhart, often as \"A single act of kindness... make new trees.\"",
       "tags": [
         "legacy",
         "kindness",
         "lyrical"
       ],
-      "quoteDate": "c. 1930s",
-      "verificationStatus": "attributed",
+      "quoteDate": "1859",
+      "verificationStatus": "verified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
@@ -334,10 +334,10 @@
     {
       "id": "sc-021",
       "content": "Kindness is the language which the deaf can hear and the blind can see.",
-      "authorName": "Mark Twain",
+      "authorName": "Christian Nestell Bovee",
       "source": "Attributed",
       "sourceType": "unspecified",
-      "notes": "Popularly attributed to Twain, but no primary source in his writings has been found. Date is estimated from the earliest documented appearance, Christian Nestell Bovee's Thoughts, Feelings, and Fancies (1857); the Twain ascription dates only from a 1942 Walter Winchell column.",
+      "notes": "Often credited to Mark Twain, but he was first linked to it in 1942, 32 years after his death (Quote Investigator). It evolved from Bovee's 'Kindness: a language which the dumb can speak, and the deaf can understand' in Thoughts, Feelings, and Fancies (1857), p. 109. Wording is the failing axis: this is a later variant, and the blind entered the saying by 1907.",
       "tags": [
         "language",
         "kindness",
@@ -350,16 +350,16 @@
     {
       "id": "sc-022",
       "content": "I've learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel.",
-      "authorName": "Maya Angelou",
-      "source": "Attributed (c. 1970s)",
+      "authorName": "Carl W. Buehner",
+      "source": "Attributed (Richard Evans' Quote Book, 1971)",
       "sourceType": "unspecified",
-      "notes": "Long associated with Angelou; the exact original source is contested.",
+      "notes": "Often credited to Maya Angelou, but Quote Investigator finds no support for that; the credit to her was circulating by 2003. The earliest known form is Buehner's 'They may forget what you said — but they will never forget how you made them feel,' in Richard Evans' Quote Book (1971), p. 244. Wording is the failing axis: this is a later, expanded version.",
       "tags": [
         "memory",
         "kindness",
         "aphorism"
       ],
-      "quoteDate": "c. 1970s",
+      "quoteDate": "c. 1971",
       "verificationStatus": "attributed",
       "addedAt": "2026-07-01T12:47:46Z"
     },
@@ -397,11 +397,11 @@
     },
     {
       "id": "sc-025",
-      "content": "This is a moment of suffering. Suffering is a part of life. May I be kind to myself in this moment.",
+      "content": "This is a moment of suffering. Suffering is part of life. May I be kind to myself in this moment.",
       "authorName": "Kristin Neff",
       "source": "Self-Compassion: The Proven Power of Being Kind to Yourself (2011)",
       "sourceType": "book",
-      "notes": "Neff's 'self-compassion break,' a three-part phrase for meeting hard moments.",
+      "notes": "The opening of Neff's self-compassion mantra for hard moments; it continues, 'May I give myself the compassion I need.' Wording checked against the Internet Archive text of the 2011 William Morrow edition. Her later 'self-compassion break' says 'Suffering is a part of life.'",
       "tags": [
         "suffering",
         "compassion",
@@ -413,50 +413,50 @@
     },
     {
       "id": "sc-026",
-      "content": "When you judge another, you do not define them, you define yourself.",
+      "content": "When you judge others, you do not define them, you define yourself.",
       "authorName": "Wayne Dyer",
-      "source": "Attributed (c. 2000s)",
-      "sourceType": "unspecified",
-      "notes": "Attributed to the self-help author; echoes his teaching on non-judgment.",
+      "source": "Everyday Wisdom (Hay House, 1993)",
+      "sourceType": "book",
+      "notes": "Wording checked against the Internet Archive text of the 1993 edition; the 2005 edition has 'you don't define them.' Often quoted as 'When you judge another.' Dyer made the same point earlier in You'll See It When You Believe It.",
       "tags": [
         "identity",
         "compassion",
         "aphorism"
       ],
-      "quoteDate": "c. 2000s",
-      "verificationStatus": "attributed",
+      "quoteDate": "1993",
+      "verificationStatus": "verified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
       "id": "sc-027",
       "content": "Too often we underestimate the power of a touch, a smile, a kind word, a listening ear, an honest compliment, or the smallest act of caring, all of which have the potential to turn a life around.",
       "authorName": "Leo Buscaglia",
-      "source": "Attributed (c. 1980s)",
-      "sourceType": "unspecified",
-      "notes": "Attributed to the author and lecturer known as 'Dr. Love.'",
+      "source": "Born for Love: Reflections on Loving (SLACK, 1992)",
+      "sourceType": "book",
+      "notes": "From the author and lecturer known as 'Dr. Love.' Wording checked against the Internet Archive text of the 1992 edition.",
       "tags": [
         "compassion",
         "kindness",
         "friendship"
       ],
-      "quoteDate": "c. 1980s",
-      "verificationStatus": "attributed",
+      "quoteDate": "1992",
+      "verificationStatus": "verified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
       "id": "sc-028",
       "content": "Tenderness and kindness are not signs of weakness and despair, but manifestations of strength and resolution.",
       "authorName": "Kahlil Gibran",
-      "source": "Attributed",
-      "sourceType": "unspecified",
-      "notes": "Attributed to the Lebanese-American poet and author of The Prophet. Date is a broad estimate spanning Gibran's principal English works, including The Prophet (1923), not a documented one.",
+      "source": "Spiritual Sayings of Kahlil Gibran, trans. Anthony Rizcallah Ferris (Citadel Press, 1962)",
+      "sourceType": "book",
+      "notes": "A saying published in English translation after Gibran's death in 1931; the date is that of the translation. Wording checked against the Internet Archive text of the 1962 edition.",
       "tags": [
         "courage",
         "kindness",
         "paradox"
       ],
-      "quoteDate": "c. 1920s",
-      "verificationStatus": "attributed",
+      "quoteDate": "1962",
+      "verificationStatus": "verified",
       "addedAt": "2026-07-01T12:47:46Z"
     },
     {
