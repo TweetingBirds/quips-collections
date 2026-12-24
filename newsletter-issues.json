@@ -521,5 +521,25 @@
     "sentAt": null,
     "quoteId": "di-036",
     "notes": "Spoken by the character Max Du Parc in Ritchie's 1885 novel Mrs. Dymond (serialized in Macmillan's Magazine that year), the earliest fishing version Quote Investigator found. Later tellers turned it into an 'old' Indian, Chinese, Italian and Navajo proverb, added the 'lifetime' ending by 1961, and credited it to Lao Tzu by 1986; Maimonides' eighth degree of charity (teaching a trade) shares the idea but not the fish."
+  },
+  {
+    "slug": "plutarch",
+    "quote": "For the mind does not require filling like a bottle, but rather, like wood, it only requires kindling to create in it an impulse to think independently and an ardent desire for the truth.",
+    "attribution": "Plutarch, On Listening to Lectures (popularly paraphrased as \"Education is not the filling of a pail, but the lighting of a fire\" and often credited to W. B. Yeats)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "disc-029",
+    "notes": "From Plutarch's essay On Listening to Lectures, first given as a lecture and written out for a young man named Nicander; the wording is Frank Cole Babbitt's 1927 Loeb translation. The one-line 'pail' version first appears in 1968 (James Johnson Sweeney, Vision and Image), credited to Plutarch, and Quote Investigator's earliest Yeats credit is the 1987 Barnes & Noble Book of Quotations; no Yeats source has been found."
+  },
+  {
+    "slug": "roosevelt-big-stick",
+    "quote": "Speak softly and carry a big stick—you will go far.",
+    "attribution": "Theodore Roosevelt, 1901 (quoting what he called a West African proverb; no earlier source is known)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "speech-043",
+    "notes": "Roosevelt first wrote it in a January 26, 1900 letter to Henry L. Sprague while governor of New York, calling it a West African proverb (the Library of Congress calls the letter its first recorded use), and made it famous at the Minnesota State Fair on September 2, 1901, where he called it simply 'the old proverb.' No earlier source has been found, African or otherwise."
   }
 ]
