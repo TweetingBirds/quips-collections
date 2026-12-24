@@ -9,7 +9,7 @@
   "iconName": "heart.text.square.fill",
   "category": "Love & Relationships",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-06-30T12:00:00Z",
+  "lastUpdated": "2026-12-24T12:00:00Z",
   "quotes": [
     {
       "id": "wed-001",
@@ -397,6 +397,23 @@
         "confession"
       ],
       "addedAt": "2026-07-01T12:47:46Z"
+    },
+    {
+      "id": "wed-025",
+      "content": "Marriage, which has been the bourne of so many narratives, is still a great beginning, as it was to Adam and Eve, who kept their honeymoon in Eden, but had their first little one among the thorns and thistles of the wilderness.",
+      "authorName": "George Eliot",
+      "source": "Middlemarch, Finale (1872)",
+      "quoteDate": "1872",
+      "verificationStatus": "verified",
+      "sourceType": "book",
+      "notes": "From the novel's closing chapter; \"bourne\" here means destination or end point.",
+      "tags": [
+        "marriage",
+        "beginnings",
+        "adversity",
+        "wedding"
+      ],
+      "addedAt": "2026-12-24T12:00:00Z"
     }
   ]
 }

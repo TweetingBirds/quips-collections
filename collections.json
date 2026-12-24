@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-21T12:00:00Z",
+  "lastUpdated": "2026-12-24T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -447,7 +447,7 @@
       "name": "Rest, Sleep & Balance",
       "description": "Permission to slow down — quotes on the quiet art of rest, sleep, and a life in balance.",
       "author": "Quips Editorial",
-      "quoteCount": 28,
+      "quoteCount": 31,
       "previewQuotes": [
         "Early to bed and early to rise makes a man healthy, wealthy, and wise.",
         "Sleep is the best meditation."
@@ -458,9 +458,9 @@
       "iconName": "moon.stars.fill",
       "category": "Wellness",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-OaNNM5p9gP5WqCGbhFkWEzSHl9h4brj/995mXeqeviM=",
-      "bytes": 17488
+      "lastUpdated": "2026-12-24T12:00:00Z",
+      "contentHash": "sha256-s00Eiw6narUZ3FcfUVDND/bs7D8bmmgsIBoSSlObEwM=",
+      "bytes": 19866
     },
     {
       "id": "marvel-movies",
@@ -1467,7 +1467,7 @@
       "name": "Friendship",
       "description": "On loyalty, kindred spirits, and the friends who shape a life.",
       "author": "Quips Editorial",
-      "quoteCount": 28,
+      "quoteCount": 29,
       "previewQuotes": [
         "For his friend is another self.",
         "A friend may well be reckoned the masterpiece of nature."
@@ -1478,16 +1478,16 @@
       "iconName": "person.2.fill",
       "category": "Love & Relationships",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-5StgE8w2PGEE7sT5fy2oAiUOXXrxvvzF2dMkKDXe09c=",
-      "bytes": 17220
+      "lastUpdated": "2026-12-24T12:00:00Z",
+      "contentHash": "sha256-Xp5YY9hAWFyzjqHd29CRMb2dhBZGyjJQiH168fcIZbU=",
+      "bytes": 17957
     },
     {
       "id": "marriage-and-weddings",
       "name": "Marriage & Weddings",
       "description": "Words for the wedding toast and the long marriage after — on commitment and lasting love.",
       "author": "Quips Editorial",
-      "quoteCount": 24,
+      "quoteCount": 25,
       "previewQuotes": [
         "Whatever our souls are made of, his and mine are the same.",
         "You must allow me to tell you how ardently I admire and love you."
@@ -1498,9 +1498,9 @@
       "iconName": "heart.text.square.fill",
       "category": "Love & Relationships",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-TeQpNLXEDFBF8fIAPeNm8bvJi6Kc78uMugXAyaBbpLo=",
-      "bytes": 16017
+      "lastUpdated": "2026-12-24T12:00:00Z",
+      "contentHash": "sha256-pMwJKaXnUVU2y4oWhlRkoz9hC5ZdXfywvFtoG8eLylg=",
+      "bytes": 16724
     },
     {
       "id": "john-muir",
@@ -1887,7 +1887,7 @@
       "name": "Goals & Fresh Starts",
       "description": "Aims worth setting, resolutions worth keeping, and the courage to begin again.",
       "author": "Quips Editorial",
-      "quoteCount": 19,
+      "quoteCount": 21,
       "previewQuotes": [
         "Isn't it nice to think that tomorrow is a new day with no mistakes in it yet?",
         "Nothing great was ever achieved without enthusiasm."
@@ -1898,9 +1898,9 @@
       "iconName": "flag.fill",
       "category": "Inspiration",
       "addedAt": "2026-10-17T12:00:00Z",
-      "lastUpdated": "2026-10-17T12:00:00Z",
-      "contentHash": "sha256-zPtJj5kxpOjQvUXfyU7HoegRURacHuOzGU5zAi1MHVc=",
-      "bytes": 12934
+      "lastUpdated": "2026-12-24T12:00:00Z",
+      "contentHash": "sha256-o6lslen2WU2VCahpYhjm41LulQKlgrwjCC0OrlPZZJA=",
+      "bytes": 14207
     }
   ]
 }
