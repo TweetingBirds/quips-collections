@@ -511,5 +511,15 @@
     "sentAt": null,
     "quoteId": "civic-040",
     "notes": "Spoken at a Literary Club dinner on April 7, 1775 and known only from Boswell's Life of Johnson (1791), where Boswell immediately glosses it as aimed at 'pretended patriotism' used as a cloak for self-interest; Johnson's 1774 pamphlet The Patriot defines a real patriot as one moved by 'the love of his country.' Ambrose Bierce's Devil's Dictionary later misplaced it in Johnson's Dictionary as 'the last resort of a scoundrel.'"
+  },
+  {
+    "slug": "roosevelt-big-stick",
+    "quote": "Speak softly and carry a big stick—you will go far.",
+    "attribution": "Theodore Roosevelt, 1901 (quoting what he called a West African proverb; no earlier source is known)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "speech-043",
+    "notes": "Roosevelt first wrote it in a January 26, 1900 letter to Henry L. Sprague while governor of New York, calling it a West African proverb (the Library of Congress calls the letter its first recorded use), and made it famous at the Minnesota State Fair on September 2, 1901, where he called it simply 'the old proverb.' No earlier source has been found, African or otherwise."
   }
 ]
