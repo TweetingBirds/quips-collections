@@ -9,7 +9,7 @@
   "iconName": "person.2.fill",
   "category": "Love & Relationships",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-07-24T12:00:00Z",
+  "lastUpdated": "2026-12-24T12:00:00Z",
   "quotes": [
     {
       "id": "friend-001",
@@ -459,6 +459,23 @@
         "aphorism"
       ],
       "addedAt": "2026-07-01T12:47:46Z"
+    },
+    {
+      "id": "friend-029",
+      "content": "If a man does not make new acquaintance as he advances through life, he will soon find himself left alone. A man, Sir, should keep his friendship in constant repair.",
+      "authorName": "Samuel Johnson",
+      "source": "Said to Sir Joshua Reynolds, as reported by James Boswell, The Life of Samuel Johnson (1791), under the year 1755",
+      "quoteDate": "1791",
+      "verificationStatus": "verified",
+      "sourceType": "book",
+      "notes": "Boswell reports the remark without dating it, so the date given is that of his book.",
+      "tags": [
+        "friendship",
+        "aging",
+        "loneliness",
+        "advice"
+      ],
+      "addedAt": "2026-12-24T12:00:00Z"
     }
   ]
 }

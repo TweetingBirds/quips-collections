@@ -9,7 +9,7 @@
   "iconName": "moon.stars.fill",
   "category": "Wellness",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-07-24T12:00:00Z",
+  "lastUpdated": "2026-12-24T12:00:00Z",
   "quotes": [
     {
       "id": "rest-001",
@@ -458,6 +458,57 @@
       "quoteDate": null,
       "verificationStatus": "folk-wisdom",
       "addedAt": "2026-07-01T12:47:46Z"
+    },
+    {
+      "id": "rest-029",
+      "content": "Good luck betide him that invented sleep, the cloak that covers over all a man's thoughts, the food that removes hunger, the drink that drives away thirst, the fire that warms the cold, the cold that tempers the heat, and, to wind up with, the universal coin wherewith everything is bought, the weight and balance that makes the shepherd equal with the king and the fool with the wise man.",
+      "authorName": "Miguel de Cervantes",
+      "source": "Don Quixote, Part II, ch. LXVIII (1615), trans. John Ormsby (1885)",
+      "quoteDate": "1615",
+      "verificationStatus": "verified",
+      "sourceType": "book",
+      "notes": "Sancho Panza to Don Quixote, who has woken him in the night; the excerpt starts mid-sentence, after \"so long as I am asleep I have neither fear nor hope, trouble nor glory; and\".",
+      "tags": [
+        "rest",
+        "equality",
+        "lyrical",
+        "wit"
+      ],
+      "addedAt": "2026-12-24T12:00:00Z"
+    },
+    {
+      "id": "rest-030",
+      "content": "Extreme busyness, whether at school or college, kirk or market, is a symptom of deficient vitality; and a faculty for idleness implies a catholic appetite and a strong sense of personal identity.",
+      "authorName": "Robert Louis Stevenson",
+      "source": "'An Apology for Idlers,' The Cornhill Magazine (July 1877); collected in Virginibus Puerisque and Other Papers (1881)",
+      "quoteDate": "1877",
+      "verificationStatus": "verified",
+      "sourceType": "book",
+      "notes": "From Stevenson's essay in defence of idleness; \"busyness\" is italicised in the original, and \"catholic\" means wide-ranging.",
+      "tags": [
+        "rest",
+        "work",
+        "identity",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-24T12:00:00Z"
+    },
+    {
+      "id": "rest-031",
+      "content": "I like work: it fascinates me. I can sit and look at it for hours.",
+      "authorName": "Jerome K. Jerome",
+      "source": "Three Men in a Boat, ch. XV (1889)",
+      "quoteDate": "1889",
+      "verificationStatus": "verified",
+      "sourceType": "book",
+      "notes": "The narrator, J., suspecting that he is doing more than his fair share of the work on the trip.",
+      "tags": [
+        "work",
+        "rest",
+        "humor",
+        "one-liner"
+      ],
+      "addedAt": "2026-12-24T12:00:00Z"
     }
   ]
 }

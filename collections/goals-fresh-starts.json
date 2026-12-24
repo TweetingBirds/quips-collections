@@ -9,7 +9,7 @@
   "iconName": "flag.fill",
   "category": "Inspiration",
   "addedAt": "2026-10-17T12:00:00Z",
-  "lastUpdated": "2026-10-17T12:00:00Z",
+  "lastUpdated": "2026-12-24T12:00:00Z",
   "quotes": [
     {
       "id": "goals-001",
@@ -327,6 +327,40 @@
         "identity"
       ],
       "addedAt": "2026-10-17T12:00:00Z"
+    },
+    {
+      "id": "goals-020",
+      "content": "Every day is a fresh beginning,\nEvery morn is the world made new.",
+      "authorName": "Susan Coolidge",
+      "source": "'New Every Morning,' A Few More Verses (1889)",
+      "quoteDate": "1889",
+      "verificationStatus": "verified",
+      "sourceType": "poem",
+      "notes": "The poem's opening lines; Susan Coolidge was the pen name of Sarah Chauncey Woolsey, author of What Katy Did.",
+      "tags": [
+        "beginnings",
+        "hope",
+        "new-year",
+        "lyrical"
+      ],
+      "addedAt": "2026-12-24T12:00:00Z"
+    },
+    {
+      "id": "goals-021",
+      "content": "You wake up in the morning, and lo! your purse is magically filled with twenty-four hours of the unmanufactured tissue of the universe of your life!",
+      "authorName": "Arnold Bennett",
+      "source": "How to Live on 24 Hours a Day, ch. I, 'The Daily Miracle' (1908)",
+      "quoteDate": "1908",
+      "verificationStatus": "verified",
+      "sourceType": "book",
+      "notes": "Bennett's case that time, unlike money, is handed to everyone afresh and in equal measure each day.",
+      "tags": [
+        "time",
+        "beginnings",
+        "wonder",
+        "lyrical"
+      ],
+      "addedAt": "2026-12-24T12:00:00Z"
     }
   ]
 }
