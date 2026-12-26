@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 79,
-    "file": "standup-legends",
+    "fileIndex": 80,
+    "file": "star-wars",
     "quoteIndex": 0,
-    "note": "standup-legends standup-001 is next."
+    "note": "star-wars starwars-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2373,
+  "totalQuotesAudited": 2401,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -3986,6 +3986,66 @@
         "spidey-038",
         "spidey-039",
         "spidey-040"
+      ]
+    },
+    {
+      "runDate": "2026-12-26",
+      "file": "standup-legends",
+      "quoteRange": "standup-001..standup-028",
+      "count": 28,
+      "passed": 11,
+      "flagged": 17,
+      "flaggedIds": [
+        "standup-001",
+        "standup-004",
+        "standup-005",
+        "standup-006",
+        "standup-007",
+        "standup-008",
+        "standup-009",
+        "standup-011",
+        "standup-012",
+        "standup-015",
+        "standup-017",
+        "standup-019",
+        "standup-021",
+        "standup-023",
+        "standup-024",
+        "standup-025",
+        "standup-026"
+      ],
+      "issue": "Eight quotes cited the wrong book, album or special (001, 006, 007, 011, 012, 021, 023, 025). 001, 004, 007, 009, 015, 017, 019, 024 and 026 were misworded. 005 and 008 were marked verified against books that don't contain them, and 009 cited SeinLanguage, which doesn't have it either.",
+      "resolution": "Sources and wordings corrected against scans, transcripts and contemporary print. 005 is now unverified and 008 attributed; 023, 024 and 025 are now verified. standup-legends finishes this pass.",
+      "processNote": "Subtitle transcripts of many stand-up specials are on springfieldspringfield.co.uk. archive.org full-text search often fails under load and returns an empty result with succeeded=false; retry before reading it as no match.",
+      "auditedIds": [
+        "standup-001",
+        "standup-002",
+        "standup-003",
+        "standup-004",
+        "standup-005",
+        "standup-006",
+        "standup-007",
+        "standup-008",
+        "standup-009",
+        "standup-010",
+        "standup-011",
+        "standup-012",
+        "standup-013",
+        "standup-014",
+        "standup-015",
+        "standup-016",
+        "standup-017",
+        "standup-018",
+        "standup-019",
+        "standup-020",
+        "standup-021",
+        "standup-022",
+        "standup-023",
+        "standup-024",
+        "standup-025",
+        "standup-026",
+        "standup-027",
+        "standup-028"
       ]
     }
   ]

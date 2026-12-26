@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-24T12:00:00Z",
+  "lastUpdated": "2026-12-26T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -1429,7 +1429,7 @@
       "author": "Quips Editorial",
       "quoteCount": 28,
       "previewQuotes": [
-        "Snub no man, nice cinnamon buns.",
+        "Snub no man. Nice cinnamon buns!",
         "Procrastinate now, don't put it off."
       ],
       "colorName": "orange",
@@ -1438,9 +1438,9 @@
       "iconName": "mic.fill",
       "category": "Comedy",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-10-22T12:00:00Z",
-      "contentHash": "sha256-2RMojka1bXnPFwL+jvaLfh6bbQfdHbpoRK8EVDzPWH4=",
-      "bytes": 16656
+      "lastUpdated": "2026-12-26T12:00:00Z",
+      "contentHash": "sha256-/c5leWhVumobFP7GGYKugUv8LOvrx4d6qsU57wnuWAA=",
+      "bytes": 17419
     },
     {
       "id": "love-and-romance",
