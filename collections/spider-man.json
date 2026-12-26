@@ -9,7 +9,7 @@
   "iconName": "circle.hexagongrid.fill",
   "category": "Movies",
   "addedAt": "2026-08-15T12:00:00Z",
-  "lastUpdated": "2026-08-15T12:00:00Z",
+  "lastUpdated": "2026-12-25T12:00:00Z",
   "quotes": [
     {
       "id": "spidey-001",
@@ -221,13 +221,13 @@
     },
     {
       "id": "spidey-014",
-      "content": "We all have secrets: the ones we keep, and those ones that are kept from us.",
+      "content": "We all have secrets: the ones we keep, and the ones that are kept from us.",
       "authorName": "Peter Parker (Andrew Garfield)",
-      "source": "The Amazing Spider-Man (2012)",
+      "source": "The Amazing Spider-Man, teaser trailer (2011)",
       "sourceType": "movie",
-      "quoteDate": "2012-07-03",
+      "quoteDate": "2011-07",
       "verificationStatus": "verified",
-      "notes": "Peter on the mystery of his parents' disappearance.",
+      "notes": "Peter's voiceover in the film's first teaser trailer, on the mystery of his parents' disappearance. The line isn't in the finished film.",
       "tags": [
         "identity",
         "honesty",
@@ -253,13 +253,13 @@
     },
     {
       "id": "spidey-016",
-      "content": "It's easy to feel hopeful on a beautiful day like today, but there will be dark days ahead.",
+      "content": "It's easy to feel hopeful on a beautiful day like today, but there will be dark days ahead of us, too.",
       "authorName": "Gwen Stacy (Emma Stone)",
       "source": "The Amazing Spider-Man 2 (2014)",
       "sourceType": "movie",
       "quoteDate": "2014-05-02",
       "verificationStatus": "verified",
-      "notes": "The opening of Gwen's graduation speech.",
+      "notes": "From Gwen's graduation speech, in the part Peter hears when he replays the recording after her death.",
       "tags": [
         "hope",
         "adversity",
@@ -287,11 +287,11 @@
       "id": "spidey-018",
       "content": "Every day I wake up knowing that the more people I try to save, the more enemies I will make.",
       "authorName": "Peter Parker (Andrew Garfield)",
-      "source": "The Amazing Spider-Man 2 (2014)",
+      "source": "The Amazing Spider-Man 2, theatrical trailer (2013)",
       "sourceType": "movie",
-      "quoteDate": "2014-05-02",
+      "quoteDate": "2013-12-05",
       "verificationStatus": "verified",
-      "notes": "Peter on the arithmetic of the job.",
+      "notes": "Peter's voiceover in the film's first full trailer, on the arithmetic of the job. The speech was left out of the finished film.",
       "tags": [
         "sacrifice",
         "service",
@@ -333,7 +333,7 @@
     },
     {
       "id": "spidey-021",
-      "content": "Then I wanted you to be better.",
+      "content": "And I wanted you to be better.",
       "authorName": "Tony Stark (Robert Downey Jr.)",
       "source": "Spider-Man: Homecoming (2017)",
       "sourceType": "movie",
@@ -355,13 +355,13 @@
       "sourceType": "movie",
       "quoteDate": "2018-04-27",
       "verificationStatus": "verified",
-      "notes": "Peter's first words as the snap takes him, largely improvised by Tom Holland on set.",
+      "notes": "Peter's first words as the snap takes him. This line was scripted; Tom Holland improvised much of the pleading that follows it.",
       "tags": [],
       "addedAt": "2026-08-15T12:00:00Z"
     },
     {
       "id": "spidey-023",
-      "content": "Tony was my best friend, and he was a mess. He second-guessed everything he did. The one thing that he did that he didn't second-guess was picking you.",
+      "content": "Tony was my best friend, and he was a mess. He second-guessed everything he did. He was all over the place. The one thing that he did that he didn't second-guess was picking you.",
       "authorName": "Happy Hogan (Jon Favreau)",
       "source": "Spider-Man: Far From Home (2019)",
       "sourceType": "movie",
@@ -431,7 +431,7 @@
       "sourceType": "movie",
       "quoteDate": "2021-12-17",
       "verificationStatus": "verified",
-      "notes": "May's last words to Peter, restoring the phrasing from Amazing Fantasy #15 rather than the 2002 film's.",
+      "notes": "May's last lesson to Peter, moments before she collapses, restoring the phrasing from Amazing Fantasy #15 rather than the 2002 film's.",
       "tags": [
         "power",
         "honor",
@@ -447,7 +447,7 @@
       "sourceType": "movie",
       "quoteDate": "2021-12-17",
       "verificationStatus": "verified",
-      "notes": "Improvised by Tobey Maguire to Andrew Garfield's Peter, who answers that he needed to hear it.",
+      "notes": "Tobey Maguire's Peter to Andrew Garfield's, who answers that he needed to hear it.",
       "tags": [],
       "addedAt": "2026-08-15T12:00:00Z"
     },
@@ -475,7 +475,7 @@
       "sourceType": "movie",
       "quoteDate": "2021-12-17",
       "verificationStatus": "verified",
-      "notes": "Strange's parting words before the spell erases Peter Parker from the world's memory.",
+      "notes": "Strange's greeting as he turns up beside Peter in front of the villains his botched spell has brought in.",
       "tags": [
         "longing",
         "warning",
@@ -491,7 +491,7 @@
       "sourceType": "movie",
       "quoteDate": "2018-12-14",
       "verificationStatus": "verified",
-      "notes": "Miles taking over the film's origin-story narration from Peter Parker.",
+      "notes": "Miles introducing himself near the film's end, in the same form the other Spider-People used for their origin stories.",
       "tags": [
         "identity",
         "beginnings",
@@ -587,7 +587,7 @@
       "sourceType": "movie",
       "quoteDate": "2023-06-02",
       "verificationStatus": "verified",
-      "notes": "Gwen's narration opening the film, aware she is a recurring tragedy in someone else's story.",
+      "notes": "Gwen to Miles in a quiet moment together, aware she is a recurring tragedy in someone else's story.",
       "tags": [
         "love",
         "destiny",
@@ -597,7 +597,7 @@
     },
     {
       "id": "spidey-038",
-      "content": "Miles, there's moments in our stories that are the same for all of us. Some good. Some bad.",
+      "content": "They are the canon. Chapters that are a part of every spider's story, every time. Some good. Some bad. Some very bad.",
       "authorName": "Miguel O'Hara (Oscar Isaac)",
       "source": "Spider-Man: Across the Spider-Verse (2023)",
       "sourceType": "movie",
