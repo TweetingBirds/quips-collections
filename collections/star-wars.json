@@ -9,7 +9,7 @@
   "iconName": "star.fill",
   "category": "Movies",
   "addedAt": "2026-06-27T22:04:48Z",
-  "lastUpdated": "2026-09-17T12:00:00Z",
+  "lastUpdated": "2026-12-27T12:00:00Z",
   "quotes": [
     {
       "id": "starwars-001",
@@ -187,7 +187,7 @@
       "sourceType": "movie",
       "quoteDate": "1980-05-21",
       "verificationStatus": "verified",
-      "notes": "Han's improvised reply to Leia's 'I love you' as he is lowered into carbon freeze.",
+      "notes": "Han's reply to Leia's 'I love you' just before he is lowered into the carbon-freezing chamber. The scripted line was different; Harrison Ford came up with this one while working the scene over with director Irvin Kershner.",
       "tags": [
         "love",
         "loyalty",
@@ -251,7 +251,7 @@
       "sourceType": "movie",
       "quoteDate": "1980-05-21",
       "verificationStatus": "verified",
-      "notes": "Yoda's rebuke to Luke when first sizing him up as a potential Jedi.",
+      "notes": "Yoda's reply when Luke says he is looking for a great warrior, before Luke realizes who he is talking to.",
       "tags": [
         "war",
         "excellence",
@@ -267,7 +267,7 @@
       "sourceType": "movie",
       "quoteDate": "1980-05-21",
       "verificationStatus": "verified",
-      "notes": "Leia's insult to Han aboard the Falcon, prompting his 'Who's scruffy-looking?'",
+      "notes": "Leia's insult to Han in Echo Base on Hoth, prompting his 'Who's scruffy-looking?'",
       "tags": [],
       "addedAt": "2026-06-27T22:04:48Z"
     },
@@ -279,7 +279,7 @@
       "sourceType": "movie",
       "quoteDate": "1980-05-21",
       "verificationStatus": "verified",
-      "notes": "Han's jab at a chuckling Chewbacca aboard the Millennium Falcon.",
+      "notes": "Han's jab at a chuckling Chewbacca in Echo Base on Hoth, moments before Leia calls him a nerf herder.",
       "tags": [],
       "addedAt": "2026-06-27T22:04:48Z"
     },
@@ -335,7 +335,7 @@
       "sourceType": "movie",
       "quoteDate": "1999-05-19",
       "verificationStatus": "verified",
-      "notes": "Yoda warns the Jedi Council about the danger he senses in young Anakin.",
+      "notes": "Yoda's warning to young Anakin, who is afraid of losing his mother, as the Jedi Council tests him.",
       "tags": [],
       "addedAt": "2026-06-27T22:04:48Z"
     },
@@ -363,7 +363,7 @@
       "sourceType": "movie",
       "quoteDate": "1999-05-19",
       "verificationStatus": "verified",
-      "notes": "Qui-Gon's advice to Anakin before the Boonta Eve podrace.",
+      "notes": "Qui-Gon's advice to Anakin on Coruscant, as they board the ship back to Naboo.",
       "tags": [
         "present-moment",
         "choice",
@@ -395,7 +395,7 @@
       "sourceType": "movie",
       "quoteDate": "1999-05-19",
       "verificationStatus": "verified",
-      "notes": "Young Anakin's exhilaration piloting through the Boonta Eve Classic.",
+      "notes": "Young Anakin's cheer as he flies a starfighter out of the exploding droid control ship during the Battle of Naboo.",
       "tags": [],
       "addedAt": "2026-06-27T22:04:48Z"
     },
@@ -435,7 +435,7 @@
       "sourceType": "movie",
       "quoteDate": "2005-05-19",
       "verificationStatus": "verified",
-      "notes": "Obi-Wan's reply to Anakin's ultimatum during their duel on Mustafar.",
+      "notes": "Obi-Wan's reply to Anakin's ultimatum, moments before their duel on Mustafar.",
       "tags": [
         "doubt",
         "humility",
@@ -515,7 +515,7 @@
       "sourceType": "movie",
       "quoteDate": "1977-05-25",
       "verificationStatus": "verified",
-      "notes": "Obi-Wan defines the Force for Luke during their first lightsaber lesson.",
+      "notes": "Obi-Wan defines the Force for Luke at his desert home, after giving him his father's lightsaber.",
       "tags": [
         "the-divine",
         "nature",
@@ -525,13 +525,13 @@
     },
     {
       "id": "starwars-037",
-      "content": "I have a bad feeling about this.",
+      "content": "I have a very bad feeling about this.",
       "authorName": "Luke Skywalker (Mark Hamill)",
       "source": "Star Wars: A New Hope (1977)",
       "sourceType": "movie",
       "quoteDate": "1977-05-25",
       "verificationStatus": "verified",
-      "notes": "The saga's running gag line, uttered by a different character in nearly every film.",
+      "notes": "Luke's line as the Millennium Falcon nears the Death Star. It began a running gag, repeated with small changes in nearly every film.",
       "tags": [],
       "addedAt": "2026-06-27T22:04:48Z"
     },
@@ -795,7 +795,7 @@
       "sourceType": "movie",
       "quoteDate": "1999-05-19",
       "verificationStatus": "verified",
-      "notes": "Yoda explains the Rule of Two governing the Sith to the Jedi Council.",
+      "notes": "Yoda explains the Sith's Rule of Two to Mace Windu at Qui-Gon's funeral.",
       "tags": [],
       "addedAt": "2026-06-27T22:04:48Z"
     },
