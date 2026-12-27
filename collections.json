@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-26T12:00:00Z",
+  "lastUpdated": "2026-12-27T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -678,9 +678,9 @@
       "iconName": "star.fill",
       "category": "Movies",
       "addedAt": "2026-06-27T22:04:48Z",
-      "lastUpdated": "2026-09-17T12:00:00Z",
-      "contentHash": "sha256-u+/Qv/KiSEL9H1ecXyHyvc5bj2XpFlmxQIQTtzrvKOs=",
-      "bytes": 30725
+      "lastUpdated": "2026-12-27T12:00:00Z",
+      "contentHash": "sha256-Bc1NHjcWEvIO4zgN9AWTGD89ihY+2D00zAGBgcIcXmU=",
+      "bytes": 31127
     },
     {
       "id": "andor-rogue-one",
