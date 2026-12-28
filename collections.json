@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-27T12:00:00Z",
+  "lastUpdated": "2026-12-28T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -167,7 +167,7 @@
       "name": "Literary Classics",
       "description": "Memorable lines from the greatest works of literature throughout history.",
       "author": "Quips Editorial",
-      "quoteCount": 32,
+      "quoteCount": 33,
       "previewQuotes": [
         "It was the best of times, it was the worst of times.",
         "All happy families are alike; each unhappy family is unhappy in its own way."
@@ -178,9 +178,9 @@
       "iconName": "book.fill",
       "category": "Literature",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-11-16T12:00:00Z",
-      "contentHash": "sha256-gDVxxQGVPCutN2jC7G0KePKYNzhzR2kqHNbLBMCG3BI=",
-      "bytes": 19554
+      "lastUpdated": "2026-12-28T12:00:00Z",
+      "contentHash": "sha256-VCPGktwhs/qCJeD+BFVT+GfH3MRp/xMUjMzTZnJFixY=",
+      "bytes": 20331
     },
     {
       "id": "shakespeare",
