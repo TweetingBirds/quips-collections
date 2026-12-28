@@ -9,7 +9,7 @@
   "iconName": "gamecontroller.fill",
   "category": "Video Games",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-07-01T12:00:00Z",
+  "lastUpdated": "2026-12-28T12:00:00Z",
   "quotes": [
     {
       "id": "game-001",
@@ -239,7 +239,7 @@
     {
       "id": "game-018",
       "content": "You must construct additional pylons.",
-      "authorName": "Protoss adjutant (StarCraft)",
+      "authorName": "Protoss Advisor (StarCraft)",
       "source": "StarCraft, Blizzard Entertainment (1998)",
       "quoteDate": "1998",
       "verificationStatus": "verified",
