@@ -541,5 +541,15 @@
     "sentAt": null,
     "quoteId": "speech-043",
     "notes": "Roosevelt first wrote it in a January 26, 1900 letter to Henry L. Sprague while governor of New York, calling it a West African proverb (the Library of Congress calls the letter its first recorded use), and made it famous at the Minnesota State Fair on September 2, 1901, where he called it simply 'the old proverb.' No earlier source has been found, African or otherwise."
+  },
+  {
+    "slug": "franklin",
+    "quote": "Our new Constitution is now established, and has an appearance that promises permanency; but in this world nothing can be said to be certain, except death and taxes!",
+    "attribution": "Benjamin Franklin (borrowing a saying already in print by 1716)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "found-037",
+    "notes": "From Franklin's letter to Jean-Baptiste Le Roy, November 13, 1789, first published by his grandson in 1817; the full sentence is about whether the new Constitution will last. The joke was already old: a drunk cobbler says it in Christopher Bullock's 1716 farce The Cobler of Preston, and Daniel Defoe called it a proverb in 1717."
   }
 ]
