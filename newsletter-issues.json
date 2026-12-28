@@ -541,5 +541,15 @@
     "sentAt": null,
     "quoteId": "speech-043",
     "notes": "Roosevelt first wrote it in a January 26, 1900 letter to Henry L. Sprague while governor of New York, calling it a West African proverb (the Library of Congress calls the letter its first recorded use), and made it famous at the Minnesota State Fair on September 2, 1901, where he called it simply 'the old proverb.' No earlier source has been found, African or otherwise."
+  },
+  {
+    "slug": "cox",
+    "quote": "I am a great believer in luck. The harder I work, the more of it I seem to have.",
+    "attribution": "Coleman Cox (often misattributed to Thomas Jefferson)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "grit-034",
+    "notes": "The opening line of Listen to This, a booklet of business one-liners Cox published himself in San Francisco in October 1922. His name fell off as it spread: Quote Investigator found it credited to Stephen Leacock in 1955, Samuel Goldwyn in 1976 and Thomas Jefferson in 1977, and Monticello lists the Jefferson version as spurious."
   }
 ]

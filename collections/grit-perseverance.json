@@ -9,7 +9,7 @@
   "iconName": "flame.fill",
   "category": "Inspiration",
   "addedAt": "2026-07-01T01:53:56Z",
-  "lastUpdated": "2026-11-16T12:00:00Z",
+  "lastUpdated": "2026-12-28T12:00:00Z",
   "quotes": [
     {
       "id": "grit-001",
@@ -567,6 +567,23 @@
         "one-liner"
       ],
       "addedAt": "2026-11-16T12:00:00Z"
+    },
+    {
+      "id": "grit-034",
+      "content": "I am a great believer in luck. The harder I work, the more of it I seem to have.",
+      "authorName": "Coleman Cox",
+      "source": "Listen to This (San Francisco: Coleman Cox Publishing Co., 1922), p. VII",
+      "sourceType": "book",
+      "quoteDate": "1922",
+      "verificationStatus": "verified",
+      "notes": "The opening line of a booklet of business one-liners; wording confirmed against a scan of the 1922 first edition, the earliest source Quote Investigator has found. Usually credited to Thomas Jefferson as \"I'm a great believer in luck, and I find the harder I work the more I have of it,\" which Monticello lists as a spurious quotation; Stephen Leacock and Samuel Goldwyn have been credited too.",
+      "tags": [
+        "effort",
+        "work",
+        "success",
+        "wit"
+      ],
+      "addedAt": "2026-12-28T12:00:00Z"
     }
   ]
 }
