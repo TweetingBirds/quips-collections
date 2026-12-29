@@ -1,4 +1,5 @@
 ### Changed
+- **Stoic Wisdom**: the collection's first preview quote is now "Waste no more time arguing what a good man should be. Be one." (`sw-006`), in place of "You have power over your mind…", which is no longer marked verified.
 - **Stoic Wisdom**: `sw-019`, a line found nowhere in Seneca, now has the sentence it seems to paraphrase: "No condition is so bitter that a stable mind cannot find some consolation in it.", from *On Tranquility of Mind*.
 
 ### Fixed
