@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-28T12:00:00Z",
+  "lastUpdated": "2026-12-31T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -1218,9 +1218,9 @@
       "iconName": "flag.fill",
       "category": "History & Speeches",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-12-28T12:00:00Z",
-      "contentHash": "sha256-SxAVe5a38gr7OcBQTNI6TrUK926PSK6A5r2b0G1ywZg=",
-      "bytes": 26260
+      "lastUpdated": "2026-12-31T12:00:00Z",
+      "contentHash": "sha256-1vx1puWIx9G3J2h9nD+uSxatfaBXKpE6jceY1r+NAGo=",
+      "bytes": 26311
     },
     {
       "id": "civil-rights-voices",
