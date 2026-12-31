@@ -9,7 +9,7 @@
   "iconName": "heart.circle.fill",
   "category": "Love & Relationships",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-10-17T12:00:00Z",
+  "lastUpdated": "2026-12-31T12:00:00Z",
   "quotes": [
     {
       "id": "love-001",
@@ -474,6 +474,38 @@
         "lyrical"
       ],
       "addedAt": "2026-10-17T12:00:00Z"
+    },
+    {
+      "id": "love-030",
+      "content": "My heart is like a singing bird\nWhose nest is in a watered shoot;\nMy heart is like an apple-tree\nWhose boughs are bent with thickset fruit;\nMy heart is like a rainbow shell\nThat paddles in a halcyon sea;\nMy heart is gladder than all these\nBecause my love is come to me.",
+      "authorName": "Christina Rossetti",
+      "source": "\"A Birthday,\" Macmillan's Magazine (April 1861); collected in Goblin Market and Other Poems (1862)",
+      "sourceType": "poem",
+      "quoteDate": "1861-04",
+      "verificationStatus": "verified",
+      "notes": "The first of two stanzas; the birthday of the title is the day her love arrives, \"the birthday of my life.\"",
+      "tags": [
+        "love",
+        "joy",
+        "lyrical"
+      ],
+      "addedAt": "2026-12-31T12:00:00Z"
+    },
+    {
+      "id": "love-031",
+      "content": "Where both deliberate, the love is slight:\nWho ever loved, that loved not at first sight?",
+      "authorName": "Christopher Marlowe",
+      "source": "Hero and Leander, First Sestiad (1598)",
+      "sourceType": "poem",
+      "quoteDate": "1598",
+      "verificationStatus": "verified",
+      "notes": "Leander has just seen Hero for the first time; Shakespeare quotes the second line in As You Like It, and it is given here in modern spelling.",
+      "tags": [
+        "love",
+        "destiny",
+        "aphorism"
+      ],
+      "addedAt": "2026-12-31T12:00:00Z"
     }
   ]
 }

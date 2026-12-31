@@ -9,7 +9,7 @@
   "iconName": "globe.americas.fill",
   "category": "Nature",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-10-17T12:00:00Z",
+  "lastUpdated": "2026-12-31T12:00:00Z",
   "quotes": [
     {
       "id": "earth-001",
@@ -496,6 +496,39 @@
         "community"
       ],
       "addedAt": "2026-10-17T12:00:00Z"
+    },
+    {
+      "id": "earth-031",
+      "content": "They are not brethren, they are not underlings; they are other nations, caught with ourselves in the net of life and time, fellow prisoners of the splendour and travail of the earth.",
+      "authorName": "Henry Beston",
+      "source": "The Outermost House, ch. II, \"Autumn, Ocean, and Birds\" (1928)",
+      "sourceType": "book",
+      "quoteDate": "1928",
+      "verificationStatus": "verified",
+      "notes": "Beston on animals, after watching flocks of shorebirds wheel as one over the great beach of Cape Cod.",
+      "tags": [
+        "animals",
+        "nature",
+        "humility",
+        "lyrical"
+      ],
+      "addedAt": "2026-12-31T12:00:00Z"
+    },
+    {
+      "id": "earth-032",
+      "content": "What would the world be, once bereft\nOf wet and of wildness? Let them be left,\nO let them be left, wildness and wet;\nLong live the weeds and the wilderness yet.",
+      "authorName": "Gerard Manley Hopkins",
+      "source": "\"Inversnaid\" (written 1881), Poems of Gerard Manley Hopkins, ed. Robert Bridges (1918)",
+      "sourceType": "poem",
+      "quoteDate": "1881-09-28",
+      "verificationStatus": "verified",
+      "notes": "The closing stanza of a poem about a Highland stream; the manuscript is dated 28 September 1881, and it was first published in 1918, after Hopkins's death.",
+      "tags": [
+        "wilderness",
+        "nature",
+        "lyrical"
+      ],
+      "addedAt": "2026-12-31T12:00:00Z"
     }
   ]
 }
