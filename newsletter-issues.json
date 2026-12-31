@@ -551,5 +551,15 @@
     "sentAt": null,
     "quoteId": "found-037",
     "notes": "From Franklin's letter to Jean-Baptiste Le Roy, November 13, 1789, written in French and first published, in English translation, by his grandson in 1817; the full sentence is about whether the new Constitution will last. The joke was already old: a drunk cobbler says it in Christopher Bullock's 1716 farce The Cobler of Preston, and Daniel Defoe called it a proverb in 1717."
+  },
+  {
+    "slug": "cox",
+    "quote": "I am a great believer in luck. The harder I work, the more of it I seem to have.",
+    "attribution": "Coleman Cox (often misattributed to Thomas Jefferson)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "grit-034",
+    "notes": "The opening line of Listen to This, a booklet of business one-liners Cox published himself in San Francisco in October 1922. His name fell off as it spread: Quote Investigator found it credited to Stephen Leacock in 1955, Samuel Goldwyn in 1976 and Thomas Jefferson in 1977, and Monticello lists the Jefferson version as spurious."
   }
 ]
