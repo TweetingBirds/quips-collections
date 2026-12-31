@@ -9,7 +9,7 @@
   "iconName": "book.fill",
   "category": "Literature",
   "addedAt": "2026-06-27T20:29:50Z",
-  "lastUpdated": "2026-11-16T12:00:00Z",
+  "lastUpdated": "2026-12-28T12:00:00Z",
   "quotes": [
     {
       "id": "lc-001",
@@ -511,6 +511,23 @@
         "one-liner"
       ],
       "addedAt": "2026-11-16T12:00:00Z"
+    },
+    {
+      "id": "lc-033",
+      "content": "Heav'n has no Rage, like Love to Hatred turn'd,\nNor Hell a Fury, like a Woman scorn'd.",
+      "authorName": "William Congreve",
+      "source": "The Mourning Bride, Act III (1697)",
+      "sourceType": "play",
+      "quoteDate": "1697",
+      "verificationStatus": "verified",
+      "notes": "Zara's exit line, and the source of \"Hell hath no fury like a woman scorned,\" which is often credited to Shakespeare; wording confirmed against a scan of the 1697 printing, p. 39. The shortened form \"Hell has no Fury like a Woman scorn'd\" is in Nicholas Amhurst's Terrae-Filius by 1726.",
+      "tags": [
+        "anger",
+        "betrayal",
+        "love",
+        "lyrical"
+      ],
+      "addedAt": "2026-12-28T12:00:00Z"
     }
   ]
 }
