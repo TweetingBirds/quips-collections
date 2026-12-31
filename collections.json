@@ -1207,7 +1207,7 @@
       "name": "Founding Fathers",
       "description": "Liberty, virtue, and self-government in the words of America's founders.",
       "author": "Quips Editorial",
-      "quoteCount": 36,
+      "quoteCount": 37,
       "previewQuotes": [
         "Well done is better than well said.",
         "My country is the world, and my religion is to do good."
@@ -1218,9 +1218,9 @@
       "iconName": "flag.fill",
       "category": "History & Speeches",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-09-17T12:00:00Z",
-      "contentHash": "sha256-qiLdQja5kn5C/Wc//0egR4lv1ED4Wrxm9DtUasnxREM=",
-      "bytes": 25075
+      "lastUpdated": "2026-12-28T12:00:00Z",
+      "contentHash": "sha256-SxAVe5a38gr7OcBQTNI6TrUK926PSK6A5r2b0G1ywZg=",
+      "bytes": 26260
     },
     {
       "id": "civil-rights-voices",
