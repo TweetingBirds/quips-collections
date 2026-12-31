@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 81,
-    "file": "starcraft",
+    "fileIndex": 82,
+    "file": "stoic-wisdom",
     "quoteIndex": 0,
-    "note": "starcraft scraft-001 is next."
+    "note": "stoic-wisdom sw-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2462,
+  "totalQuotesAudited": 2482,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -4133,6 +4133,52 @@
         "starwars-059",
         "starwars-060",
         "starwars-061"
+      ]
+    },
+    {
+      "runDate": "2026-12-28",
+      "file": "starcraft",
+      "quoteRange": "scraft-001..scraft-020",
+      "count": 20,
+      "passed": 9,
+      "flagged": 11,
+      "flaggedIds": [
+        "scraft-001",
+        "scraft-006",
+        "scraft-007",
+        "scraft-009",
+        "scraft-010",
+        "scraft-011",
+        "scraft-012",
+        "scraft-014",
+        "scraft-015",
+        "scraft-016",
+        "scraft-018"
+      ],
+      "issue": "scraft-009, 010 and 014 are not StarCraft lines for those units. 001, 015 and 016 named the wrong speaker (016 also had the wrong punctuation). The notes on 006, 007, 011, 012 and 018 called training-complete lines selection lines.",
+      "resolution": "009, 010 and 014 replaced with lines those units say; speakers and notes corrected. game-018, the copy of scraft-001 in iconic-game-lines, now names the Protoss Advisor too. No status changed. starcraft finishes this pass.",
+      "processNote": "The StarCraft Wiki's Template:QuotesSC1<Unit> pages list every unit line by its game sound file.",
+      "auditedIds": [
+        "scraft-001",
+        "scraft-002",
+        "scraft-003",
+        "scraft-004",
+        "scraft-005",
+        "scraft-006",
+        "scraft-007",
+        "scraft-008",
+        "scraft-009",
+        "scraft-010",
+        "scraft-011",
+        "scraft-012",
+        "scraft-013",
+        "scraft-014",
+        "scraft-015",
+        "scraft-016",
+        "scraft-017",
+        "scraft-018",
+        "scraft-019",
+        "scraft-020"
       ]
     }
   ]
