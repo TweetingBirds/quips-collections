@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-29T12:00:00Z",
+  "lastUpdated": "2026-12-30T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -1578,9 +1578,9 @@
       "iconName": "wind",
       "category": "Anime & Manga",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-vtr92NAFdck4Z744OeF+HU813QIk6871uCJfRKnBCzg=",
-      "bytes": 15672
+      "lastUpdated": "2026-12-30T12:00:00Z",
+      "contentHash": "sha256-hGb3xGi9hj5cjlHcIITF4VtyXv0DNwQYQW6LNg2cAoU=",
+      "bytes": 16043
     },
     {
       "id": "naruto",

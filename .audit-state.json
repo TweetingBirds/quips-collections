@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 83,
-    "file": "studio-ghibli",
+    "fileIndex": 84,
+    "file": "tao-te-ching",
     "quoteIndex": 0,
-    "note": "studio-ghibli ghibli-001 is next."
+    "note": "tao-te-ching tao-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2514,
+  "totalQuotesAudited": 2542,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -4249,6 +4249,60 @@
         "sw-030",
         "sw-031",
         "sw-032"
+      ]
+    },
+    {
+      "runDate": "2026-12-30",
+      "file": "studio-ghibli",
+      "quoteRange": "ghibli-001..ghibli-028",
+      "count": 28,
+      "passed": 17,
+      "flagged": 11,
+      "flaggedIds": [
+        "ghibli-008",
+        "ghibli-009",
+        "ghibli-012",
+        "ghibli-015",
+        "ghibli-017",
+        "ghibli-019",
+        "ghibli-021",
+        "ghibli-022",
+        "ghibli-025",
+        "ghibli-026",
+        "ghibli-027"
+      ],
+      "issue": "9, 12, 19, 21 and 25 were misworded. 26 was marked verified with no traceable interview, and 27's source named no title. The notes on 8, 17 and 22 misdescribed the scene. 15 was marked unverified but matches a transcript.",
+      "resolution": "Wording, sources and notes corrected. 12, 15 and 19 are now verified; 25 and 26 attributed. studio-ghibli finishes this pass.",
+      "processNote": "No official scripts are online. Lines were checked against subtitle transcripts, Wikiquote, reviews and a dub/subtitle comparison, not the films' audio. Wikiquote rate-limits rapid requests.",
+      "auditedIds": [
+        "ghibli-001",
+        "ghibli-002",
+        "ghibli-003",
+        "ghibli-004",
+        "ghibli-005",
+        "ghibli-006",
+        "ghibli-007",
+        "ghibli-008",
+        "ghibli-009",
+        "ghibli-010",
+        "ghibli-011",
+        "ghibli-012",
+        "ghibli-013",
+        "ghibli-014",
+        "ghibli-015",
+        "ghibli-016",
+        "ghibli-017",
+        "ghibli-018",
+        "ghibli-019",
+        "ghibli-020",
+        "ghibli-021",
+        "ghibli-022",
+        "ghibli-023",
+        "ghibli-024",
+        "ghibli-025",
+        "ghibli-026",
+        "ghibli-027",
+        "ghibli-028"
       ]
     }
   ]
