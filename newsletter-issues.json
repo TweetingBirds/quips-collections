@@ -543,6 +543,16 @@
     "notes": "Roosevelt first wrote it in a January 26, 1900 letter to Henry L. Sprague while governor of New York, calling it a West African proverb (the Library of Congress calls the letter its first recorded use), and made it famous at the Minnesota State Fair on September 2, 1901, where he called it simply 'the old proverb.' No earlier source has been found, African or otherwise."
   },
   {
+    "slug": "congreve",
+    "quote": "Heav'n has no Rage, like Love to Hatred turn'd,\nNor Hell a Fury, like a Woman scorn'd.",
+    "attribution": "William Congreve (popularly misquoted as \"Hell hath no fury like a woman scorned\" and often credited to Shakespeare)",
+    "status": "backlog",
+    "issueNumber": null,
+    "sentAt": null,
+    "quoteId": "lc-033",
+    "notes": "Zara's exit line at the end of Act III of Congreve's tragedy The Mourning Bride (1697); as Act IV opens she is already trying to save the man she raged at. The compressed \"Hell has no Fury like a Woman scorn'd\" was in print by 1726 (Nicholas Amhurst, Terrae-Filius), and Colley Cibber's Love's Last Shift (1696) has a similar line a year before Congreve."
+  },
+  {
     "slug": "franklin",
     "quote": "Our new Constitution is now established, and has an appearance that promises permanency; but in this world nothing can be said to be certain, except death and taxes!",
     "attribution": "Benjamin Franklin (borrowing a saying already in print by 1716)",

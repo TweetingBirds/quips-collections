@@ -109,7 +109,7 @@
       "author": "Quips Editorial",
       "quoteCount": 32,
       "previewQuotes": [
-        "You have power over your mind - not outside events. Realize this, and you will find strength.",
+        "Waste no more time arguing what a good man should be. Be one.",
         "We suffer more often in imagination than in reality."
       ],
       "colorName": "gray",
@@ -118,9 +118,9 @@
       "iconName": "building.columns.fill",
       "category": "Philosophy",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-11-05T12:00:00Z",
-      "contentHash": "sha256-7TX4TRsvjnbP9gdFWFUM5y9L1FBlelcTcDiR8Zyb+7A=",
-      "bytes": 19325
+      "lastUpdated": "2026-12-29T12:00:00Z",
+      "contentHash": "sha256-OUDVQEn50LiAPV0lVIlX0yQgnRdqLjPlqNleRl/YY7s=",
+      "bytes": 21842
     },
     {
       "id": "creative-minds",
@@ -167,7 +167,7 @@
       "name": "Literary Classics",
       "description": "Memorable lines from the greatest works of literature throughout history.",
       "author": "Quips Editorial",
-      "quoteCount": 32,
+      "quoteCount": 33,
       "previewQuotes": [
         "It was the best of times, it was the worst of times.",
         "All happy families are alike; each unhappy family is unhappy in its own way."
@@ -178,9 +178,9 @@
       "iconName": "book.fill",
       "category": "Literature",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-11-16T12:00:00Z",
-      "contentHash": "sha256-gDVxxQGVPCutN2jC7G0KePKYNzhzR2kqHNbLBMCG3BI=",
-      "bytes": 19554
+      "lastUpdated": "2026-12-28T12:00:00Z",
+      "contentHash": "sha256-VCPGktwhs/qCJeD+BFVT+GfH3MRp/xMUjMzTZnJFixY=",
+      "bytes": 20331
     },
     {
       "id": "shakespeare",
@@ -1578,9 +1578,9 @@
       "iconName": "wind",
       "category": "Anime & Manga",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-vtr92NAFdck4Z744OeF+HU813QIk6871uCJfRKnBCzg=",
-      "bytes": 15672
+      "lastUpdated": "2026-12-30T12:00:00Z",
+      "contentHash": "sha256-hGb3xGi9hj5cjlHcIITF4VtyXv0DNwQYQW6LNg2cAoU=",
+      "bytes": 16043
     },
     {
       "id": "naruto",
@@ -1638,9 +1638,9 @@
       "iconName": "gamecontroller.fill",
       "category": "Video Games",
       "addedAt": "2026-07-01T12:47:46Z",
-      "lastUpdated": "2026-06-30T12:00:00Z",
-      "contentHash": "sha256-k2lFHAW9/IQ8SjB/WffqTsGLT9OOnt25uohewBi96CY=",
-      "bytes": 15459
+      "lastUpdated": "2026-12-28T12:00:00Z",
+      "contentHash": "sha256-mE1lk4HVnBy4jtS+f8akiiqSaB9HJ12XXPt/TL4s3k4=",
+      "bytes": 15458
     },
     {
       "id": "legend-of-zelda",
@@ -1698,9 +1698,9 @@
       "iconName": "bolt.fill",
       "category": "Video Games",
       "addedAt": "2026-07-01T14:52:27Z",
-      "lastUpdated": "2026-07-01T12:00:00Z",
-      "contentHash": "sha256-jP4VxoGNY/iSzjCcuBMw0UVXaK/Trx5FhRJe7zr5ypo=",
-      "bytes": 9004
+      "lastUpdated": "2026-12-28T12:00:00Z",
+      "contentHash": "sha256-JUP+2Q7btm9Sejblg8wJIJBfDTDfiyzaVX3fiS3TAVo=",
+      "bytes": 9386
     },
     {
       "id": "warcraft",
