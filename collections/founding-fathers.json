@@ -9,7 +9,7 @@
   "iconName": "flag.fill",
   "category": "History & Speeches",
   "addedAt": "2026-07-01T12:47:46Z",
-  "lastUpdated": "2026-09-17T12:00:00Z",
+  "lastUpdated": "2026-12-28T12:00:00Z",
   "quotes": [
     {
       "id": "found-001",
@@ -589,6 +589,23 @@
         "aphorism"
       ],
       "addedAt": "2026-09-17T12:00:00Z"
+    },
+    {
+      "id": "found-037",
+      "content": "Our new Constitution is now established, and has an appearance that promises permanency; but in this world nothing can be said to be certain, except death and taxes!",
+      "authorName": "Benjamin Franklin",
+      "source": "Letter to Jean-Baptiste Le Roy, November 13, 1789, in The Private Correspondence of Benjamin Franklin, ed. William Temple Franklin, vol. 1 (1817), p. 266",
+      "quoteDate": "1789-11-13",
+      "verificationStatus": "verified",
+      "sourceType": "letter",
+      "notes": "Franklin's use of an existing saying, written five months before his death; wording confirmed against a scan of the 1817 first printing, edited by his grandson (the National Constitution Center says the letter was written in French and translated for that edition). The joke is older: Christopher Bullock's farce The Cobler of Preston (1716), p. 14, has \"'tis impossible to be sure of any thing but Death and Taxes,\" and Daniel Defoe called it a proverb in 1717, per Quote Investigator.",
+      "tags": [
+        "politics",
+        "mortality",
+        "doubt",
+        "wit"
+      ],
+      "addedAt": "2026-12-28T12:00:00Z"
     }
   ]
 }
