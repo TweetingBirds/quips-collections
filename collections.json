@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-28T12:00:00Z",
+  "lastUpdated": "2026-12-29T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -109,7 +109,7 @@
       "author": "Quips Editorial",
       "quoteCount": 32,
       "previewQuotes": [
-        "You have power over your mind - not outside events. Realize this, and you will find strength.",
+        "Waste no more time arguing what a good man should be. Be one.",
         "We suffer more often in imagination than in reality."
       ],
       "colorName": "gray",
@@ -118,9 +118,9 @@
       "iconName": "building.columns.fill",
       "category": "Philosophy",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-11-05T12:00:00Z",
-      "contentHash": "sha256-7TX4TRsvjnbP9gdFWFUM5y9L1FBlelcTcDiR8Zyb+7A=",
-      "bytes": 19325
+      "lastUpdated": "2026-12-29T12:00:00Z",
+      "contentHash": "sha256-OUDVQEn50LiAPV0lVIlX0yQgnRdqLjPlqNleRl/YY7s=",
+      "bytes": 21842
     },
     {
       "id": "creative-minds",
