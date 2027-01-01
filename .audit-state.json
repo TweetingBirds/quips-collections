@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 86,
-    "file": "teen-movies",
+    "fileIndex": 87,
+    "file": "the-beatles",
     "quoteIndex": 0,
-    "note": "teen-movies teen-001 is next."
+    "note": "the-beatles beatles-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2602,
+  "totalQuotesAudited": 2633,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -4395,6 +4395,64 @@
         "tv-028",
         "tv-029",
         "tv-030"
+      ]
+    },
+    {
+      "runDate": "2027-01-01",
+      "file": "teen-movies",
+      "quoteRange": "teen-001..teen-031",
+      "count": 31,
+      "passed": 19,
+      "flagged": 12,
+      "flaggedIds": [
+        "teen-004",
+        "teen-006",
+        "teen-011",
+        "teen-012",
+        "teen-013",
+        "teen-014",
+        "teen-015",
+        "teen-018",
+        "teen-023",
+        "teen-024",
+        "teen-025",
+        "teen-030"
+      ],
+      "issue": "6, 11 and 23 were credited to the wrong character. 6, 12, 13, 18, 23, 24, 25 and 30 were misworded. The notes on 4, 14 and 15 misdescribed the scene.",
+      "resolution": "Wording, speakers and notes corrected; all stay verified. teen-movies finishes this pass.",
+      "processNote": "Checked against caption transcripts (springfieldspringfield.co.uk), IMSDb screenplays, Wikiquote and press, not the films' audio. Subslikescript blocks automated requests. IMSDb copies are drafts and can differ from the film.",
+      "auditedIds": [
+        "teen-001",
+        "teen-002",
+        "teen-003",
+        "teen-004",
+        "teen-005",
+        "teen-006",
+        "teen-007",
+        "teen-008",
+        "teen-009",
+        "teen-010",
+        "teen-011",
+        "teen-012",
+        "teen-013",
+        "teen-014",
+        "teen-015",
+        "teen-016",
+        "teen-017",
+        "teen-018",
+        "teen-019",
+        "teen-020",
+        "teen-021",
+        "teen-022",
+        "teen-023",
+        "teen-024",
+        "teen-025",
+        "teen-026",
+        "teen-027",
+        "teen-028",
+        "teen-029",
+        "teen-030",
+        "teen-031"
       ]
     }
   ]
