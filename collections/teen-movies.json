@@ -9,7 +9,7 @@
   "iconName": "graduationcap.fill",
   "category": "Movies",
   "addedAt": "2026-07-05T03:48:30Z",
-  "lastUpdated": "2026-07-04T12:00:00Z",
+  "lastUpdated": "2027-01-01T12:00:00Z",
   "quotes": [
     {
       "id": "teen-001",
@@ -63,7 +63,7 @@
       "sourceType": "movie",
       "quoteDate": "1999-03-31",
       "verificationStatus": "verified",
-      "notes": "Patrick confessing his real feelings to Cameron.",
+      "notes": "Patrick telling Kat the truth at the end of the film, after buying her a guitar with the money Joey paid him to take her out.",
       "tags": [
         "love",
         "mistakes",
@@ -89,13 +89,13 @@
     },
     {
       "id": "teen-006",
-      "content": "You burn, you pine, you perish?",
-      "authorName": "Michael Eckman (David Krumholtz)",
+      "content": "I burn, I pine, I perish.",
+      "authorName": "Cameron James (Joseph Gordon-Levitt)",
       "source": "10 Things I Hate About You (1999)",
       "sourceType": "movie",
       "quoteDate": "1999-03-31",
       "verificationStatus": "verified",
-      "notes": "Michael sizing up Cameron's crush on Bianca.",
+      "notes": "Cameron on first seeing Bianca, echoing Lucentio in The Taming of the Shrew; Michael replies, 'Of course you do.'",
       "tags": [],
       "addedAt": "2026-07-05T03:48:30Z"
     },
@@ -154,18 +154,18 @@
     {
       "id": "teen-011",
       "content": "On Wednesdays, we wear pink.",
-      "authorName": "Regina George (Rachel McAdams)",
+      "authorName": "Karen Smith (Amanda Seyfried)",
       "source": "Mean Girls (2004)",
       "sourceType": "movie",
       "quoteDate": "2004-04-30",
       "verificationStatus": "verified",
-      "notes": "The Plastics' rigid dress code, one of the film's most-quoted lines.",
+      "notes": "Karen telling Cady the Plastics' dress code as they invite her to sit with them at lunch; the line is hers, not Regina's.",
       "tags": [],
       "addedAt": "2026-07-05T03:48:30Z"
     },
     {
       "id": "teen-012",
-      "content": "Stop trying to make 'fetch' happen. It's not going to happen.",
+      "content": "Gretchen, stop trying to make 'fetch' happen. It's not going to happen.",
       "authorName": "Regina George (Rachel McAdams)",
       "source": "Mean Girls (2004)",
       "sourceType": "movie",
@@ -177,13 +177,13 @@
     },
     {
       "id": "teen-013",
-      "content": "That's so fetch.",
+      "content": "That is so fetch.",
       "authorName": "Gretchen Wieners (Lacey Chabert)",
       "source": "Mean Girls (2004)",
       "sourceType": "movie",
       "quoteDate": "2004-04-30",
       "verificationStatus": "verified",
-      "notes": "The slang Regina refuses to let catch on.",
+      "notes": "Gretchen's reaction to Aaron complimenting Cady, and the slang Regina refuses to let catch on; often quoted as \"That's so fetch.\"",
       "tags": [],
       "addedAt": "2026-07-05T03:48:30Z"
     },
@@ -195,7 +195,7 @@
       "sourceType": "movie",
       "quoteDate": "2004-04-30",
       "verificationStatus": "verified",
-      "notes": "Damian handing out candy canes at the Christmas pageant; the character's name is often misspelled 'Glenn Coco.'",
+      "notes": "Damian handing out candy cane-grams in class; the character's name is often misspelled 'Glenn Coco.'",
       "tags": [],
       "addedAt": "2026-07-05T03:48:30Z"
     },
@@ -207,7 +207,7 @@
       "sourceType": "movie",
       "quoteDate": "2004-04-30",
       "verificationStatus": "verified",
-      "notes": "Damian's outburst during the cafeteria brawl.",
+      "notes": "Damian's outburst during the girls' assembly in the gym, as a tearful girl wishes everyone could get along.",
       "tags": [],
       "addedAt": "2026-07-05T03:48:30Z"
     },
@@ -241,7 +241,7 @@
     },
     {
       "id": "teen-018",
-      "content": "I'm sorry that people are so jealous of me... but I can't help it that I'm so popular.",
+      "content": "I'm sorry that people are so jealous of me. But I can't help it that I'm popular.",
       "authorName": "Gretchen Wieners (Lacey Chabert)",
       "source": "Mean Girls (2004)",
       "sourceType": "movie",
@@ -309,25 +309,25 @@
     },
     {
       "id": "teen-023",
-      "content": "Oh my God, the bend and snap — works every time!",
-      "authorName": "Paulette Bonafonté (Jennifer Coolidge)",
+      "content": "Oh, my God! The bend and snap! Works every time!",
+      "authorName": "Maurice (John Cantwell)",
       "source": "Legally Blonde (2001)",
       "sourceType": "movie",
       "quoteDate": "2001-07-13",
       "verificationStatus": "verified",
-      "notes": "Paulette's excitement after trying Elle's flirting technique.",
+      "notes": "Salon hairdresser Maurice, walking in as Elle teaches Paulette and the customers the move.",
       "tags": [],
       "addedAt": "2026-07-05T03:48:30Z"
     },
     {
       "id": "teen-024",
-      "content": "Screws fall out all the time. The world is an imperfect place.",
+      "content": "Screws fall out all the time. The world's an imperfect place.",
       "authorName": "John Bender (Judd Nelson)",
       "source": "The Breakfast Club (1985)",
       "sourceType": "movie",
       "quoteDate": "1985-02-15",
       "verificationStatus": "verified",
-      "notes": "Bender's dry philosophy during detention.",
+      "notes": "Bender's answer when Vernon demands the screw missing from the library door.",
       "tags": [
         "adversity",
         "mistakes",
@@ -337,13 +337,13 @@
     },
     {
       "id": "teen-025",
-      "content": "...what we found out is that each one of us is a brain, an athlete, a basket case, a princess, and a criminal.",
+      "content": "But what we found out is that each one of us is a brain, and an athlete, and a basket case, a princess, and a criminal.",
       "authorName": "Brian Johnson (Anthony Michael Hall)",
       "source": "The Breakfast Club (1985)",
       "sourceType": "movie",
       "quoteDate": "1985-02-15",
       "verificationStatus": "verified",
-      "notes": "From Brian's closing essay to Mr. Vernon.",
+      "notes": "From the closing voiceover of Brian's essay to Mr. Vernon; Andrew, Allison, Claire and Bender each speak their own label.",
       "tags": [
         "identity",
         "community",
@@ -409,7 +409,7 @@
     },
     {
       "id": "teen-030",
-      "content": "Courtney, this isn't a democracy, it's a cheer-ocracy.",
+      "content": "Courtney, this is not a democracy, it's a cheerocracy.",
       "authorName": "Torrance Shipman (Kirsten Dunst)",
       "source": "Bring It On (2000)",
       "sourceType": "movie",

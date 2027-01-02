@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "lastUpdated": "2026-12-31T12:00:00Z",
+  "lastUpdated": "2027-01-01T12:00:00Z",
   "collections": [
     {
       "id": "inspiration-daily",
@@ -158,8 +158,8 @@
       "iconName": "cpu.fill",
       "category": "Technology",
       "addedAt": "2026-06-27T20:29:50Z",
-      "lastUpdated": "2026-06-20T12:00:00Z",
-      "contentHash": "sha256-1Btx9m5E4lrcHHxR4cfR9fbqKvBDt/Be4BxHvd5bRJs=",
+      "lastUpdated": "2026-12-31T12:00:00Z",
+      "contentHash": "sha256-FBgzp+oQjehIAhAp3rmdgN00KghSHPYirYCIx1Xjz+s=",
       "bytes": 20415
     },
     {
@@ -738,9 +738,9 @@
       "iconName": "graduationcap.fill",
       "category": "Movies",
       "addedAt": "2026-07-05T03:48:30Z",
-      "lastUpdated": "2026-07-04T12:00:00Z",
-      "contentHash": "sha256-+CMyz5FdSZu+qQ4RUhTZYDFTbfhgoVdDX6NjKJmS4HY=",
-      "bytes": 15417
+      "lastUpdated": "2027-01-01T12:00:00Z",
+      "contentHash": "sha256-oepMrEAs6sS7teYkWL7W6O5BB/k20eDd96py2zte44c=",
+      "bytes": 15894
     },
     {
       "id": "battlestar-galactica",
