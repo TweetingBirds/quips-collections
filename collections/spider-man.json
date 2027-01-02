@@ -9,7 +9,7 @@
   "iconName": "circle.hexagongrid.fill",
   "category": "Movies",
   "addedAt": "2026-08-15T12:00:00Z",
-  "lastUpdated": "2026-12-25T12:00:00Z",
+  "lastUpdated": "2027-01-02T12:00:00Z",
   "quotes": [
     {
       "id": "spidey-001",
@@ -173,7 +173,7 @@
     },
     {
       "id": "spidey-011",
-      "content": "It's the choices that make us what we are, and we can always choose to do what's right.",
+      "content": "It's the choices that make us who we are, and we can always choose to do what's right.",
       "authorName": "Peter Parker (Tobey Maguire)",
       "source": "Spider-Man 3 (2007)",
       "sourceType": "movie",
