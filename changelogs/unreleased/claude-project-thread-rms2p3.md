@@ -1,5 +1,0 @@
-### Added
-Seven quotes added to existing collections, all marked `verified`:
-- **Curiosity & Discovery**: `disc-030`, "Curiosity is one of the permanent and certain characteristicks of a vigorous intellect.", Samuel Johnson, *The Rambler* No. 103 (1751); `disc-031`, "We especially need imagination in science…", Maria Mitchell, *Life, Letters, and Journals* (1896); and `disc-032`, "Sit down before fact as a little child…", Thomas Henry Huxley, letter to Charles Kingsley (September 23, 1860).
-- **Earth & the Wild**: `earth-031`, "They are not brethren, they are not underlings; they are other nations…", Henry Beston, *The Outermost House* (1928); and `earth-032`, "What would the world be, once bereft / Of wet and of wildness?…", Gerard Manley Hopkins, "Inversnaid" (written 1881).
-- **Love & Romance**: `love-030`, "My heart is like a singing bird…", Christina Rossetti, "A Birthday" (1861); and `love-031`, "Where both deliberate, the love is slight: / Who ever loved, that loved not at first sight?", Christopher Marlowe, *Hero and Leander* (1598).

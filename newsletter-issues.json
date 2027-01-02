@@ -346,9 +346,9 @@
     "slug": "auld-lang-syne",
     "quote": "Should auld acquaintance be forgot,\nAnd never brought to mind?\nShould auld acquaintance be forgot,\nAnd auld lang syne!",
     "attribution": "Robert Burns (reworking an older song)",
-    "status": "scheduled",
+    "status": "sent",
     "issueNumber": 13,
-    "sentAt": null,
+    "sentAt": "2026-12-31T14:00:13Z",
     "quoteId": "newyear-004",
     "notes": "First printed as song 413 in The Scots Musical Museum, vol. 5 (1796), the year Burns died. Burns credited \"an old man's singing\" and a \"heaven-inspired poet\"; the opening line is older (a song attributed to Sir Robert Aytoun, printed 1711), but most of the sung text is his. Thomson set it to today's tune in 1799; the Museum footnotes \"Some Sing Kiss in place of Cup.\""
   },
