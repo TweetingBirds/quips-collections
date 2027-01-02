@@ -99,13 +99,13 @@
     "zen-wisdom"
   ],
   "cursor": {
-    "fileIndex": 87,
-    "file": "the-beatles",
+    "fileIndex": 88,
+    "file": "thoreau-walden",
     "quoteIndex": 0,
-    "note": "the-beatles beatles-001 is next."
+    "note": "thoreau-walden thoreau-001 is next."
   },
   "totalQuotes": 3232,
-  "totalQuotesAudited": 2633,
+  "totalQuotesAudited": 2659,
   "passNumber": 1,
   "passStartedAt": "2026-07-06T00:00:00Z",
   "runs": [
@@ -4453,6 +4453,58 @@
         "teen-029",
         "teen-030",
         "teen-031"
+      ]
+    },
+    {
+      "runDate": "2027-01-02",
+      "file": "the-beatles",
+      "quoteRange": "beatles-001..beatles-026",
+      "count": 26,
+      "passed": 15,
+      "flagged": 11,
+      "flaggedIds": [
+        "beatles-003",
+        "beatles-009",
+        "beatles-010",
+        "beatles-014",
+        "beatles-015",
+        "beatles-016",
+        "beatles-019",
+        "beatles-021",
+        "beatles-022",
+        "beatles-023",
+        "beatles-025"
+      ],
+      "issue": "9 was credited to the wrong person and occasion; 14, 15, 16 and 22 cited the wrong source; 10 and 21 had no traced source; 14, 19, 23 and 25 were misworded or spliced; the note on 3 was wrong.",
+      "resolution": "Wording, sources, speaker and notes corrected. 9, 10 and 21 are now verified. 26 stays unverified. the-beatles finishes this pass.",
+      "processNote": "beatlesinterviews.org and beatlesbible.com refuse requests; the-paulmccartney-project.com reprints most of the same transcripts. beatles-024 rests on books and press, not the 1990 Rolling Stone page. Transcripts differ on small words in 001 ('Will the people', 'The people') and 020, left unchanged.",
+      "auditedIds": [
+        "beatles-001",
+        "beatles-002",
+        "beatles-003",
+        "beatles-004",
+        "beatles-005",
+        "beatles-006",
+        "beatles-007",
+        "beatles-008",
+        "beatles-009",
+        "beatles-010",
+        "beatles-011",
+        "beatles-012",
+        "beatles-013",
+        "beatles-014",
+        "beatles-015",
+        "beatles-016",
+        "beatles-017",
+        "beatles-018",
+        "beatles-019",
+        "beatles-020",
+        "beatles-021",
+        "beatles-022",
+        "beatles-023",
+        "beatles-024",
+        "beatles-025",
+        "beatles-026"
       ]
     }
   ]
