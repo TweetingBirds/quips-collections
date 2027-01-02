@@ -9,7 +9,7 @@
   "iconName": "cpu.fill",
   "category": "Technology",
   "addedAt": "2026-06-27T20:29:50Z",
-  "lastUpdated": "2026-12-31T12:00:00Z",
+  "lastUpdated": "2027-01-02T12:00:00Z",
   "quotes": [
     {
       "id": "tv-001",
@@ -52,7 +52,7 @@
       "sourceType": "interview",
       "quoteDate": "2009-10-01",
       "verificationStatus": "verified",
-      "notes": "Blodget prints it in two parts: 'Move fast and break things' as Zuckerberg's prime directive to his developers, then the rest as his own words. Facebook changed the motto to 'Move fast with stable infrastructure' in 2014.",
+      "notes": "Blodget prints it in two parts: 'Move fast and break things' as Zuckerberg's prime directive to his developers, then the second sentence as a direct quote from Zuckerberg. Facebook changed the motto to 'Move fast with stable infrastructure' in 2014.",
       "tags": [
         "risk",
         "change",
